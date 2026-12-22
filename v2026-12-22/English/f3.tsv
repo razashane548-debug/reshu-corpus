@@ -1,0 +1,2229 @@
+ABRANTES	AA0 B R AA1 N T IY0 Z	librispeech	509	ARPAbet	unreviewed	unspecified	-
+ABSORBED	AH0 B Z AO1 R B D	librispeech	601	ARPAbet	unreviewed	unspecified	-
+ACCURACIES	AE1 K Y ER0 AH0 S IY0 Z	librispeech	952	ARPAbet	unreviewed	unspecified	-
+ADVERSARIES	AE1 D V ER0 S EH2 R IY0 Z	librispeech	1910	ARPAbet	unreviewed	unspecified	-
+AEGINA	IH0 JH IY1 N AH0	librispeech	2013	ARPAbet	unreviewed	unspecified	-
+AFF	AH0 F	librispeech	2139	ARPAbet	unreviewed	unspecified	-
+AGAR	EY1 G ER0	librispeech	2412	ARPAbet	unreviewed	unspecified	-
+AIKENHEADS	EY1 K IH0 N HH EH2 D Z	librispeech	2885	ARPAbet	unreviewed	unspecified	-
+ALCIPHRON	AE1 L S AY2 F R AA0 N	librispeech	3453	ARPAbet	unreviewed	unspecified	-
+ALD	AA1 L D	librispeech	3488	ARPAbet	unreviewed	unspecified	-
+ALEF	AE1 L AH0 F	librispeech	3579	ARPAbet	unreviewed	unspecified	-
+ALESHINE	AA0 L EY0 SH AY2 N	librispeech	3614	ARPAbet	unreviewed	unspecified	-
+ALLAI	AH0 L EY1	librispeech	3944	ARPAbet	unreviewed	unspecified	-
+ALLIE	AE1 L IY0	librispeech	4091	ARPAbet	unreviewed	unspecified	-
+ALWAYSH	AO1 L W IY0 SH	librispeech	4635	ARPAbet	unreviewed	unspecified	-
+ALYRE	AE2 L AY1 R	librispeech	4653	ARPAbet	unreviewed	unspecified	-
+AMPHICTYONIC	AE1 M F AH0 S IY0 AA1 N IH0 K	librispeech	5285	ARPAbet	unreviewed	unspecified	-
+AMPLIFIER	AE1 M P L AH0 F AY2 ER0	librispeech	5315	ARPAbet	unreviewed	unspecified	-
+ANDERTON	AE1 N D ER0 T AH0 N	librispeech	5705	ARPAbet	unreviewed	unspecified	-
+ANGUS	AE1 NG G AH0 S	librispeech	6042	ARPAbet	unreviewed	unspecified	-
+ANIELA	AE0 N Y EH1 L AH0	librispeech	6063	ARPAbet	unreviewed	unspecified	-
+ANKLE'S	AE1 NG K AH0 L Z	librispeech	6148	ARPAbet	unreviewed	unspecified	-
+ANNAL	AE1 N AH0 L	librispeech	6169	ARPAbet	unreviewed	unspecified	-
+ANOMALOUSLY	AH0 N AA1 M AH0 L AH0 S L IY0	librispeech	6355	ARPAbet	unreviewed	unspecified	-
+ANTIQUARIANS	AE0 N T IH1 K W EH1 R IY0 AH0 N Z	librispeech	6673	ARPAbet	unreviewed	unspecified	-
+APEMAN	EY1 P M AH0 N	librispeech	6907	ARPAbet	unreviewed	unspecified	-
+APERCUS	AE1 P ER0 K AH0 S	librispeech	6914	ARPAbet	unreviewed	unspecified	-
+APPROACHED	AH0 P R OW1 CH T	librispeech	7356	ARPAbet	unreviewed	unspecified	-
+ARDATH	AA1 R D AH0 TH	librispeech	7857	ARPAbet	unreviewed	unspecified	-
+ARISTON	ER0 IH1 S T AH0 N	librispeech	8173	ARPAbet	unreviewed	unspecified	-
+ARLOW	AA1 R L OW2	librispeech	8273	ARPAbet	unreviewed	unspecified	-
+ARTHUR	AA1 R TH ER0	librispeech	8767	ARPAbet	unreviewed	unspecified	-
+ASKIT	AH0 S K IH1 T	librispeech	9196	ARPAbet	unreviewed	unspecified	-
+ASTRAEA	AE2 S T R IY1 AH0	librispeech	9677	ARPAbet	unreviewed	unspecified	-
+AUGER	AO1 G ER0	librispeech	10381	ARPAbet	unreviewed	unspecified	-
+AUSTERE	AO0 S T IH1 R	librispeech	10592	ARPAbet	unreviewed	unspecified	-
+AUSTERELY	AO2 S T IH1 R L IY0	librispeech	10593	ARPAbet	unreviewed	unspecified	-
+AUSTRALIS	AO0 S T R EY1 L IY0 Z	librispeech	10614	ARPAbet	unreviewed	unspecified	-
+AZINTE	AH0 Z IH2 N T IY0	librispeech	11292	ARPAbet	unreviewed	unspecified	-
+Aeolic	i ɑː l ɪ k	wikipron-eng	541	IPA	unreviewed	unspecified	-
+Amaravati	ʌ m ə ɹ ɑː v ə t i	wikipron-eng	904	IPA	unreviewed	unspecified	-
+Antiochia	æ n t i ɒ k i ə	wikipron-eng	1216	IPA	unreviewed	unspecified	-
+Argos	ɑ ɹ ɡ ɑ s	wikipron-eng	1419	IPA	unreviewed	unspecified	-
+Argos	ɑ ɹ ɡ ə s	wikipron-eng	1420	IPA	unreviewed	unspecified	-
+BABB	B AE1 B	librispeech	11423	ARPAbet	unreviewed	unspecified	-
+BAIRNSFATHER	B EH1 R N Z F AA2 DH ER0	librispeech	12011	ARPAbet	unreviewed	unspecified	-
+BALDERSTON	B AE1 L D ER0 S T AH0 N	librispeech	12152	ARPAbet	unreviewed	unspecified	-
+BARCOO	B AA1 R K UW1	librispeech	13025	ARPAbet	unreviewed	unspecified	-
+BARGE'S	B AA1 R JH AH0 Z	librispeech	13125	ARPAbet	unreviewed	unspecified	-
+BARNYARD	B AA1 R N Y AA2 R D	librispeech	13323	ARPAbet	unreviewed	unspecified	-
+BASHFUL	B AE1 SH F AH0 L	librispeech	13732	ARPAbet	unreviewed	unspecified	-
+BAYPORT	B EY1 P AO2 R T	librispeech	14355	ARPAbet	unreviewed	unspecified	-
+BEADLIKE	B IY1 D L AY2 K	librispeech	14441	ARPAbet	unreviewed	unspecified	-
+BEDIZZENED	B EH1 D IH0 Z AH0 N D	librispeech	14932	ARPAbet	unreviewed	unspecified	-
+BEEMER	B IY1 M ER0	librispeech	15057	ARPAbet	unreviewed	unspecified	-
+BEFORETIMES	B IH0 F AO1 R T AY2 M Z	librispeech	15163	ARPAbet	unreviewed	unspecified	-
+BELDAM	B EH1 L D AH0 M	librispeech	15436	ARPAbet	unreviewed	unspecified	-
+BELEAGUERED	B IH0 L IY1 G ER0 D	librispeech	15457	ARPAbet	unreviewed	unspecified	-
+BELLIN	B EH1 L IH0 N	librispeech	15657	ARPAbet	unreviewed	unspecified	-
+BELLOT	B EH0 L OW1	librispeech	15693	ARPAbet	unreviewed	unspecified	-
+BENUMBED	B IH0 N AH1 M D	librispeech	16161	ARPAbet	unreviewed	unspecified	-
+BERBERIS	B ER1 B ER0 IH0 S	librispeech	16227	ARPAbet	unreviewed	unspecified	-
+BERNS	B ER1 N Z	librispeech	16474	ARPAbet	unreviewed	unspecified	-
+BERTALDA	B EH1 R T AA1 L D AH0	librispeech	16549	ARPAbet	unreviewed	unspecified	-
+BERYTUS	B ER0 IH1 T AH0 S	librispeech	16629	ARPAbet	unreviewed	unspecified	-
+BESETMENT	B IH0 S EH1 T M AH0 N T	librispeech	16655	ARPAbet	unreviewed	unspecified	-
+BESSO	B EH1 S OW0	librispeech	16731	ARPAbet	unreviewed	unspecified	-
+BIATRITZ	B IY0 AE1 T R IH0 T S	librispeech	17206	ARPAbet	unreviewed	unspecified	-
+BIEVRE	B IY1 V ER0	librispeech	17412	ARPAbet	unreviewed	unspecified	-
+BIMETALLIC	B IH1 M AH0 T AE1 L IH0 K	librispeech	17687	ARPAbet	unreviewed	unspecified	-
+BINSWANGER	B IH1 N Z W AO0 NG ER0	librispeech	17780	ARPAbet	unreviewed	unspecified	-
+BIRKEN	B ER1 K AH0 N	librispeech	17900	ARPAbet	unreviewed	unspecified	-
+BLASDELL	B L AE1 S D AH0 L	librispeech	18558	ARPAbet	unreviewed	unspecified	-
+BLASPHEMES	B L AE1 S F AH0 M Z	librispeech	18571	ARPAbet	unreviewed	unspecified	-
+BLASPHEMOUSLY	B L AE1 S F AH0 M AH0 S L IY0	librispeech	18577	ARPAbet	unreviewed	unspecified	-
+BLO	B L OW0	librispeech	18929	ARPAbet	unreviewed	unspecified	-
+BLUBBER	B L AH1 B ER0	librispeech	19170	ARPAbet	unreviewed	unspecified	-
+BOCCACCIO'S	B OW0 K AA1 CH IY0 OW0 Z	librispeech	19538	ARPAbet	unreviewed	unspecified	-
+BONNIEST	B AA1 N IY0 AH0 S T	librispeech	20249	ARPAbet	unreviewed	unspecified	-
+BOOBY'S	B UW1 B IY0 Z	librispeech	20313	ARPAbet	unreviewed	unspecified	-
+BOOTJACKS	B UW1 T JH AE2 K S	librispeech	20485	ARPAbet	unreviewed	unspecified	-
+BOUGOODOOGAHDAH	B UW2 G UH2 D UW1 G AA1 D AH0	librispeech	21056	ARPAbet	unreviewed	unspecified	-
+BOUILLON'S	B UW2 W IH1 L AH0 N Z	librispeech	21065	ARPAbet	unreviewed	unspecified	-
+BOWDITCH	B OW1 D IH0 CH	librispeech	21321	ARPAbet	unreviewed	unspecified	-
+BRACKEN'S	B R AE1 K AH0 N Z	librispeech	21583	ARPAbet	unreviewed	unspecified	-
+BRAGANZA	B R AH0 G AA1 N Z AH0	librispeech	21689	ARPAbet	unreviewed	unspecified	-
+BRAGANZA	B R AH0 G AE1 N Z AH0	librispeech	21690	ARPAbet	unreviewed	unspecified	-
+BRAVO	B R AA1 V OW0	librispeech	22093	ARPAbet	unreviewed	unspecified	-
+BRAYTON'S	B R EY1 T AH0 N Z	librispeech	22141	ARPAbet	unreviewed	unspecified	-
+BREGENZ	B R EH1 G IH0 N S	librispeech	22364	ARPAbet	unreviewed	unspecified	-
+BRENT	B R EH1 N T	librispeech	22431	ARPAbet	unreviewed	unspecified	-
+BRISKLY	B R IH1 S K L IY0	librispeech	22950	ARPAbet	unreviewed	unspecified	-
+BRITA'S	B R IY1 T AH0 Z	librispeech	22990	ARPAbet	unreviewed	unspecified	-
+BRITAINE	B R IH1 T AH0 N	librispeech	22993	ARPAbet	unreviewed	unspecified	-
+BROOK	B R UH1 K	librispeech	23330	ARPAbet	unreviewed	unspecified	-
+BUCHERS	B AH1 CH ER0 Z	librispeech	23885	ARPAbet	unreviewed	unspecified	-
+BULALIO	B UH1 L EY2 L IY0 OW0	librispeech	24215	ARPAbet	unreviewed	unspecified	-
+BULLIES	B UH1 L IY0 Z	librispeech	24325	ARPAbet	unreviewed	unspecified	-
+BULLOCK	B UH1 L AH0 K	librispeech	24341	ARPAbet	unreviewed	unspecified	-
+BUMSTEADVILLE	B AH1 M S T EH2 D V IH2 L	librispeech	24439	ARPAbet	unreviewed	unspecified	-
+BUONARROTI	B W OW0 N AA1 R OW1 T IY0	librispeech	24585	ARPAbet	unreviewed	unspecified	-
+BUTTERING	B AH1 T ER0 IH0 NG	librispeech	25207	ARPAbet	unreviewed	unspecified	-
+BUTTLE	B AH1 T AH0 L	librispeech	25233	ARPAbet	unreviewed	unspecified	-
+BYRON'S	B AY1 R AH0 N Z	librispeech	25404	ARPAbet	unreviewed	unspecified	-
+Barnstable	b ɑ ɹ n s t ə b ə l	wikipron-eng	2174	IPA	unreviewed	unspecified	-
+Benjamin	b ɛ n d͡ʒ ə m ɪ n	wikipron-eng	2460	IPA	unreviewed	unspecified	-
+Benjamin	b ɛ n d͡ʒ ɚ m ɪ n	wikipron-eng	2461	IPA	unreviewed	unspecified	-
+Benjamin	b ɪ n d͡ʒ ə m ɪ n	wikipron-eng	2462	IPA	unreviewed	unspecified	-
+Benjamin	b ɪ n d͡ʒ ɚ m ɪ n	wikipron-eng	2463	IPA	unreviewed	unspecified	-
+Brianna	b ɹ iː æ n ə	wikipron-eng	3046	IPA	unreviewed	unspecified	-
+Brianna	b ɹ iː ɑ n ə	wikipron-eng	3047	IPA	unreviewed	unspecified	-
+Bulhakivka	b ʊ l h ə k iː v k ə	wikipron-eng	3193	IPA	unreviewed	unspecified	-
+CAIRN	K EH1 R N	librispeech	25907	ARPAbet	unreviewed	unspecified	-
+CAJOLINGLY	K AH0 JH OW1 L IH0 NG L IY0	librispeech	25949	ARPAbet	unreviewed	unspecified	-
+CALAVERAS	K AE0 L AH0 V EH1 R AH0 Z	librispeech	26011	ARPAbet	unreviewed	unspecified	-
+CALIBRE	K AE1 L AH0 B R AH0	librispeech	26134	ARPAbet	unreviewed	unspecified	-
+CALLIE'S	K AO1 L IY0 Z	librispeech	26248	ARPAbet	unreviewed	unspecified	-
+CAMEL	K AE1 M AH0 L	librispeech	26511	ARPAbet	unreviewed	unspecified	-
+CAMILLO	K AH0 M IH1 L OW0	librispeech	26560	ARPAbet	unreviewed	unspecified	-
+CANAVERAL	K AH0 N AE1 V ER0 AH0 L	librispeech	26749	ARPAbet	unreviewed	unspecified	-
+CANAVERAL	K AH0 N AE1 V R AH0 L	librispeech	26750	ARPAbet	unreviewed	unspecified	-
+CANET	K AH0 N EH1 T	librispeech	26845	ARPAbet	unreviewed	unspecified	-
+CARAWAY	K AE1 R AH0 W EY2	librispeech	27502	ARPAbet	unreviewed	unspecified	-
+CARAWAY	K EH1 R AH0 W EY2	librispeech	27503	ARPAbet	unreviewed	unspecified	-
+CARDED	K AA1 R D AH0 D	librispeech	27585	ARPAbet	unreviewed	unspecified	-
+CARDED	K AA1 R D IH0 D	librispeech	27586	ARPAbet	unreviewed	unspecified	-
+CARINA	K AA0 R IY1 N AH0	librispeech	27783	ARPAbet	unreviewed	unspecified	-
+CAROLE	K AE1 R AH0 L	librispeech	28036	ARPAbet	unreviewed	unspecified	-
+CAROLE	K EH1 R AH0 L	librispeech	28037	ARPAbet	unreviewed	unspecified	-
+CASAL	K AA0 S AA1 L	librispeech	28437	ARPAbet	unreviewed	unspecified	-
+CASELLA	K AH0 S EH1 L AH0	librispeech	28474	ARPAbet	unreviewed	unspecified	-
+CASKEYS	K AE1 S K IY0 Z	librispeech	28543	ARPAbet	unreviewed	unspecified	-
+CATTERALL	K AE1 T ER0 AO2 L	librispeech	29113	ARPAbet	unreviewed	unspecified	-
+CAULDRON	K AA1 L D R AH0 N	librispeech	29181	ARPAbet	unreviewed	unspecified	-
+CAULDRON	K AO1 L D R AH0 N	librispeech	29182	ARPAbet	unreviewed	unspecified	-
+CAUS	K AO1 Z	librispeech	29205	ARPAbet	unreviewed	unspecified	-
+CAVASSES	K AE1 V AH0 S IH0 Z	librispeech	29317	ARPAbet	unreviewed	unspecified	-
+CEDDIE	S EH1 D IY0	librispeech	29524	ARPAbet	unreviewed	unspecified	-
+CELLINI	CH EH0 L IY1 N IY0	librispeech	29643	ARPAbet	unreviewed	unspecified	-
+CENTURIONS	S EH0 N T UH1 R IY0 AH0 N Z	librispeech	29821	ARPAbet	unreviewed	unspecified	-
+CETYWAYO	S IY1 T IY0 W EY1 OW0	librispeech	30027	ARPAbet	unreviewed	unspecified	-
+CHASTISETH	CH AE0 S T AY1 Z IH0 TH	librispeech	31049	ARPAbet	unreviewed	unspecified	-
+CHEV	SH EH2 V	librispeech	31736	ARPAbet	unreviewed	unspecified	-
+CHOOSY	CH UW1 Z IY0	librispeech	32533	ARPAbet	unreviewed	unspecified	-
+CHUSING	CH Y UW1 Z IH0 NG	librispeech	33044	ARPAbet	unreviewed	unspecified	-
+CIBORIUM	S IY1 B AO0 R IY0 AH0 M	librispeech	33092	ARPAbet	unreviewed	unspecified	-
+CIGARETTES	S IH2 G ER0 EH1 T S	librispeech	33156	ARPAbet	unreviewed	unspecified	-
+CINDERY	S IH1 N D ER0 IY0	librispeech	33237	ARPAbet	unreviewed	unspecified	-
+CIVILES	S IH1 V AH0 L Z	librispeech	33508	ARPAbet	unreviewed	unspecified	-
+CLERE	K L ER0	librispeech	34207	ARPAbet	unreviewed	unspecified	-
+CLICKIN	K L IH1 K IH0 N	librispeech	34305	ARPAbet	unreviewed	unspecified	-
+CLIFTY	K L IH1 F T IY0	librispeech	34335	ARPAbet	unreviewed	unspecified	-
+CLOUDING	K L AW1 D IH0 NG	librispeech	34665	ARPAbet	unreviewed	unspecified	-
+CLYTEMNESTRA	K L AY1 T M N AH0 S T R AH0	librispeech	34861	ARPAbet	unreviewed	unspecified	-
+CODGE	K AA1 JH	librispeech	35230	ARPAbet	unreviewed	unspecified	-
+COMPAIN	K AH0 M P AE1 N	librispeech	36453	ARPAbet	unreviewed	unspecified	-
+CONFERMENT	K AH0 N F ER1 M AH0 N T	librispeech	37212	ARPAbet	unreviewed	unspecified	-
+CONFRONTS	K AH0 N F R AH1 N T S	librispeech	37335	ARPAbet	unreviewed	unspecified	-
+CONGRUENT	K AO1 N G R UW0 AH0 N T	librispeech	37431	ARPAbet	unreviewed	unspecified	-
+CONSOLED	K AH0 N S OW1 L D	librispeech	37817	ARPAbet	unreviewed	unspecified	-
+CONSUELO	K AH0 N S W EY1 L OW0	librispeech	37970	ARPAbet	unreviewed	unspecified	-
+CONSUMPTION'S	K AH0 N S AH1 M P SH AH0 N Z	librispeech	38025	ARPAbet	unreviewed	unspecified	-
+CONTADINE	K AA2 N T AH0 D IY1 N	librispeech	38038	ARPAbet	unreviewed	unspecified	-
+CONTENTEDNESS	K AH0 N T EH1 N T IH0 D N AH0 S	librispeech	38122	ARPAbet	unreviewed	unspecified	-
+CONVENTO	K AH0 N V EH1 N T OW0	librispeech	38422	ARPAbet	unreviewed	unspecified	-
+CORNSIDER'BLE	K AO1 R N S IH1 D ER0 B AH0 L	librispeech	39202	ARPAbet	unreviewed	unspecified	-
+CORRUPTER	K ER0 AH1 P T ER0	librispeech	39425	ARPAbet	unreviewed	unspecified	-
+COSINESS	K OW1 Z IY0 N AH0 S	librispeech	39588	ARPAbet	unreviewed	unspecified	-
+COSTUMERY	K AA1 S T UW0 M ER0 IY0	librispeech	39697	ARPAbet	unreviewed	unspecified	-
+COTTONIAN	K OW0 T OW1 N IY0 AH0 N	librispeech	39789	ARPAbet	unreviewed	unspecified	-
+COULEUR	K AW1 L ER1	librispeech	39875	ARPAbet	unreviewed	unspecified	-
+COVIELLE	K OW2 V IY0 EH1 L	librispeech	40347	ARPAbet	unreviewed	unspecified	-
+CRANDALL	K R AE1 N D AH0 L	librispeech	40727	ARPAbet	unreviewed	unspecified	-
+CRIM	K R IH1 M	librispeech	41301	ARPAbet	unreviewed	unspecified	-
+CRISTAL	K R IH1 S T AH0 L	librispeech	41420	ARPAbet	unreviewed	unspecified	-
+CRONES	K R OW1 N Z	librispeech	41618	ARPAbet	unreviewed	unspecified	-
+CRUCHO	K R AH1 CH OW0	librispeech	41915	ARPAbet	unreviewed	unspecified	-
+CRULE	K R UW1 L	librispeech	41984	ARPAbet	unreviewed	unspecified	-
+CRYSTALLIZATION	K R IH1 S T AH0 L AH0 Z EY1 SH AH0 N	librispeech	42130	ARPAbet	unreviewed	unspecified	-
+CUDDIES	K AH1 D IY0 Z	librispeech	42241	ARPAbet	unreviewed	unspecified	-
+CUIR	K IH0 R	librispeech	42299	ARPAbet	unreviewed	unspecified	-
+CUNNER	K AH1 N ER0	librispeech	42520	ARPAbet	unreviewed	unspecified	-
+CURZON	K ER1 Z AA0 N	librispeech	42835	ARPAbet	unreviewed	unspecified	-
+Capetonian	k e ɪ p t o ʊ n i ə n	wikipron-eng	3658	IPA	unreviewed	unspecified	-
+Chamorro	t͡ʃ ə m ɔ ɹ o ʊ	wikipron-eng	4008	IPA	unreviewed	unspecified	-
+Chongming	t͡ʃ ɒ ŋ m ɪ ŋ	wikipron-eng	4306	IPA	unreviewed	unspecified	-
+Chongming	t͡ʃ ʊ ŋ m ɪ ŋ	wikipron-eng	4307	IPA	unreviewed	unspecified	-
+Christopher	k ɹ ɪ s t ə f ɚ	wikipron-eng	4353	IPA	unreviewed	unspecified	-
+Crawford	k ɹ ɑ f ɚ d	wikipron-eng	4801	IPA	unreviewed	unspecified	-
+Crawford	k ɹ ɔ f ɚ d	wikipron-eng	4802	IPA	unreviewed	unspecified	-
+D'ABORD	D AH0 B AO1 R D	librispeech	43252	ARPAbet	unreviewed	unspecified	-
+D'ESTAMPES	D AH0 S T AE0 M P IY1 Z	librispeech	43520	ARPAbet	unreviewed	unspecified	-
+D'OLBREUSE	D ER1 B R UW1 Z	librispeech	43614	ARPAbet	unreviewed	unspecified	-
+DALMAINE	D AA1 L M EY0 N	librispeech	44097	ARPAbet	unreviewed	unspecified	-
+DAMOT	D EY1 M AH0 T	librispeech	44252	ARPAbet	unreviewed	unspecified	-
+DARBYSHIRE	D AA1 R B IH0 SH AY2 R	librispeech	44556	ARPAbet	unreviewed	unspecified	-
+DARLINK	D AA1 R L IH2 NG K	librispeech	44683	ARPAbet	unreviewed	unspecified	-
+DARTWELL	D AA1 R T W EH2 L	librispeech	44782	ARPAbet	unreviewed	unspecified	-
+DEAT	D IY1 T	librispeech	45285	ARPAbet	unreviewed	unspecified	-
+DEATHLANDERS	D EH1 TH L AE2 N D ER0 Z	librispeech	45295	ARPAbet	unreviewed	unspecified	-
+DECEMBER'S	D IH0 S EH1 M B ER0 Z	librispeech	45501	ARPAbet	unreviewed	unspecified	-
+DECOCTED	D IH0 K AA1 K T AH0 D	librispeech	45625	ARPAbet	unreviewed	unspecified	-
+DECRETAL	D IH0 K R IY1 T AH0 L	librispeech	45693	ARPAbet	unreviewed	unspecified	-
+DEFAMES	D IH0 F EY1 M Z	librispeech	45875	ARPAbet	unreviewed	unspecified	-
+DEFENSIVELY	D IH0 F EH1 N S IH0 V L IY0	librispeech	45933	ARPAbet	unreviewed	unspecified	-
+DEFIND	D IH0 F AY1 N D	librispeech	45981	ARPAbet	unreviewed	unspecified	-
+DEMNED	D EH1 M D	librispeech	46643	ARPAbet	unreviewed	unspecified	-
+DENONVILLE'S	D IH0 N OW1 N V IH0 L Z	librispeech	46872	ARPAbet	unreviewed	unspecified	-
+DESERV'D	D IH0 Z ER1 V D	librispeech	47444	ARPAbet	unreviewed	unspecified	-
+DESTROYEST	D IH0 S T R OY1 IH0 S T	librispeech	47715	ARPAbet	unreviewed	unspecified	-
+DIARIES	D AY1 ER0 IY0 Z	librispeech	48396	ARPAbet	unreviewed	unspecified	-
+DIARIES	D AY1 R IY0 Z	librispeech	48397	ARPAbet	unreviewed	unspecified	-
+DIARMAIT	D AY1 R M EY1 T	librispeech	48402	ARPAbet	unreviewed	unspecified	-
+DIATRIBE	D AY1 AH0 T R AY2 B	librispeech	48419	ARPAbet	unreviewed	unspecified	-
+DIMDALE	D IH0 M D EY2 L	librispeech	48938	ARPAbet	unreviewed	unspecified	-
+DISINCLINE	D IH2 S IH0 N K L AY1 N	librispeech	49928	ARPAbet	unreviewed	unspecified	-
+DISSIPATED	D IH1 S AH0 P EY2 T IH0 D	librispeech	50348	ARPAbet	unreviewed	unspecified	-
+DISTRESSIN	D IH0 S T R EH1 S IH0 N	librispeech	50489	ARPAbet	unreviewed	unspecified	-
+DISTRESSINGLY	D IH0 S T R EH1 S IH0 NG L IY0	librispeech	50491	ARPAbet	unreviewed	unspecified	-
+DO'ST	D UW1 S T	librispeech	50832	ARPAbet	unreviewed	unspecified	-
+DOER	D UW1 R	librispeech	51052	ARPAbet	unreviewed	unspecified	-
+DOME	D OW1 M	librispeech	51331	ARPAbet	unreviewed	unspecified	-
+DOMINATING	D AA1 M AH0 N EY2 T IH0 NG	librispeech	51379	ARPAbet	unreviewed	unspecified	-
+DONAGH	D AA1 N AH0 G	librispeech	51463	ARPAbet	unreviewed	unspecified	-
+DONAS	D AA1 N AH0 Z	librispeech	51479	ARPAbet	unreviewed	unspecified	-
+DOOMS	D UW1 M Z	librispeech	51686	ARPAbet	unreviewed	unspecified	-
+DOWNRIVER	D AW2 N R IH1 V ER0	librispeech	52322	ARPAbet	unreviewed	unspecified	-
+DOWSING	D AW1 S IH0 NG	librispeech	52347	ARPAbet	unreviewed	unspecified	-
+DRAKENBERG	D R EY1 K AH0 N B ER0 G	librispeech	52479	ARPAbet	unreviewed	unspecified	-
+DRISCOLLS	D R IH1 S K AA0 L Z	librispeech	52882	ARPAbet	unreviewed	unspecified	-
+DROP	D R AA1 P	librispeech	52987	ARPAbet	unreviewed	unspecified	-
+DROP	D R AO1 P	librispeech	52988	ARPAbet	unreviewed	unspecified	-
+DROPT	D R AA1 P T	librispeech	53008	ARPAbet	unreviewed	unspecified	-
+DUHAN	D UW1 AH0 N	librispeech	53529	ARPAbet	unreviewed	unspecified	-
+DUMBBELL	D AH1 M B EH2 L	librispeech	53637	ARPAbet	unreviewed	unspecified	-
+DURO	D UH1 R OW2	librispeech	54076	ARPAbet	unreviewed	unspecified	-
+DUTY	D UW1 T IY0	librispeech	54216	ARPAbet	unreviewed	unspecified	-
+DUTY	D Y UW1 T IY0	librispeech	54217	ARPAbet	unreviewed	unspecified	-
+Danaus	d æ n e ɪ ə s	wikipron-eng	5110	IPA	unreviewed	unspecified	-
+Druna	d ɹ uː n ə	wikipron-eng	5667	IPA	unreviewed	unspecified	-
+EASY'S	IY1 Z IY0 Z	librispeech	54716	ARPAbet	unreviewed	unspecified	-
+EDENTATA	EH1 D AH0 N T AA1 T AH0	librispeech	55096	ARPAbet	unreviewed	unspecified	-
+EENGLISH	IH1 NG G L IH0 SH	librispeech	55348	ARPAbet	unreviewed	unspecified	-
+ELDERLY	EH1 L D ER0 L IY0	librispeech	55908	ARPAbet	unreviewed	unspecified	-
+ELETTRA	EH1 L EH0 T R AH0	librispeech	56080	ARPAbet	unreviewed	unspecified	-
+ELLMINGTON	EH1 L M IH0 NG T AH0 N	librispeech	56385	ARPAbet	unreviewed	unspecified	-
+ELSPAT	EH1 L S P AE0 T	librispeech	56561	ARPAbet	unreviewed	unspecified	-
+ENCELADUS	EH0 N S EH2 L AH0 D IH0 S	librispeech	57273	ARPAbet	unreviewed	unspecified	-
+ENCYCLOPEDIE	IH0 N S AY2 K L AH0 P IY1 D IY0	librispeech	57413	ARPAbet	unreviewed	unspecified	-
+ENDICOTT'S	EH1 N D IH0 K AA2 T S	librispeech	57468	ARPAbet	unreviewed	unspecified	-
+ENERVATED	EH1 N ER0 V EY2 T IH0 D	librispeech	57565	ARPAbet	unreviewed	unspecified	-
+ENFANT	AA2 N F AA1 N T	librispeech	57576	ARPAbet	unreviewed	unspecified	-
+ENFANT	EH1 N F AA2 N T	librispeech	57577	ARPAbet	unreviewed	unspecified	-
+ENOCH'S	EH1 N AH0 K S	librispeech	57901	ARPAbet	unreviewed	unspecified	-
+ENTENDU	AA0 N T AA1 N D UW1	librispeech	58079	ARPAbet	unreviewed	unspecified	-
+EPAULETTES	EH1 P AO0 L EH1 T S	librispeech	58400	ARPAbet	unreviewed	unspecified	-
+EPH	EH1 F	librispeech	58414	ARPAbet	unreviewed	unspecified	-
+EPHIPPIGERS	IH0 F IH1 P IH0 JH ER0 Z	librispeech	58433	ARPAbet	unreviewed	unspecified	-
+EPITOMISED	IH0 P IH1 T AH0 M AH0 S T	librispeech	58559	ARPAbet	unreviewed	unspecified	-
+EQUI	EH1 K W IY0	librispeech	58654	ARPAbet	unreviewed	unspecified	-
+ERLCORT	ER1 L K AO1 R T	librispeech	58881	ARPAbet	unreviewed	unspecified	-
+ESMERALDA	EH0 S M ER0 AA1 L D AH0	librispeech	59232	ARPAbet	unreviewed	unspecified	-
+ESTOP	IH0 S T AA1 P	librispeech	59523	ARPAbet	unreviewed	unspecified	-
+ETAIENT	IY2 T EY0 AH0 N T	librispeech	59565	ARPAbet	unreviewed	unspecified	-
+EXPREST	IH0 K S P R AH0 S T	librispeech	61233	ARPAbet	unreviewed	unspecified	-
+Elarian	ɛ l ɛ ə ɹ i ə n	wikipron-eng	5992	IPA	unreviewed	unspecified	-
+Eoan	i o ʊ ə n	wikipron-eng	6175	IPA	unreviewed	unspecified	-
+Eris	ɛ ɹ ɪ s	wikipron-eng	6242	IPA	unreviewed	unspecified	-
+Eris	ɪ ə ɹ ɪ s	wikipron-eng	6243	IPA	unreviewed	unspecified	-
+FAKY	F EY1 K IY0	librispeech	62011	ARPAbet	unreviewed	unspecified	-
+FANNED	F AE1 N D	librispeech	62328	ARPAbet	unreviewed	unspecified	-
+FAULD	F AO1 L D	librispeech	62888	ARPAbet	unreviewed	unspecified	-
+FAWNINGLY	F AO1 N IH0 NG L IY0	librispeech	63030	ARPAbet	unreviewed	unspecified	-
+FEARY	F IH1 R IY0	librispeech	63118	ARPAbet	unreviewed	unspecified	-
+FEAZE	F IY1 Z	librispeech	63169	ARPAbet	unreviewed	unspecified	-
+FEELERS	F IY1 L ER0 Z	librispeech	63297	ARPAbet	unreviewed	unspecified	-
+FEIGN'D	F EY1 N D	librispeech	63340	ARPAbet	unreviewed	unspecified	-
+FERRIERA	F ER0 IH1 R AH0	librispeech	63908	ARPAbet	unreviewed	unspecified	-
+FERRINGHALL	F EH1 R IH0 NG HH AO2 L	librispeech	63914	ARPAbet	unreviewed	unspecified	-
+FIDDLECUMDOO	F IH1 D AH0 L K AH0 M D UW1	librispeech	64247	ARPAbet	unreviewed	unspecified	-
+FIGHTIN	F AY1 T IH0 N	librispeech	64434	ARPAbet	unreviewed	unspecified	-
+FIREBRAND	F AY1 ER0 B R AE2 N D	librispeech	64888	ARPAbet	unreviewed	unspecified	-
+FITCH'S	F IH1 CH IH0 Z	librispeech	65105	ARPAbet	unreviewed	unspecified	-
+FLA	F L AH0	librispeech	65253	ARPAbet	unreviewed	unspecified	-
+FLATTENED	F L AE1 T AH0 N D	librispeech	65500	ARPAbet	unreviewed	unspecified	-
+FOIL	F OY1 L	librispeech	66440	ARPAbet	unreviewed	unspecified	-
+FOLLETTE	F AA2 L EH1 T	librispeech	66548	ARPAbet	unreviewed	unspecified	-
+FONTRAILLES	F AA2 N T R EY1 L Z	librispeech	66670	ARPAbet	unreviewed	unspecified	-
+FOSTELLE	F AA1 S T AH0 L	librispeech	67573	ARPAbet	unreviewed	unspecified	-
+FRANKAU	F R AE1 NG K AW0	librispeech	68034	ARPAbet	unreviewed	unspecified	-
+FRANKLYN'S	F R AE1 NG K L IH0 N Z	librispeech	68067	ARPAbet	unreviewed	unspecified	-
+FRATERNIZED	F R AE1 T ER0 N AY2 Z D	librispeech	68139	ARPAbet	unreviewed	unspecified	-
+FRED'S	F R EH1 D Z	librispeech	68214	ARPAbet	unreviewed	unspecified	-
+FRINCH	F R IH1 N CH	librispeech	68723	ARPAbet	unreviewed	unspecified	-
+FRINDS	F R AY1 N D Z	librispeech	68728	ARPAbet	unreviewed	unspecified	-
+Frances	f ɹ æ n s ɪ z	wikipron-eng	6824	IPA	unreviewed	unspecified	-
+GABOR	G AH0 B AO1 R	librispeech	69780	ARPAbet	unreviewed	unspecified	-
+GAEV	G EY1 V	librispeech	69862	ARPAbet	unreviewed	unspecified	-
+GAHAN'S	G AA0 HH AA1 N Z	librispeech	69907	ARPAbet	unreviewed	unspecified	-
+GALLARDON	G AA0 L AA1 R D AH0 N	librispeech	70120	ARPAbet	unreviewed	unspecified	-
+GARGANTUA	G AA0 R G AE1 N CH UW0 AH0	librispeech	70668	ARPAbet	unreviewed	unspecified	-
+GEDALYEH	G EH1 D L Y AH0	librispeech	71412	ARPAbet	unreviewed	unspecified	-
+GENERALIZATIONS	JH EH2 N ER0 AH0 L AH0 Z EY1 SH AH0 N Z	librispeech	71638	ARPAbet	unreviewed	unspecified	-
+GENERALIZATIONS	JH EH2 N R AH0 L AH0 Z EY1 SH AH0 N Z	librispeech	71639	ARPAbet	unreviewed	unspecified	-
+GEOLOGIST'S	JH IY0 AA1 L AH0 JH AH0 S T S	librispeech	71908	ARPAbet	unreviewed	unspecified	-
+GETTEN	G EH1 T AH0 N	librispeech	72260	ARPAbet	unreviewed	unspecified	-
+GISULF	JH IH1 S UW0 L F	librispeech	73158	ARPAbet	unreviewed	unspecified	-
+GLENVILLE	G L EH1 N V IH0 L	librispeech	73642	ARPAbet	unreviewed	unspecified	-
+GODWARD	G AA1 D W ER0 D	librispeech	74257	ARPAbet	unreviewed	unspecified	-
+GONGOLY	G AA1 NG G AH0 L IY0	librispeech	74603	ARPAbet	unreviewed	unspecified	-
+GORKY	G AO1 R K IY0	librispeech	74931	ARPAbet	unreviewed	unspecified	-
+GORLA	G AO1 R L AH0	librispeech	74933	ARPAbet	unreviewed	unspecified	-
+GOVERNMENTS	G AH1 V ER0 M AH0 N T S	librispeech	75286	ARPAbet	unreviewed	unspecified	-
+GOVERNMENTS	G AH1 V ER0 N M AH0 N T S	librispeech	75287	ARPAbet	unreviewed	unspecified	-
+GRADUATE'S	G R AE1 JH AH0 W AH0 T S	librispeech	75456	ARPAbet	unreviewed	unspecified	-
+GRANTHAMS	G R AE1 N TH AH0 M Z	librispeech	75868	ARPAbet	unreviewed	unspecified	-
+GRATITOOD	G R AE1 T AH0 T UH1 D	librispeech	76008	ARPAbet	unreviewed	unspecified	-
+GREEDY	G R IY1 D IY0	librispeech	76274	ARPAbet	unreviewed	unspecified	-
+GREEVY	G R IY1 V IY0	librispeech	76406	ARPAbet	unreviewed	unspecified	-
+GRENADE	G R AH0 N EY1 D	librispeech	76477	ARPAbet	unreviewed	unspecified	-
+GREYLE'S	G R EY1 L Z	librispeech	76599	ARPAbet	unreviewed	unspecified	-
+GRUNTERS	G R AH1 N T ER0 Z	librispeech	77381	ARPAbet	unreviewed	unspecified	-
+GULP	G AH1 L P	librispeech	78007	ARPAbet	unreviewed	unspecified	-
+GUSTA'S	G AH1 S T AH0 Z	librispeech	78286	ARPAbet	unreviewed	unspecified	-
+Gabrish	ɡ æ b ɹ ɪ ʃ	wikipron-eng	7052	IPA	unreviewed	unspecified	-
+Gadite	ɡ æ d a ɪ t	wikipron-eng	7063	IPA	unreviewed	unspecified	-
+Gigi	d͡ʒ i d͡ʒ i	wikipron-eng	7355	IPA	unreviewed	unspecified	-
+HAGAN'S	HH EY1 G AH0 N Z	librispeech	78940	ARPAbet	unreviewed	unspecified	-
+HAMMERER	HH AE1 M ER0 ER0	librispeech	79580	ARPAbet	unreviewed	unspecified	-
+HANNO'S	HH AE1 N OW0 Z	librispeech	79984	ARPAbet	unreviewed	unspecified	-
+HARASSES	HH ER0 AE1 S IH0 Z	librispeech	80154	ARPAbet	unreviewed	unspecified	-
+HARDNESSES	HH AA1 R D N AH0 S IH0 Z	librispeech	80281	ARPAbet	unreviewed	unspecified	-
+HARDOUIN	HH AA1 R D OW0 AH0 N	librispeech	80285	ARPAbet	unreviewed	unspecified	-
+HARRODS	HH EH1 R AH0 D Z	librispeech	80655	ARPAbet	unreviewed	unspecified	-
+HAVERSTOCK	HH EY1 V ER0 S T AA0 K	librispeech	81268	ARPAbet	unreviewed	unspecified	-
+HAZELL	HH AE1 Z AH0 L	librispeech	81528	ARPAbet	unreviewed	unspecified	-
+HAZES	HH EY1 Z AH0 Z	librispeech	81543	ARPAbet	unreviewed	unspecified	-
+HEADINGS	HH EH1 D IH0 NG Z	librispeech	81632	ARPAbet	unreviewed	unspecified	-
+HELKA	HH EH1 L K AH0	librispeech	82398	ARPAbet	unreviewed	unspecified	-
+HERAPATH	HH ER1 AH0 P AE2 TH	librispeech	82891	ARPAbet	unreviewed	unspecified	-
+HEREDITAMENTS	HH ER0 EH1 D AH0 T AH0 M AH0 N T S	librispeech	82994	ARPAbet	unreviewed	unspecified	-
+HERONS	HH EH1 R AH0 N Z	librispeech	83202	ARPAbet	unreviewed	unspecified	-
+HERZEGOVINIAN	HH ER2 T S AH0 G OW0 V IY1 N IY0 AH0 N	librispeech	83324	ARPAbet	unreviewed	unspecified	-
+HEXTRA	HH EH1 K S T R AH0	librispeech	83519	ARPAbet	unreviewed	unspecified	-
+HIBBERT	HH IH1 B ER0 T	librispeech	83588	ARPAbet	unreviewed	unspecified	-
+HISTOIRES	HH IH0 S T W AA2 Z	librispeech	84368	ARPAbet	unreviewed	unspecified	-
+HISTORIAE	HH IH0 S T AO1 R IY0 AH0	librispeech	84372	ARPAbet	unreviewed	unspecified	-
+HOBDEN	HH AA1 B D AH0 N	librispeech	84560	ARPAbet	unreviewed	unspecified	-
+HOGBACKS	HH AA1 G B AE2 K S	librispeech	84745	ARPAbet	unreviewed	unspecified	-
+HOLT	HH OW1 L T	librispeech	85104	ARPAbet	unreviewed	unspecified	-
+HOMOGENEOUSNESS	HH OW2 M AH0 JH IY1 N Y AH0 S N AH0 S	librispeech	85269	ARPAbet	unreviewed	unspecified	-
+HOPEWOOD	HH OW1 P W UH2 D	librispeech	85614	ARPAbet	unreviewed	unspecified	-
+HORSFORD	HH AO1 R S F ER0 D	librispeech	85908	ARPAbet	unreviewed	unspecified	-
+HUDSON'S	HH AH1 D S AH0 N Z	librispeech	86529	ARPAbet	unreviewed	unspecified	-
+HUH	HH AH1	librispeech	86635	ARPAbet	unreviewed	unspecified	-
+HUMIDITY	HH Y UW0 M IH1 D AH0 T IY0	librispeech	86814	ARPAbet	unreviewed	unspecified	-
+HUNTERCOMBE	HH AH1 N T ER0 K AH0 M	librispeech	87025	ARPAbet	unreviewed	unspecified	-
+HVALROSS	HH V AH0 L R OW1 S	librispeech	87353	ARPAbet	unreviewed	unspecified	-
+HYPERBOLICALLY	HH AY2 P ER0 B AA1 L IH0 K L IY0	librispeech	87546	ARPAbet	unreviewed	unspecified	-
+Habsburg	h æ p s b ɜː ɹ ɡ	wikipron-eng	7840	IPA	unreviewed	unspecified	-
+Hardy	h ɑ ɹ d i	wikipron-eng	8008	IPA	unreviewed	unspecified	-
+Heligoland	h ɛ l ɪ ɡ o ʊ l æ n d	wikipron-eng	8202	IPA	unreviewed	unspecified	-
+Hierocles	h a ɪ ə ɹ ə k l iː z	wikipron-eng	8350	IPA	unreviewed	unspecified	-
+Houjie	h o ʊ d͡ʒ j e ɪ	wikipron-eng	8579	IPA	unreviewed	unspecified	-
+I'N	AY1 AH0 N	librispeech	87679	ARPAbet	unreviewed	unspecified	-
+IDLES	AY1 D AH0 L Z	librispeech	87986	ARPAbet	unreviewed	unspecified	-
+IGNARA	IH0 G N AA1 R AH0	librispeech	88100	ARPAbet	unreviewed	unspecified	-
+IGNORES	IH0 G N AO1 R Z	librispeech	88145	ARPAbet	unreviewed	unspecified	-
+IHO	AY1 HH OW0	librispeech	88174	ARPAbet	unreviewed	unspecified	-
+ILFORD	IH1 L F ER0 D	librispeech	88254	ARPAbet	unreviewed	unspecified	-
+ILUMA	AY0 L UW1 M AH0	librispeech	88444	ARPAbet	unreviewed	unspecified	-
+IMPERIALIST	IH0 M P IH1 R IY0 AH0 L IH0 S T	librispeech	88843	ARPAbet	unreviewed	unspecified	-
+IMPRECATORY	IH0 M P R EH2 K AH0 T AO2 R IY0	librispeech	89051	ARPAbet	unreviewed	unspecified	-
+IMPROBITY	IH0 M P R OW1 B AH0 T IY0	librispeech	89109	ARPAbet	unreviewed	unspecified	-
+INCONVENIENCIES	IH2 N K AH0 N V IY1 N Y AH0 N S IY0 Z	librispeech	89586	ARPAbet	unreviewed	unspecified	-
+INCREDULITY	IH2 N K R AH0 D UW1 L IH0 T IY0	librispeech	89634	ARPAbet	unreviewed	unspecified	-
+INDITING	IH0 N D AY1 T IH0 NG	librispeech	89916	ARPAbet	unreviewed	unspecified	-
+INEFFABLY	IH0 N EH1 F AH0 B L IY0	librispeech	90061	ARPAbet	unreviewed	unspecified	-
+INFLAMMABILITY	IH0 N F L AE1 M AH0 B IH1 L IH0 T IY0	librispeech	90306	ARPAbet	unreviewed	unspecified	-
+INSTATEMENT	IH0 N S T EY1 T M AH0 N T	librispeech	91139	ARPAbet	unreviewed	unspecified	-
+INTERGALACTIC	IH2 N T ER0 G AH0 L AE1 K T IH0 K	librispeech	91537	ARPAbet	unreviewed	unspecified	-
+INTERPENETRATING	IH0 N T ER1 P EH1 N AH0 T R EY2 T IH0 NG	librispeech	91676	ARPAbet	unreviewed	unspecified	-
+INVADED	IH0 N V EY1 D AH0 D	librispeech	92036	ARPAbet	unreviewed	unspecified	-
+INVADED	IH0 N V EY1 D IH0 D	librispeech	92037	ARPAbet	unreviewed	unspecified	-
+INVOLVEMENT	IH0 N V AA1 L V M AH0 N T	librispeech	92213	ARPAbet	unreviewed	unspecified	-
+IPSO	IH1 P S OW0	librispeech	92330	ARPAbet	unreviewed	unspecified	-
+IRE	AY1 R	librispeech	92373	ARPAbet	unreviewed	unspecified	-
+IRRELIGION	IH2 R IH0 L IH1 JH AH0 N	librispeech	92548	ARPAbet	unreviewed	unspecified	-
+ISSACHAR'S	IH1 S AH0 K AA1 R Z	librispeech	92917	ARPAbet	unreviewed	unspecified	-
+ITLL	IH1 T AH0 L	librispeech	93082	ARPAbet	unreviewed	unspecified	-
+Issacharite	ɪ s ə k ɑ ɹ a ɪ t	wikipron-eng	9132	IPA	unreviewed	unspecified	-
+Issacharite	ɪ s ə k ɚ a ɪ t	wikipron-eng	9133	IPA	unreviewed	unspecified	-
+JABOS	JH AE1 B OW0 Z	librispeech	93303	ARPAbet	unreviewed	unspecified	-
+JADWIGA	JH AE1 D W IH0 G AH0	librispeech	93474	ARPAbet	unreviewed	unspecified	-
+JAGIELLO	JH AA0 JH EH1 L OW0	librispeech	93527	ARPAbet	unreviewed	unspecified	-
+JAUNTINESS	JH AO1 N T IY0 N AH0 S	librispeech	94026	ARPAbet	unreviewed	unspecified	-
+JELLALABAD	JH EH1 L AE1 L AH0 B AE0 D	librispeech	94288	ARPAbet	unreviewed	unspecified	-
+JENKINTOWN	JH EH1 NG K AH0 N T AW2 N	librispeech	94356	ARPAbet	unreviewed	unspecified	-
+JESSAMY	JH EH1 S AH0 M IY0	librispeech	94549	ARPAbet	unreviewed	unspecified	-
+JETTERSVILLE	JH EH1 T ER0 Z V IH2 L	librispeech	94624	ARPAbet	unreviewed	unspecified	-
+JINES	JH AY1 N Z	librispeech	94825	ARPAbet	unreviewed	unspecified	-
+JOMO	d͡ʒ o ʊ m o ʊ	wikipron-eng	9194	IPA	unreviewed	unspecified	-
+JOPP'S	JH AA1 P S	librispeech	95325	ARPAbet	unreviewed	unspecified	-
+JUANA	HH W AA1 N AH0	librispeech	95641	ARPAbet	unreviewed	unspecified	-
+JUANA	W AA1 N AH0	librispeech	95642	ARPAbet	unreviewed	unspecified	-
+JULLUNDER	JH UW1 L AH1 N D ER0	librispeech	95912	ARPAbet	unreviewed	unspecified	-
+JUSTIFYING	JH AH1 S T AH0 F AY2 IH0 NG	librispeech	96150	ARPAbet	unreviewed	unspecified	-
+Jamul	h ɑː m uː l	wikipron-eng	9268	IPA	unreviewed	unspecified	-
+Jèrriais	ʒ ɛ ɹ i e ɪ	wikipron-eng	9731	IPA	unreviewed	unspecified	-
+KEEPSAKE	K IY1 P S EY2 K	librispeech	97436	ARPAbet	unreviewed	unspecified	-
+KERBALAY	K ER1 B AH0 L EY2	librispeech	97869	ARPAbet	unreviewed	unspecified	-
+KERRIDGES	K EH1 R IH0 JH IH0 Z	librispeech	97965	ARPAbet	unreviewed	unspecified	-
+KIBITKA	K IH0 B IH1 T K AH0	librispeech	98321	ARPAbet	unreviewed	unspecified	-
+KINGHOOD	K IH1 NG HH UH2 D	librispeech	98734	ARPAbet	unreviewed	unspecified	-
+KINMONT	K IH1 N M AA2 N T	librispeech	98815	ARPAbet	unreviewed	unspecified	-
+KINTUCKY	K IH1 N T AH1 K IY0	librispeech	98872	ARPAbet	unreviewed	unspecified	-
+KNAPDALE	N AE1 P D EY2 L	librispeech	99378	ARPAbet	unreviewed	unspecified	-
+KRAMER	K R EY1 M ER0	librispeech	100255	ARPAbet	unreviewed	unspecified	-
+KRISS	K R IH1 S	librispeech	100369	ARPAbet	unreviewed	unspecified	-
+KUBOKO	K UW0 B OW1 K OW0	librispeech	100496	ARPAbet	unreviewed	unspecified	-
+KULLAK	K AH1 L AH0 K	librispeech	100566	ARPAbet	unreviewed	unspecified	-
+KUTOWSKI	K UW2 T AO1 F S K IY0	librispeech	100737	ARPAbet	unreviewed	unspecified	-
+Kay	k e ɪ	wikipron-eng	9929	IPA	unreviewed	unspecified	-
+Kosaraju	k o ʊ s ə ɹ ɑ d͡ʒ u	wikipron-eng	10320	IPA	unreviewed	unspecified	-
+Krakow	k ɹ æ k a ʊ	wikipron-eng	10349	IPA	unreviewed	unspecified	-
+Krakow	k ɹ æ k o ʊ	wikipron-eng	10350	IPA	unreviewed	unspecified	-
+Krakow	k ɹ ɑ k a ʊ	wikipron-eng	10351	IPA	unreviewed	unspecified	-
+Krakow	k ɹ ɑ k o ʊ	wikipron-eng	10352	IPA	unreviewed	unspecified	-
+L'ORAGE	L AO0 R EY1 JH	librispeech	101069	ARPAbet	unreviewed	unspecified	-
+L'S	EH1 L Z	librispeech	101081	ARPAbet	unreviewed	unspecified	-
+LAIN	L EY1 N	librispeech	101616	ARPAbet	unreviewed	unspecified	-
+LAMBETH	L AE1 M B IH0 TH	librispeech	101784	ARPAbet	unreviewed	unspecified	-
+LAMINGTON	L EY1 M IH0 NG T AH0 N	librispeech	101846	ARPAbet	unreviewed	unspecified	-
+LANDALE'S	L AE1 N D EY2 L Z	librispeech	102010	ARPAbet	unreviewed	unspecified	-
+LARRABEE	L AE1 R AH0 B IY0	librispeech	102635	ARPAbet	unreviewed	unspecified	-
+LAUE'S	L AW1 IY0 Z	librispeech	102994	ARPAbet	unreviewed	unspecified	-
+LAYMEN	L EY1 M AH0 N	librispeech	103372	ARPAbet	unreviewed	unspecified	-
+LEDHA	L EH1 D AH0	librispeech	103786	ARPAbet	unreviewed	unspecified	-
+LESCUN	L AH0 S K UW1 N	librispeech	104612	ARPAbet	unreviewed	unspecified	-
+LIFEGUARDSMEN	L AY1 F G AA2 R D Z M IH0 N	librispeech	105422	ARPAbet	unreviewed	unspecified	-
+LIL	L IH1 L	librispeech	105606	ARPAbet	unreviewed	unspecified	-
+LINARIA	L IH0 N EH1 R IY0 AH0	librispeech	105822	ARPAbet	unreviewed	unspecified	-
+LIQUIDITY	L IH0 K W IH1 D AH0 T IY0	librispeech	106199	ARPAbet	unreviewed	unspecified	-
+LIQUIDITY	L IH0 K W IH1 D IH0 T IY0	librispeech	106200	ARPAbet	unreviewed	unspecified	-
+LITTER	L IH1 T ER0	librispeech	106433	ARPAbet	unreviewed	unspecified	-
+LOAF'S	L OW1 F S	librispeech	106717	ARPAbet	unreviewed	unspecified	-
+LOAFER'S	L OW1 F ER0 Z	librispeech	106721	ARPAbet	unreviewed	unspecified	-
+LOBBIED	L AA1 B IY0 D	librispeech	106761	ARPAbet	unreviewed	unspecified	-
+LOCKYER'S	L AA1 K Y ER0 Z	librispeech	106918	ARPAbet	unreviewed	unspecified	-
+LOOKUP	L UH1 K AH0 P	librispeech	107475	ARPAbet	unreviewed	unspecified	-
+LORIES	L AO1 R IY0 Z	librispeech	107673	ARPAbet	unreviewed	unspecified	-
+LOTZEN	L OW1 T Z AH0 N	librispeech	107847	ARPAbet	unreviewed	unspecified	-
+LUDMILLA	L AH0 D M IH1 L AH0	librispeech	108422	ARPAbet	unreviewed	unspecified	-
+LUNCHING	L AH1 N CH IH0 NG	librispeech	108694	ARPAbet	unreviewed	unspecified	-
+LUNGERN	L AH1 NG ER0 N	librispeech	108729	ARPAbet	unreviewed	unspecified	-
+LYLE'S	L AY1 L Z	librispeech	109142	ARPAbet	unreviewed	unspecified	-
+LYONESSE	L AY1 AH0 N EH0 S	librispeech	109216	ARPAbet	unreviewed	unspecified	-
+M'CREADY	M K R EH1 D IY0	librispeech	109361	ARPAbet	unreviewed	unspecified	-
+MAANELAND	M AA1 N AH0 L AH0 N D	librispeech	109533	ARPAbet	unreviewed	unspecified	-
+MABELL	M AA1 B EH0 L	librispeech	109553	ARPAbet	unreviewed	unspecified	-
+MABRUKI	M AE1 B R UW1 K IY0	librispeech	109570	ARPAbet	unreviewed	unspecified	-
+MADDENINGLY	M AE1 D AH0 N IH0 NG L IY0	librispeech	110006	ARPAbet	unreviewed	unspecified	-
+MADDENINGLY	M AE1 D N IH0 NG L IY0	librispeech	110007	ARPAbet	unreviewed	unspecified	-
+MAESTROS	M EH1 S T R OW0 Z	librispeech	110188	ARPAbet	unreviewed	unspecified	-
+MAETERLINCK	M AA0 EH1 T ER0 L IH1 NG K	librispeech	110189	ARPAbet	unreviewed	unspecified	-
+MALLARME	M AE2 L AA1 R M	librispeech	111207	ARPAbet	unreviewed	unspecified	-
+MANCO	M AE1 NG K OW0	librispeech	111560	ARPAbet	unreviewed	unspecified	-
+MAPLEWOOD	M EY1 P AH0 L W UH2 D	librispeech	112210	ARPAbet	unreviewed	unspecified	-
+MARDI	M AA1 R D IY0	librispeech	112476	ARPAbet	unreviewed	unspecified	-
+MARECHAUX	M AE1 R IH0 SH OW1	librispeech	112503	ARPAbet	unreviewed	unspecified	-
+MARIAR	M AA0 R IY0 AA1 R	librispeech	112662	ARPAbet	unreviewed	unspecified	-
+MARONI'S	M AA0 R OW1 N IY0 Z	librispeech	113016	ARPAbet	unreviewed	unspecified	-
+MARRYAT	M EH1 R Y AA1 T	librispeech	113130	ARPAbet	unreviewed	unspecified	-
+MARSHELY	M AA1 R SH L IY0	librispeech	113185	ARPAbet	unreviewed	unspecified	-
+MARTHANA	M AA1 R TH AH0 N AH0	librispeech	113271	ARPAbet	unreviewed	unspecified	-
+MARTINDALE	M AA1 R T IH0 N D EY0 L	librispeech	113310	ARPAbet	unreviewed	unspecified	-
+MARTLETT	M AA1 R T L IH0 T	librispeech	113354	ARPAbet	unreviewed	unspecified	-
+MASSARLI	M AA0 S AA1 R L IY0	librispeech	113658	ARPAbet	unreviewed	unspecified	-
+MASSIMILLA	M AA0 S IY0 M IH1 L AH0	librispeech	113701	ARPAbet	unreviewed	unspecified	-
+MATTERHORN	M AE1 T ER0 HH ER0 N	librispeech	114107	ARPAbet	unreviewed	unspecified	-
+MAURO	M AO1 R OW0	librispeech	114327	ARPAbet	unreviewed	unspecified	-
+MAWK	M AO1 K	librispeech	114397	ARPAbet	unreviewed	unspecified	-
+MCDF	ɛ m s ɪ d ɪ ɛ f	wikipron-eng	11407	IPA	unreviewed	unspecified	-
+MEANWHILE	M IY1 N W AY2 L	librispeech	114800	ARPAbet	unreviewed	unspecified	-
+MEDITATE	M EH1 D AH0 T EY2 T	librispeech	115055	ARPAbet	unreviewed	unspecified	-
+MELK	M EH1 L K	librispeech	115545	ARPAbet	unreviewed	unspecified	-
+MELVIL	M EH1 L V AH0 L	librispeech	115675	ARPAbet	unreviewed	unspecified	-
+MENTHE	M EH2 N TH	librispeech	116002	ARPAbet	unreviewed	unspecified	-
+METALLURGY	M EH1 T AH0 L ER0 JH IY0	librispeech	116653	ARPAbet	unreviewed	unspecified	-
+MILLEDGEVILLE	M IH1 L IH0 JH V IH0 L	librispeech	117587	ARPAbet	unreviewed	unspecified	-
+MIMILE	M IH1 M IH0 L	librispeech	117800	ARPAbet	unreviewed	unspecified	-
+MIRST	M ER1 S T	librispeech	118311	ARPAbet	unreviewed	unspecified	-
+MISDEMEANANT	M IH2 S D AH0 M IY1 N AH0 N T	librispeech	118441	ARPAbet	unreviewed	unspecified	-
+MISKA'S	M IH1 S K AH0 Z	librispeech	118565	ARPAbet	unreviewed	unspecified	-
+MISPRIZED	M IH0 S P R AY1 Z D	librispeech	118611	ARPAbet	unreviewed	unspecified	-
+MITIA	M IY1 SH AH0	librispeech	118898	ARPAbet	unreviewed	unspecified	-
+MODER	M OW1 D ER0	librispeech	119175	ARPAbet	unreviewed	unspecified	-
+MODISHLY	M AA1 D IH0 SH L IY0	librispeech	119240	ARPAbet	unreviewed	unspecified	-
+MOKHALA	M AA1 K HH AA1 L AH0	librispeech	119475	ARPAbet	unreviewed	unspecified	-
+MONASTICON	M AH0 N AE1 S T IH0 K AA2 N	librispeech	119730	ARPAbet	unreviewed	unspecified	-
+MONETHS	M OW0 N EY1 TH S	librispeech	119816	ARPAbet	unreviewed	unspecified	-
+MONREALE	M AA1 N R IY2 L	librispeech	120056	ARPAbet	unreviewed	unspecified	-
+MONTREUIL	M AA0 N T R UW0 L	librispeech	120354	ARPAbet	unreviewed	unspecified	-
+MOONLIGHT'S	M UW1 N L AY2 T S	librispeech	120468	ARPAbet	unreviewed	unspecified	-
+MORONEY	M ER0 OW1 N IY0	librispeech	120961	ARPAbet	unreviewed	unspecified	-
+MOTORING	M OW1 T ER0 IH0 NG	librispeech	121400	ARPAbet	unreviewed	unspecified	-
+MULEBACK	M Y UW1 L B AE2 K	librispeech	122132	ARPAbet	unreviewed	unspecified	-
+MUMSIE	M AH1 M Z IY0	librispeech	122339	ARPAbet	unreviewed	unspecified	-
+MUSICA	M Y UW1 Z IH0 K AH0	librispeech	122754	ARPAbet	unreviewed	unspecified	-
+MUSOLINO	M UW0 S OW0 L IY1 N OW0	librispeech	122824	ARPAbet	unreviewed	unspecified	-
+Mahajanapada	m ɑ h ə d͡ʒ ɑ n ə p ɑ d ə	wikipron-eng	11571	IPA	unreviewed	unspecified	-
+Mahajanapada	m ə h ə d͡ʒ ə n ə p ə d ə	wikipron-eng	11572	IPA	unreviewed	unspecified	-
+Mastercard	m æ s t ə k ɑː d	wikipron-eng	11978	IPA	unreviewed	unspecified	-
+Mastercard	m æ s t ə k ɑː ɹ d	wikipron-eng	11979	IPA	unreviewed	unspecified	-
+Mastercard	m æ s t ə ɹ k ɑː d	wikipron-eng	11980	IPA	unreviewed	unspecified	-
+Mastercard	m æ s t ə ɹ k ɑː ɹ d	wikipron-eng	11981	IPA	unreviewed	unspecified	-
+Mastercard	m ɑː s t ə k ɑː d	wikipron-eng	11982	IPA	unreviewed	unspecified	-
+Mastercard	m ɑː s t ə k ɑː ɹ d	wikipron-eng	11983	IPA	unreviewed	unspecified	-
+Mastercard	m ɑː s t ə ɹ k ɑː d	wikipron-eng	11984	IPA	unreviewed	unspecified	-
+Mastercard	m ɑː s t ə ɹ k ɑː ɹ d	wikipron-eng	11985	IPA	unreviewed	unspecified	-
+Mausoleum	m ɔ s ə l i ə m	wikipron-eng	12025	IPA	unreviewed	unspecified	-
+Merstham	m ɜː s t ə m	wikipron-eng	12323	IPA	unreviewed	unspecified	-
+Messier	m ɛ s i e ɪ	wikipron-eng	12342	IPA	unreviewed	unspecified	-
+Montjuïc	m ɒ n t ʒ uː iː k	wikipron-eng	12713	IPA	unreviewed	unspecified	-
+Montjuïc	m ɒ n ʒ uː iː k	wikipron-eng	12714	IPA	unreviewed	unspecified	-
+NAMING	N EY1 M IH0 NG	librispeech	123581	ARPAbet	unreviewed	unspecified	-
+NASALS	N EY1 Z AH0 L Z	librispeech	123894	ARPAbet	unreviewed	unspecified	-
+NASI	N AA1 S IY0	librispeech	123915	ARPAbet	unreviewed	unspecified	-
+NAST	N AE1 S T	librispeech	123943	ARPAbet	unreviewed	unspecified	-
+NAZRO	N AE1 Z R OW0	librispeech	124341	ARPAbet	unreviewed	unspecified	-
+NEAMTZU	N IY1 M T Z UW0	librispeech	124374	ARPAbet	unreviewed	unspecified	-
+NECKE	N EH1 K	librispeech	124511	ARPAbet	unreviewed	unspecified	-
+NECKER	N EH1 K ER0	librispeech	124514	ARPAbet	unreviewed	unspecified	-
+NEGRE	N EH1 G ER0	librispeech	124737	ARPAbet	unreviewed	unspecified	-
+NESTA	N EH1 S T AH0	librispeech	125096	ARPAbet	unreviewed	unspecified	-
+NIDUNG	N IY1 D AH0 NG	librispeech	125759	ARPAbet	unreviewed	unspecified	-
+NIMMUR	N IH1 M ER0	librispeech	126030	ARPAbet	unreviewed	unspecified	-
+NITCH	N IH1 CH	librispeech	126205	ARPAbet	unreviewed	unspecified	-
+NITRIC	N AY1 T R IH0 K	librispeech	126227	ARPAbet	unreviewed	unspecified	-
+NOMINATE	N AA1 M AH0 N AH0 T	librispeech	126559	ARPAbet	unreviewed	unspecified	-
+NOMINATE	N AA1 M AH0 N EY2 T	librispeech	126560	ARPAbet	unreviewed	unspecified	-
+NORDECK'S	N AO1 R D EH0 K S	librispeech	126747	ARPAbet	unreviewed	unspecified	-
+NORTHEND	N AO1 R TH EH2 N D	librispeech	126903	ARPAbet	unreviewed	unspecified	-
+NOVEMBER	N OW0 V EH1 M B ER0	librispeech	127241	ARPAbet	unreviewed	unspecified	-
+NUZZLING	N AH1 Z AH0 L IH0 NG	librispeech	127673	ARPAbet	unreviewed	unspecified	-
+Norwalk	n ɔ ɹ w ɔː k	wikipron-eng	13540	IPA	unreviewed	unspecified	-
+Norwalk	n ɔː ɹ w ɔː k	wikipron-eng	13541	IPA	unreviewed	unspecified	-
+Novovolodymyrivka	n ɔː v ə ʊ v ɒ l ɒ d ɪ m ɪ ɹ i v k ə	wikipron-eng	13568	IPA	unreviewed	unspecified	-
+O'CLOCK'S	OW0 K L AA1 K S	librispeech	127775	ARPAbet	unreviewed	unspecified	-
+OAKBY	OW1 K B IY0	librispeech	128072	ARPAbet	unreviewed	unspecified	-
+OAKENDALE	OW1 K AH0 N D EY2 L	librispeech	128078	ARPAbet	unreviewed	unspecified	-
+OBDURATE	AA1 B D ER0 AH0 T	librispeech	128156	ARPAbet	unreviewed	unspecified	-
+OBUS	OW1 B AH0 S	librispeech	128455	ARPAbet	unreviewed	unspecified	-
+ODD'S	AA1 D Z	librispeech	128659	ARPAbet	unreviewed	unspecified	-
+OEIL	IY1 L	librispeech	128778	ARPAbet	unreviewed	unspecified	-
+OFFICIIS	AH0 F IH1 SH IY0 IH0 Z	librispeech	128907	ARPAbet	unreviewed	unspecified	-
+OFFUTT'S	AA1 F AH0 T S	librispeech	128942	ARPAbet	unreviewed	unspecified	-
+OLDIN	OW1 L D IH0 N	librispeech	129264	ARPAbet	unreviewed	unspecified	-
+OLGA'S	OW1 L G AH0 Z	librispeech	129332	ARPAbet	unreviewed	unspecified	-
+OLIDAY	AA1 L IH0 D EY2	librispeech	129337	ARPAbet	unreviewed	unspecified	-
+OOOO	UW1 UW2	librispeech	129869	ARPAbet	unreviewed	unspecified	-
+ORVIL	AO1 R V AH0 L	librispeech	130875	ARPAbet	unreviewed	unspecified	-
+OSIP	AA1 S IH0 P	librispeech	130962	ARPAbet	unreviewed	unspecified	-
+OTTO'S	AA1 T OW2 Z	librispeech	131279	ARPAbet	unreviewed	unspecified	-
+OURANG	OW0 UH0 R AA1 NG	librispeech	131397	ARPAbet	unreviewed	unspecified	-
+OVERSEAS	OW1 V ER0 S IY1 Z	librispeech	132083	ARPAbet	unreviewed	unspecified	-
+OYL	OY1 L	librispeech	132409	ARPAbet	unreviewed	unspecified	-
+Occopirmus	ɒ k ə p ɪ ɹ m ə s	wikipron-eng	13709	IPA	unreviewed	unspecified	-
+Occopirmus	ʊ k ə p ɪ ɹ m ə s	wikipron-eng	13710	IPA	unreviewed	unspecified	-
+Oxford	ɑ k s f ɚ d	wikipron-eng	14000	IPA	unreviewed	unspecified	-
+PADRON	P AE1 D R AH0 N	librispeech	132690	ARPAbet	unreviewed	unspecified	-
+PAINED	P EY1 N D	librispeech	132817	ARPAbet	unreviewed	unspecified	-
+PANEGYRICAL	P AE1 N IH0 JH IH1 R IH0 K AH0 L	librispeech	133376	ARPAbet	unreviewed	unspecified	-
+PAPI	p æ p i	wikipron-eng	14029	IPA	unreviewed	unspecified	-
+PARSES	P AA1 R S IH0 Z	librispeech	134301	ARPAbet	unreviewed	unspecified	-
+PARTICULAR	P AA2 T IH1 K Y AH0 L ER0	librispeech	134405	ARPAbet	unreviewed	unspecified	-
+PARTICULAR	P ER0 T IH1 K Y AH0 L ER0	librispeech	134406	ARPAbet	unreviewed	unspecified	-
+PASTIRI	P AE1 S CH ER0 IY0	librispeech	134722	ARPAbet	unreviewed	unspecified	-
+PATLANDER	P AE1 T L AH0 N D ER0	librispeech	134898	ARPAbet	unreviewed	unspecified	-
+PAWNED	P AO1 N D	librispeech	135265	ARPAbet	unreviewed	unspecified	-
+PEACEMAKERS	P IY1 S M EY2 K ER0 Z	librispeech	135369	ARPAbet	unreviewed	unspecified	-
+PEACHUM	P IY1 CH AH0 M	librispeech	135389	ARPAbet	unreviewed	unspecified	-
+PELLICANUS	P EH1 L IH0 K AH0 N AH0 S	librispeech	135964	ARPAbet	unreviewed	unspecified	-
+PENDULES	P EH1 N JH UW0 L Z	librispeech	136146	ARPAbet	unreviewed	unspecified	-
+PENFENTENYOU	P EH1 N F AA0 N T AA1 N Y UW1	librispeech	136180	ARPAbet	unreviewed	unspecified	-
+PENWITH	P EH2 N W IH2 TH	librispeech	136444	ARPAbet	unreviewed	unspecified	-
+PERFECTING	P ER0 F EH1 K T IH0 NG	librispeech	136719	ARPAbet	unreviewed	unspecified	-
+PERNER'S	P ER1 N ER0 Z	librispeech	136997	ARPAbet	unreviewed	unspecified	-
+PERPETUA'S	P ER0 P EH1 CH UW0 AH0 Z	librispeech	137047	ARPAbet	unreviewed	unspecified	-
+PERTURBATION	P ER2 T ER0 B EY1 SH AH0 N	librispeech	137326	ARPAbet	unreviewed	unspecified	-
+PERUNA	P ER0 UW1 N AH0	librispeech	137345	ARPAbet	unreviewed	unspecified	-
+PHOEBUS	F IY1 B AH0 S	librispeech	138320	ARPAbet	unreviewed	unspecified	-
+PHYSICO	F IH1 Z IH0 K OW2	librispeech	138489	ARPAbet	unreviewed	unspecified	-
+PICO	P IY1 K OW0	librispeech	138687	ARPAbet	unreviewed	unspecified	-
+PINONS	P IH2 N AH0 N Z	librispeech	139337	ARPAbet	unreviewed	unspecified	-
+PITCHERS	P IH1 CH ER0 Z	librispeech	139632	ARPAbet	unreviewed	unspecified	-
+PITTING	P IH1 T IH0 NG	librispeech	139711	ARPAbet	unreviewed	unspecified	-
+PLEASANTON	P L EH1 Z AH0 N T AH0 N	librispeech	140246	ARPAbet	unreviewed	unspecified	-
+PLIS	P L IH2 S	librispeech	140436	ARPAbet	unreviewed	unspecified	-
+POERIO	P OW0 EH1 R IY0 OW0	librispeech	140869	ARPAbet	unreviewed	unspecified	-
+POKED	P OW1 K T	librispeech	141049	ARPAbet	unreviewed	unspecified	-
+POKERS	P OW1 K ER0 Z	librispeech	141054	ARPAbet	unreviewed	unspecified	-
+POLISH'D	P AA1 L IH0 SH D	librispeech	141173	ARPAbet	unreviewed	unspecified	-
+POMA	P OW1 M AH0	librispeech	141425	ARPAbet	unreviewed	unspecified	-
+PONDO	P AA1 N D OW0	librispeech	141589	ARPAbet	unreviewed	unspecified	-
+PORPORTUK	P AO1 R P ER0 T UW1 K	librispeech	141993	ARPAbet	unreviewed	unspecified	-
+POUCHY	P AW1 CH IY0	librispeech	142630	ARPAbet	unreviewed	unspecified	-
+POUTINGLY	P AW1 T IH0 NG L IY0	librispeech	142759	ARPAbet	unreviewed	unspecified	-
+PRECIPITATES	P R IH0 S IH1 P IH0 T EY2 T S	librispeech	143253	ARPAbet	unreviewed	unspecified	-
+PREFERED	P R IH0 F ER1 D	librispeech	143423	ARPAbet	unreviewed	unspecified	-
+PREMISS	P R IY0 M IH1 S	librispeech	143536	ARPAbet	unreviewed	unspecified	-
+PRESUPPOSE	P R IY2 S AH0 P OW1 Z	librispeech	143861	ARPAbet	unreviewed	unspecified	-
+PRISKE	P R IH1 S K	librispeech	144330	ARPAbet	unreviewed	unspecified	-
+PROMOTHEUS	P ER0 M OW1 DH OY0 Z	librispeech	144927	ARPAbet	unreviewed	unspecified	-
+PROMPTEST	P R AA1 M P T AH0 S T	librispeech	144943	ARPAbet	unreviewed	unspecified	-
+PRONGHORN	P R AO1 NG HH AO2 R N	librispeech	144972	ARPAbet	unreviewed	unspecified	-
+PROPORTIONALLY	P R AH0 P AO1 R SH AH0 N AH0 L IY0	librispeech	145099	ARPAbet	unreviewed	unspecified	-
+PROPORTIONALLY	P R AH0 P AO1 R SH N AH0 L IY0	librispeech	145100	ARPAbet	unreviewed	unspecified	-
+PROPRIETARY	P R AH0 P R AY1 AH0 T EH2 R IY0	librispeech	145137	ARPAbet	unreviewed	unspecified	-
+PUBES	P Y UW1 B Z	librispeech	145792	ARPAbet	unreviewed	unspecified	-
+PUCKERIDGE	P AH1 K ER0 IH2 JH	librispeech	145849	ARPAbet	unreviewed	unspecified	-
+PUNCTUATE	P AH1 NG K CH UW0 EY2 T	librispeech	146186	ARPAbet	unreviewed	unspecified	-
+PUSSY	P UH1 S IY0	librispeech	146603	ARPAbet	unreviewed	unspecified	-
+Paleolithic	p e ɪ l i o ʊ l ɪ θ ɪ k	wikipron-eng	14127	IPA	unreviewed	unspecified	-
+Paleolithic	p e ɪ l i ə l ɪ θ ɪ k	wikipron-eng	14128	IPA	unreviewed	unspecified	-
+Parliamentarian	p ɑː l ə m ə n t ɛ ə ɹ i ə n	wikipron-eng	14232	IPA	unreviewed	unspecified	-
+Parliamentarian	p ɑː ɹ l ə m ə n t ɛ ə ɹ i ə n	wikipron-eng	14233	IPA	unreviewed	unspecified	-
+Pauli	p ɔː l i	wikipron-eng	14306	IPA	unreviewed	unspecified	-
+Pendergrass	p ɛ n d ɚ ɡ ɹ æ s	wikipron-eng	14385	IPA	unreviewed	unspecified	-
+QUA	K W AA1	librispeech	146856	ARPAbet	unreviewed	unspecified	-
+QUANTOCK'S	K W AA1 N T AH0 K S	librispeech	147047	ARPAbet	unreviewed	unspecified	-
+RACHEL	R EY1 CH AH0 L	librispeech	147932	ARPAbet	unreviewed	unspecified	-
+RAKHAS	R AH0 K AH0 Z	librispeech	148481	ARPAbet	unreviewed	unspecified	-
+RANJITSINHJI	R AE1 N JH IH0 T S IH1 N JH IY0	librispeech	148874	ARPAbet	unreviewed	unspecified	-
+RECOGNISABLY	R EH1 K AH0 G N AY2 Z AH0 B L IY0	librispeech	150232	ARPAbet	unreviewed	unspecified	-
+REDDEN'S	R EH1 D AH0 N Z	librispeech	150559	ARPAbet	unreviewed	unspecified	-
+REFLECTINGLY	R IH0 F L EH1 K T IH0 NG L IY0	librispeech	150957	ARPAbet	unreviewed	unspecified	-
+REFRESH'D	R IH0 F R EH1 SH AH0 D	librispeech	151019	ARPAbet	unreviewed	unspecified	-
+REPONDRE	R IY0 P AA1 N D ER0	librispeech	152390	ARPAbet	unreviewed	unspecified	-
+REQUITE	R IY0 K W AY1 T	librispeech	152639	ARPAbet	unreviewed	unspecified	-
+RESOUNDED	R IY0 S AW1 N D IH0 D	librispeech	152885	ARPAbet	unreviewed	unspecified	-
+RESPONSIVE	R IH0 S P AA1 N S IH0 V	librispeech	152969	ARPAbet	unreviewed	unspecified	-
+RESTRICTS	R IY0 S T R IH1 K T S	librispeech	153068	ARPAbet	unreviewed	unspecified	-
+REVELLER	R EH1 V AH0 L ER0	librispeech	153419	ARPAbet	unreviewed	unspecified	-
+REYNIER	R EY1 N IY0 ER0	librispeech	153705	ARPAbet	unreviewed	unspecified	-
+RHEINFELDEN	R AY1 N F EH2 L D AH0 N	librispeech	153773	ARPAbet	unreviewed	unspecified	-
+RIBBONISM	R IH1 B AH0 N IH2 Z AH0 M	librispeech	153975	ARPAbet	unreviewed	unspecified	-
+RIBLAH	R IH1 B L AH0	librispeech	153994	ARPAbet	unreviewed	unspecified	-
+RICKS	R IH1 K S	librispeech	154138	ARPAbet	unreviewed	unspecified	-
+ROA	R OW1 AH0	librispeech	154931	ARPAbet	unreviewed	unspecified	-
+ROASTER	R OW1 S T ER0	librispeech	154999	ARPAbet	unreviewed	unspecified	-
+ROBLADO	R AA1 B L AA1 D OW0	librispeech	155105	ARPAbet	unreviewed	unspecified	-
+ROCKBRIDGE	R AA1 K B R IH0 JH	librispeech	155224	ARPAbet	unreviewed	unspecified	-
+ROLLET	R OW0 L EH1 T	librispeech	155571	ARPAbet	unreviewed	unspecified	-
+ROUSTABOUT	R UW1 S T AH0 B AW2 T	librispeech	156603	ARPAbet	unreviewed	unspecified	-
+ROYDEN'S	R OY1 D AH0 N Z	librispeech	156793	ARPAbet	unreviewed	unspecified	-
+RU	AA1 R Y UW1	librispeech	156837	ARPAbet	unreviewed	unspecified	-
+RU	R UW1	librispeech	156838	ARPAbet	unreviewed	unspecified	-
+RUSH'S	R AH1 SH IH0 Z	librispeech	157394	ARPAbet	unreviewed	unspecified	-
+Rajasthan	ɹ ɑː d͡ʒ ə s t æ n	wikipron-eng	15354	IPA	unreviewed	unspecified	-
+Rajasthan	ɹ ɑː d͡ʒ ə s t ɑː n	wikipron-eng	15355	IPA	unreviewed	unspecified	-
+SALAD	S AE1 L AH0 D	librispeech	158394	ARPAbet	unreviewed	unspecified	-
+SALDIBAR	S AA0 L D IH0 B AA1 R	librispeech	158450	ARPAbet	unreviewed	unspecified	-
+SALIENS	S EY1 L IY0 AH0 N Z	librispeech	158499	ARPAbet	unreviewed	unspecified	-
+SALMERON	S AA0 L M EH0 R AO1 N	librispeech	158582	ARPAbet	unreviewed	unspecified	-
+SANDBY	S AE1 N D B IY0	librispeech	159056	ARPAbet	unreviewed	unspecified	-
+SANNINI	S AA0 N IY1 N IY0	librispeech	159272	ARPAbet	unreviewed	unspecified	-
+SANTANDER	S AE2 N T AE1 N D ER0	librispeech	159316	ARPAbet	unreviewed	unspecified	-
+SASHAY	S AE1 SH EY0	librispeech	159717	ARPAbet	unreviewed	unspecified	-
+SCHEMSELNIHAR	S K AH0 M S EH1 L N IH0 HH AA1 R	librispeech	160784	ARPAbet	unreviewed	unspecified	-
+SCHENCK'S	SH EH1 NG K S	librispeech	160787	ARPAbet	unreviewed	unspecified	-
+SCHUTZHAFT	SH AH1 T S AE0 F T	librispeech	161202	ARPAbet	unreviewed	unspecified	-
+SCOUNDRELLY	S K AW1 N D R AH0 L IY0	librispeech	161545	ARPAbet	unreviewed	unspecified	-
+SCOWMEN	S K AW1 M AH0 N	librispeech	161600	ARPAbet	unreviewed	unspecified	-
+SCRAPING	S K R EY1 P IH0 NG	librispeech	161649	ARPAbet	unreviewed	unspecified	-
+SCROTUM	S K R AO1 T AH0 M	librispeech	161816	ARPAbet	unreviewed	unspecified	-
+SEABREEZE	S IY1 B R IY1 Z	librispeech	162030	ARPAbet	unreviewed	unspecified	-
+SECURITIES	S IH0 K Y UH1 R AH0 T IY0 Z	librispeech	162409	ARPAbet	unreviewed	unspecified	-
+SEPTIMUS	S EH1 P T IH0 M IH0 S	librispeech	163380	ARPAbet	unreviewed	unspecified	-
+SEYFRIED	S EY1 F ER0 IY0 D	librispeech	164021	ARPAbet	unreviewed	unspecified	-
+SEYTON	S EY1 T AH0 N	librispeech	164029	ARPAbet	unreviewed	unspecified	-
+SHACKAYE	SH AE1 K EY0	librispeech	164078	ARPAbet	unreviewed	unspecified	-
+SHATTUCK	SH AE1 T AH0 K	librispeech	164588	ARPAbet	unreviewed	unspecified	-
+SHAYNE	SH EY1 N	librispeech	164654	ARPAbet	unreviewed	unspecified	-
+SHERIKOV	SH EH1 R IH0 K AA2 V	librispeech	165011	ARPAbet	unreviewed	unspecified	-
+SHEUMAIS	SH IY1 AH0 M EY1	librispeech	165059	ARPAbet	unreviewed	unspecified	-
+SHEWBREAD	SH UW1 B R EH2 D	librispeech	165062	ARPAbet	unreviewed	unspecified	-
+SIBYLLA'S	S IH1 B IH0 L AH0 Z	librispeech	166127	ARPAbet	unreviewed	unspecified	-
+SIDEBOARD	S AY1 D B AO2 R D	librispeech	166229	ARPAbet	unreviewed	unspecified	-
+SIEBEN	S IY1 B AH0 N	librispeech	166318	ARPAbet	unreviewed	unspecified	-
+SIGNERS	S AY1 N ER0 Z	librispeech	166500	ARPAbet	unreviewed	unspecified	-
+SKALDS	S K AA1 L D Z	librispeech	167495	ARPAbet	unreviewed	unspecified	-
+SLAVER'S	S L EY1 V ER0 Z	librispeech	168082	ARPAbet	unreviewed	unspecified	-
+SLIDERSKEW	S L AY1 D ER1 S K Y UW1	librispeech	168274	ARPAbet	unreviewed	unspecified	-
+SLIEVE	S L IY1 V	librispeech	168282	ARPAbet	unreviewed	unspecified	-
+SLOOP	S L UW1 P	librispeech	168423	ARPAbet	unreviewed	unspecified	-
+SLUSHED	S L AH1 SH T	librispeech	168578	ARPAbet	unreviewed	unspecified	-
+SNAKEROOT	S N EY1 K R UW2 T	librispeech	168979	ARPAbet	unreviewed	unspecified	-
+SNOUTED	S N AW1 T IH0 D	librispeech	169269	ARPAbet	unreviewed	unspecified	-
+SNOWDROP	S N OW1 D R AA2 P	librispeech	169295	ARPAbet	unreviewed	unspecified	-
+SOLEDAD	S OW1 L D AE2 D	librispeech	169781	ARPAbet	unreviewed	unspecified	-
+SOMEHOW	S AH1 M HH AW2	librispeech	170018	ARPAbet	unreviewed	unspecified	-
+SOMTHING	S AH1 DH IH0 NG	librispeech	170129	ARPAbet	unreviewed	unspecified	-
+SORTIN	S AO1 R T IH0 N	librispeech	170485	ARPAbet	unreviewed	unspecified	-
+SPATTED	S P AE1 T IH0 D	librispeech	171086	ARPAbet	unreviewed	unspecified	-
+SPEARE	S P IY1 R	librispeech	171140	ARPAbet	unreviewed	unspecified	-
+SPOIL'D	S P OY1 L D	librispeech	171864	ARPAbet	unreviewed	unspecified	-
+SPUREY	S P Y UH1 R IY0	librispeech	172260	ARPAbet	unreviewed	unspecified	-
+STAGHOUND	S T AE1 G HH AW2 N D	librispeech	172676	ARPAbet	unreviewed	unspecified	-
+STANILAND	S T AH0 N IH1 L AH0 N D	librispeech	172929	ARPAbet	unreviewed	unspecified	-
+STATISTICALIST	S T AH0 T IH1 S T IH0 K AH0 L IH0 S T	librispeech	173223	ARPAbet	unreviewed	unspecified	-
+STEELMAN	S T IY1 L M AH0 N	librispeech	173425	ARPAbet	unreviewed	unspecified	-
+STEMS	S T EH1 M Z	librispeech	173578	ARPAbet	unreviewed	unspecified	-
+STISTED	S T IH1 S T IH0 D	librispeech	174120	ARPAbet	unreviewed	unspecified	-
+STOCKILY	S T AA1 K AH0 L IY0	librispeech	174187	ARPAbet	unreviewed	unspecified	-
+SUEUR	S UW1 ER0	librispeech	176039	ARPAbet	unreviewed	unspecified	-
+SUITINGS	S UW1 T IH0 NG Z	librispeech	176203	ARPAbet	unreviewed	unspecified	-
+SULEAU	S UW1 L OW1	librispeech	176241	ARPAbet	unreviewed	unspecified	-
+SUNNED	S AH1 N D	librispeech	176543	ARPAbet	unreviewed	unspecified	-
+SUOMI	S W OW1 M IY0	librispeech	176594	ARPAbet	unreviewed	unspecified	-
+SUPER	S UW1 P ER0	librispeech	176601	ARPAbet	unreviewed	unspecified	-
+SUPPLIANTS	S AH0 P L AY1 AH0 N T S	librispeech	176803	ARPAbet	unreviewed	unspecified	-
+SUPPLY'D	S AH0 P L AY1 D	librispeech	176822	ARPAbet	unreviewed	unspecified	-
+SUPPLYED	S AH0 P L AY1 D	librispeech	176823	ARPAbet	unreviewed	unspecified	-
+SURE	SH UH1 R	librispeech	176914	ARPAbet	unreviewed	unspecified	-
+SYNTAX	S IH1 N T AE2 K S	librispeech	178151	ARPAbet	unreviewed	unspecified	-
+Siegfried	s iː ɡ f ɹ iː d	wikipron-eng	16861	IPA	unreviewed	unspecified	-
+Siegfried	s ɪ ɡ f ɹ iː d	wikipron-eng	16862	IPA	unreviewed	unspecified	-
+Spuffy	s p ʌ f i	wikipron-eng	17254	IPA	unreviewed	unspecified	-
+Sukhivtsi	s uː x ɪ v t s i	wikipron-eng	17492	IPA	unreviewed	unspecified	-
+Sylvian	s ɪ l v i ə n	wikipron-eng	17626	IPA	unreviewed	unspecified	-
+TALLEMANT	T AE2 L EH1 M AH0 N T	librispeech	178856	ARPAbet	unreviewed	unspecified	-
+TAPU	T AE1 P Y UW0	librispeech	179360	ARPAbet	unreviewed	unspecified	-
+TARRENGOWER	T AA1 R EH1 NG G OW0 ER0	librispeech	179563	ARPAbet	unreviewed	unspecified	-
+TATTY	T AE1 T IY0	librispeech	179798	ARPAbet	unreviewed	unspecified	-
+TELEPHONED	T EH1 L AH0 F OW2 N D	librispeech	180410	ARPAbet	unreviewed	unspecified	-
+TEMPERATURES	T EH1 M P ER0 AH0 CH ER0 Z	librispeech	180566	ARPAbet	unreviewed	unspecified	-
+TEMPERATURES	T EH1 M P R AH0 CH ER0 Z	librispeech	180567	ARPAbet	unreviewed	unspecified	-
+TENLOW	T EH1 N L OW0	librispeech	180758	ARPAbet	unreviewed	unspecified	-
+TESSA	T EH1 S AH0	librispeech	181159	ARPAbet	unreviewed	unspecified	-
+THEIR'N	DH EH2 R AH0 N	librispeech	181689	ARPAbet	unreviewed	unspecified	-
+THERMAE	TH ER1 M IY2	librispeech	181936	ARPAbet	unreviewed	unspecified	-
+THIEVISHLY	TH IY1 V IH0 SH L IY0	librispeech	182125	ARPAbet	unreviewed	unspecified	-
+THOMASINE'S	T AA0 M AA0 S IY1 N Z	librispeech	182327	ARPAbet	unreviewed	unspecified	-
+THROBBINGS	TH R AA1 B IH0 NG Z	librispeech	182781	ARPAbet	unreviewed	unspecified	-
+THURSBY	TH ER1 S B IY0	librispeech	183024	ARPAbet	unreviewed	unspecified	-
+TIA	T IY1 AH0	librispeech	183111	ARPAbet	unreviewed	unspecified	-
+TILDY'S	T IH1 L D IY0 Z	librispeech	183423	ARPAbet	unreviewed	unspecified	-
+TING	T IH1 NG	librispeech	183660	ARPAbet	unreviewed	unspecified	-
+TITIVATING	T AY1 T AH0 V EY2 T IH0 NG	librispeech	184009	ARPAbet	unreviewed	unspecified	-
+TOGEZZER	T AH0 G EH1 Z ER0	librispeech	184294	ARPAbet	unreviewed	unspecified	-
+TOMSK	T AA1 M S K	librispeech	184589	ARPAbet	unreviewed	unspecified	-
+TOOTS	T UH1 T S	librispeech	184817	ARPAbet	unreviewed	unspecified	-
+TOOTS	T UW1 T S	librispeech	184818	ARPAbet	unreviewed	unspecified	-
+TOPSFIELD	T AA1 P S F IY0 L D	librispeech	184919	ARPAbet	unreviewed	unspecified	-
+TOULON	T UW1 L AH0 N	librispeech	185350	ARPAbet	unreviewed	unspecified	-
+TRATTORIA	T R AA0 T AO1 R IY0 AH0	librispeech	186197	ARPAbet	unreviewed	unspecified	-
+TREBASSOF'S	T R EH0 B AA1 S OW0 F S	librispeech	186363	ARPAbet	unreviewed	unspecified	-
+TRICKERY	T R IH1 K ER0 IY0	librispeech	186838	ARPAbet	unreviewed	unspecified	-
+TRIGGER	T R IH1 G ER0	librispeech	186921	ARPAbet	unreviewed	unspecified	-
+TROIL	T R OY1 L	librispeech	187204	ARPAbet	unreviewed	unspecified	-
+TROVATORE	T R OW1 V AH0 T AO2 R	librispeech	187414	ARPAbet	unreviewed	unspecified	-
+TSAR	T S AA1 R	librispeech	187734	ARPAbet	unreviewed	unspecified	-
+TSAR	Z AA1 R	librispeech	187735	ARPAbet	unreviewed	unspecified	-
+TULAROSA	T UW1 L AA0 R OW1 S AH0	librispeech	188012	ARPAbet	unreviewed	unspecified	-
+TULOOM	T UW0 L UW2 M	librispeech	188053	ARPAbet	unreviewed	unspecified	-
+TUNED	T UW1 N D	librispeech	188140	ARPAbet	unreviewed	unspecified	-
+TURPE	T ER1 P	librispeech	188396	ARPAbet	unreviewed	unspecified	-
+TUVACHE	T UW1 V AA0 CH	librispeech	188544	ARPAbet	unreviewed	unspecified	-
+Tardis	t ɑ ɹ d ɪ s	wikipron-eng	17856	IPA	unreviewed	unspecified	-
+Timbuktoo	t ɪ m b ʌ k t uː	wikipron-eng	18250	IPA	unreviewed	unspecified	-
+Timișoara	t i m i ʃ w ɑ ɹ ɑ	wikipron-eng	18252	IPA	unreviewed	unspecified	-
+UHL	AH1 L	librispeech	189176	ARPAbet	unreviewed	unspecified	-
+UMGUNGUNDHLOVU	AH1 M G AH2 NG UW1 N D L OW1 V UW1	librispeech	189438	ARPAbet	unreviewed	unspecified	-
+UNCHARITY	AH2 N K EH2 R IH0 T IY0	librispeech	189933	ARPAbet	unreviewed	unspecified	-
+UNCONSTRAINEDLY	AH2 N K AH0 N S T R EY1 N D L IY0	librispeech	190103	ARPAbet	unreviewed	unspecified	-
+UNDERHANDEDLY	AH1 N D ER0 HH AE1 N D IH0 D L IY0	librispeech	190316	ARPAbet	unreviewed	unspecified	-
+UNFERTILE	AH0 N F ER0 T AY1 L	librispeech	190810	ARPAbet	unreviewed	unspecified	-
+UNHASPED	AH0 N HH AE1 S P T	librispeech	191034	ARPAbet	unreviewed	unspecified	-
+UNRESTRICTEDLY	AH2 N R IY0 S T R IH1 K T IH0 D L IY0	librispeech	191993	ARPAbet	unreviewed	unspecified	-
+UNSHRIVEN	AH0 N SH R IH1 V AH0 N	librispeech	192207	ARPAbet	unreviewed	unspecified	-
+UNTHRILLED	AH0 N TH R IH1 L D	librispeech	192471	ARPAbet	unreviewed	unspecified	-
+UNTRODDEN	AH0 N T R AA1 D AH0 N	librispeech	192530	ARPAbet	unreviewed	unspecified	-
+UNUM	UW1 N AH0 M	librispeech	192563	ARPAbet	unreviewed	unspecified	-
+UNUM	Y UW1 N AH0 M	librispeech	192564	ARPAbet	unreviewed	unspecified	-
+UPHILL	AH1 P HH IH1 L	librispeech	192796	ARPAbet	unreviewed	unspecified	-
+UPWIND	AH1 P W IH2 N D	librispeech	192968	ARPAbet	unreviewed	unspecified	-
+USEABLE	Y UW1 S AH0 B AH0 L	librispeech	193164	ARPAbet	unreviewed	unspecified	-
+USURP'D	Y UW2 S ER1 P D	librispeech	193256	ARPAbet	unreviewed	unspecified	-
+VAHR	V AE1 R	librispeech	193539	ARPAbet	unreviewed	unspecified	-
+VANDERHOLT'S	V AE1 N D ER0 HH OW0 L T S	librispeech	193971	ARPAbet	unreviewed	unspecified	-
+VANTED	V AE1 N T AH0 D	librispeech	194109	ARPAbet	unreviewed	unspecified	-
+VASSELOT'S	V AE1 S AH0 L AA2 T S	librispeech	194366	ARPAbet	unreviewed	unspecified	-
+VENN'S	V EH1 N Z	librispeech	194907	ARPAbet	unreviewed	unspecified	-
+VERDUROUS	V ER0 D UH1 R AH0 S	librispeech	195115	ARPAbet	unreviewed	unspecified	-
+VERSE	V ER1 S	librispeech	195341	ARPAbet	unreviewed	unspecified	-
+VIDAL	V AY0 D AE1 L	librispeech	195801	ARPAbet	unreviewed	unspecified	-
+VIDUA	V IH0 D UW1 AH0	librispeech	195836	ARPAbet	unreviewed	unspecified	-
+VINDICATORS	V IH1 N D AH0 K EY2 T ER0 Z	librispeech	196227	ARPAbet	unreviewed	unspecified	-
+VISAGED	V IH1 Z AH0 JH D	librispeech	196490	ARPAbet	unreviewed	unspecified	-
+VITALIZED	V AY1 T AH0 L AY2 Z D	librispeech	196642	ARPAbet	unreviewed	unspecified	-
+VOLPONE	V OW1 L P OW1 N IY0	librispeech	197099	ARPAbet	unreviewed	unspecified	-
+Vaughan	v ɔː n	wikipron-eng	19033	IPA	unreviewed	unspecified	-
+WAGSTAFF'S	W AE1 G S T AE2 F S	librispeech	197790	ARPAbet	unreviewed	unspecified	-
+WAHU	W AA1 HH UW0	librispeech	197830	ARPAbet	unreviewed	unspecified	-
+WASKA	V AA1 S K AH0	librispeech	198840	ARPAbet	unreviewed	unspecified	-
+WATERWAYS	W AO1 T ER0 W EY2 Z	librispeech	199063	ARPAbet	unreviewed	unspecified	-
+WAVIN	W EY1 V IH0 N	librispeech	199185	ARPAbet	unreviewed	unspecified	-
+WESSELY	W EH1 S AH0 L IY0	librispeech	200067	ARPAbet	unreviewed	unspecified	-
+WHARTONS	W AO1 R T AH0 N Z	librispeech	200370	ARPAbet	unreviewed	unspecified	-
+WHITEWASHERS	HH W AY1 T W AA2 SH ER0 Z	librispeech	201074	ARPAbet	unreviewed	unspecified	-
+WHYTE'S	W AY1 T S	librispeech	201351	ARPAbet	unreviewed	unspecified	-
+WILFRID	W IH1 L F R IH0 D	librispeech	201702	ARPAbet	unreviewed	unspecified	-
+WILFRUD	W IH1 L F R AH0 D	librispeech	201704	ARPAbet	unreviewed	unspecified	-
+WOODDEN	W UH1 D AH0 N	librispeech	203070	ARPAbet	unreviewed	unspecified	-
+Wearmouth	w ɪ ə m ə θ	wikipron-eng	19487	IPA	unreviewed	unspecified	-
+Wearmouth	w ɪ ə ɹ m ə θ	wikipron-eng	19488	IPA	unreviewed	unspecified	-
+Worksop	w ɜː k s ɒ p	wikipron-eng	19851	IPA	unreviewed	unspecified	-
+Worksop	w ɜː ɹ k s ɒ p	wikipron-eng	19852	IPA	unreviewed	unspecified	-
+XIMENUNG	Z IY0 M EH1 N AH0 NG	librispeech	204255	ARPAbet	unreviewed	unspecified	-
+XL	Z L	librispeech	204263	ARPAbet	unreviewed	unspecified	-
+YAOUMA	Y AW2 Y UW1 M AH0	librispeech	204497	ARPAbet	unreviewed	unspecified	-
+YAROSLAVL	Y AE1 R AH0 S L AA0 V L	librispeech	204564	ARPAbet	unreviewed	unspecified	-
+YELLOWLEES	Y EH1 L OW0 L IY1 Z	librispeech	204785	ARPAbet	unreviewed	unspecified	-
+YESTERYEAR	Y EH1 S T ER0 Y IH2 R	librispeech	204899	ARPAbet	unreviewed	unspecified	-
+YLAJALI	IH1 L AH0 HH AA1 L IY0	librispeech	204995	ARPAbet	unreviewed	unspecified	-
+Yiyuan	i j u ə n	wikipron-eng	20167	IPA	unreviewed	unspecified	-
+Yiyuan	i j u ɛ n	wikipron-eng	20168	IPA	unreviewed	unspecified	-
+ZAIDA	Z EY1 D AH0	librispeech	205561	ARPAbet	unreviewed	unspecified	-
+ZARXAS	Z AA1 R K S AH0 S	librispeech	205722	ARPAbet	unreviewed	unspecified	-
+ZBIERHOVSKI	Z B AY1 R HH AH0 V S K IY0	librispeech	205751	ARPAbet	unreviewed	unspecified	-
+ZEGARRA	Z IY1 G AA1 R AH0	librispeech	205827	ARPAbet	unreviewed	unspecified	-
+ZOLZAC	Z OW1 L Z AH0 K	librispeech	206259	ARPAbet	unreviewed	unspecified	-
+ZOOLOGICALLY	Z UW2 L AA1 JH IH0 K L IY0	librispeech	206285	ARPAbet	unreviewed	unspecified	-
+Zarichne	z ɑ ɹ ɪ t ʃ n ɛ	wikipron-eng	20330	IPA	unreviewed	unspecified	-
+abadaka	AH0 B AE1 D AH0 K AH0	cmudict	65	ARPAbet	unreviewed	unspecified	abadaka
+abadaka	əˈbædəkə	ipa-dict-en	53	IPA	unreviewed	unspecified	-
+abjectedness	æ b d͡ʒ ɛ k t ə d n ə s	wikipron-eng	21035	IPA	unreviewed	unspecified	-
+aboma	ə b o ʊ m ə	wikipron-eng	21180	IPA	unreviewed	unspecified	-
+abrogable	æ b ɹ ə ɡ ə b l̩	wikipron-eng	21336	IPA	unreviewed	unspecified	-
+absquatulation	æ b s k w ɑ t͡ʃ ə l e ɪ ʃ n̩	wikipron-eng	21581	IPA	unreviewed	unspecified	-
+absquatulation	æ b s k w ɑ t͡ʃ ʊ l e ɪ ʃ n̩	wikipron-eng	21582	IPA	unreviewed	unspecified	-
+absquatulation	æ b z k w ɑ t͡ʃ ə l e ɪ ʃ n̩	wikipron-eng	21583	IPA	unreviewed	unspecified	-
+absquatulation	æ b z k w ɑ t͡ʃ ʊ l e ɪ ʃ n̩	wikipron-eng	21584	IPA	unreviewed	unspecified	-
+abstersion	æ b s t ɝ ʃ n̩	wikipron-eng	21613	IPA	unreviewed	unspecified	-
+abstersion	æ b s t ɝ ʒ n̩	wikipron-eng	21614	IPA	unreviewed	unspecified	-
+abstersion	ə b s t ɝ ʃ n̩	wikipron-eng	21615	IPA	unreviewed	unspecified	-
+abstersion	ə b s t ɝ ʒ n̩	wikipron-eng	21616	IPA	unreviewed	unspecified	-
+abstractions	AE0 B S T R AE1 K SH AH0 N Z	cmudict	433	ARPAbet	unreviewed	unspecified	abstractions
+abstractions	æbˈstɹækʃənz	ipa-dict-en	389	IPA	unreviewed	unspecified	-
+accremental	æ k ɹ ɪ m ɛ n t l̩	wikipron-eng	22136	IPA	unreviewed	unspecified	-
+acinar	æ s ɪ n ɑ ɹ	wikipron-eng	22365	IPA	unreviewed	unspecified	-
+acknow	æ k n o ʊ	wikipron-eng	22376	IPA	unreviewed	unspecified	-
+acknow	ə k n o ʊ	wikipron-eng	22377	IPA	unreviewed	unspecified	-
+adhd	EY2 D IY2 EY2 CH D IY1	cmudict	1140	ARPAbet	unreviewed	unspecified	adhd
+adhd	ˌeɪˌdiˌeɪtʃˈdi	ipa-dict-en	1029	IPA	unreviewed	unspecified	-
+adjutor	æ d ʒ ə t ə	wikipron-eng	22770	IPA	unreviewed	unspecified	-
+adjutor	æ d ʒ ə t ɚ	wikipron-eng	22771	IPA	unreviewed	unspecified	-
+after	AE1 F T ER0	cmudict	1699	ARPAbet	unreviewed	unspecified	after
+after	æ f t ɚ	wikipron-eng	23265	IPA	unreviewed	unspecified	-
+after	ˈæftɝ	ipa-dict-en	1540	IPA	unreviewed	unspecified	-
+agreeing	AH0 G R IY1 IH0 NG	cmudict	1900	ARPAbet	unreviewed	unspecified	agreeing
+agreeing	əˈɡɹiɪŋ	ipa-dict-en	1728	IPA	unreviewed	unspecified	-
+algernon	AE1 L JH ER0 N AA0 N	cmudict	2695	ARPAbet	unreviewed	unspecified	algernon
+algernon	ˈæɫdʒɝnɑn	ipa-dict-en	2470	IPA	unreviewed	unspecified	-
+almaguer	AA0 L M AA0 G W EH1 R	cmudict	3057	ARPAbet	unreviewed	unspecified	almaguer
+almaguer	ɑɫmɑˈɡwɛɹ	ipa-dict-en	2810	IPA	unreviewed	unspecified	-
+alpert	AE1 L P ER0 T	cmudict	3132	ARPAbet	unreviewed	unspecified	alpert
+alpert	ˈæɫpɝt	ipa-dict-en	2884	IPA	unreviewed	unspecified	-
+amble	AE1 M B AH0 L	cmudict	3504	ARPAbet	unreviewed	unspecified	amble
+amble	æ m b ə l	wikipron-eng	24471	IPA	unreviewed	unspecified	-
+amble	ˈæmbəɫ	ipa-dict-en	3231	IPA	unreviewed	unspecified	-
+amene	ə m iː n	wikipron-eng	24518	IPA	unreviewed	unspecified	-
+amplitron	æ m p l ə t ɹ ɑ n	wikipron-eng	24716	IPA	unreviewed	unspecified	-
+analyzable	AE1 N AH0 L AY2 Z AH0 B AH0 L	cmudict	3939	ARPAbet	unreviewed	unspecified	analyzable
+analyzable	ˈænəˌɫaɪzəbəɫ	ipa-dict-en	3641	IPA	unreviewed	unspecified	-
+andrews'	AE1 N D R UW2 Z	cmudict	4107	ARPAbet	unreviewed	unspecified	andrews'
+andrews'	ˈænˌdɹuz	ipa-dict-en	3794	IPA	unreviewed	unspecified	-
+animal's	AE1 N AH0 M AH0 L Z	cmudict	4305	ARPAbet	unreviewed	unspecified	animal's
+animal's	ˈænəməɫz	ipa-dict-en	3974	IPA	unreviewed	unspecified	-
+annabella	AE2 N AH0 B EH1 L AH0	cmudict	4362	ARPAbet	unreviewed	unspecified	annabella
+annabella	ˌænəˈbɛɫə	ipa-dict-en	4029	IPA	unreviewed	unspecified	-
+antevolate	æ n t ɛ v ɑ l e ɪ t	wikipron-eng	25386	IPA	unreviewed	unspecified	-
+antiphon	AE1 N T AH0 F AA2 N	cmudict	4699	ARPAbet	unreviewed	unspecified	antiphon
+antiphon	AE1 N T IH0 F AA2 N	cmudict	4700	ARPAbet	unreviewed	unspecified	antiphon(2)
+antiphon	æ n t ɪ f ɑ n	wikipron-eng	25554	IPA	unreviewed	unspecified	-
+antiphon	æ n t ɪ f ə n	wikipron-eng	25555	IPA	unreviewed	unspecified	-
+antiphon	ˈæntəˌfɑn/, /ˈæntɪˌfɑn	ipa-dict-en	4323	IPA	unreviewed	unspecified	-
+anuran	ə n j ʊ ɹ ə n	wikipron-eng	25628	IPA	unreviewed	unspecified	-
+anuran	ə n ʊ ɹ ə n	wikipron-eng	25629	IPA	unreviewed	unspecified	-
+apologised	AH0 P AA1 L AH0 JH AY2 Z D	cmudict	4929	ARPAbet	unreviewed	unspecified	apologised
+apologised	əˈpɑɫəˌdʒaɪzd	ipa-dict-en	4526	IPA	unreviewed	unspecified	-
+appendix	AH0 P EH1 N D IH0 K S	cmudict	5014	ARPAbet	unreviewed	unspecified	appendix
+appendix	ə p ɛ n d ɪ k s	wikipron-eng	25914	IPA	unreviewed	unspecified	-
+appendix	ə p ɪ n d ɪ k s	wikipron-eng	25915	IPA	unreviewed	unspecified	-
+appendix	əˈpɛndɪks	ipa-dict-en	4605	IPA	unreviewed	unspecified	-
+appreciate	AH0 P R IY1 SH IY0 EY2 T	cmudict	5097	ARPAbet	unreviewed	unspecified	appreciate
+appreciate	ə p ɹ iː s i e ɪ t	wikipron-eng	25981	IPA	unreviewed	unspecified	-
+appreciate	ə p ɹ iː ʃ i e ɪ t	wikipron-eng	25982	IPA	unreviewed	unspecified	-
+appreciate	ə p ɹ iː ʃ i æ ɪ t	wikipron-eng	25983	IPA	unreviewed	unspecified	-
+appreciate	ə p ɹ ɪ ʃ i e ɪ t	wikipron-eng	25984	IPA	unreviewed	unspecified	-
+appreciate	əˈpɹiʃiˌeɪt	ipa-dict-en	4684	IPA	unreviewed	unspecified	-
+aquaplane	æ k w ə p l e ɪ n	wikipron-eng	26118	IPA	unreviewed	unspecified	-
+archaism	ɑ ɹ k e ɪ ɪ z ə m	wikipron-eng	26243	IPA	unreviewed	unspecified	-
+archaism	ɑ ɹ k i ɪ z ə m	wikipron-eng	26244	IPA	unreviewed	unspecified	-
+arrect	ə ɹ ɛ k t	wikipron-eng	26584	IPA	unreviewed	unspecified	-
+ascensive	ə s ɛ n s ɪ v	wikipron-eng	26782	IPA	unreviewed	unspecified	-
+ashaji's	AH0 SH AA1 JH IY0 Z	cmudict	6096	ARPAbet	unreviewed	unspecified	ashaji's
+ashaji's	əˈʃɑdʒiz	ipa-dict-en	5616	IPA	unreviewed	unspecified	-
+asthmatic	AE0 Z M AE1 T IH0 K	cmudict	6403	ARPAbet	unreviewed	unspecified	asthmatic
+asthmatic	æ z m æ t ɪ k	wikipron-eng	27126	IPA	unreviewed	unspecified	-
+asthmatic	æzˈmætɪk	ipa-dict-en	5898	IPA	unreviewed	unspecified	-
+atari	AH0 T AA1 R IY0	cmudict	6493	ARPAbet	unreviewed	unspecified	atari
+atari	ə t ɑː ɹ i	wikipron-eng	27241	IPA	unreviewed	unspecified	-
+atari	əˈtɑɹi	ipa-dict-en	5985	IPA	unreviewed	unspecified	-
+automagical	ɑ t o ʊ m æ d͡ʒ ɪ k ə l	wikipron-eng	27728	IPA	unreviewed	unspecified	-
+azura	AH0 Z UH1 R AH0	cmudict	7452	ARPAbet	unreviewed	unspecified	azura
+azura	əˈzʊɹə	ipa-dict-en	6852	IPA	unreviewed	unspecified	-
+baetylus	b iː t ə l ə s	wikipron-eng	28323	IPA	unreviewed	unspecified	-
+bagpiper	B AE1 G P AY2 P ER0	cmudict	7843	ARPAbet	unreviewed	unspecified	bagpiper
+bagpiper	b æ ɡ p a ɪ p ɚ	wikipron-eng	28358	IPA	unreviewed	unspecified	-
+bagpiper	ˈbæɡˌpaɪpɝ	ipa-dict-en	7220	IPA	unreviewed	unspecified	-
+bahrain's	B AA0 R EY1 N Z	cmudict	7874	ARPAbet	unreviewed	unspecified	bahrain's
+bahrain's	B AY0 R EY1 N Z	cmudict	7875	ARPAbet	unreviewed	unspecified	bahrain's(2)
+bahrain's	baɪˈɹeɪnz/, /bɑˈɹeɪnz	ipa-dict-en	7249	IPA	unreviewed	unspecified	-
+barack	B AA1 R AH0 K	cmudict	8524	ARPAbet	unreviewed	unspecified	barack
+barack	B AE0 R AA1 K	cmudict	8525	ARPAbet	unreviewed	unspecified	barack(2)
+barack	b ɒ ɹ ə t s k	wikipron-eng	28735	IPA	unreviewed	unspecified	-
+barack	ˈbɑɹək/, /bæˈɹɑk	ipa-dict-en	7862	IPA	unreviewed	unspecified	-
+baranoski	B ER0 AH0 N AW1 S K IY0	cmudict	8535	ARPAbet	unreviewed	unspecified	baranoski
+baranoski	bɝəˈnaʊski	ipa-dict-en	7872	IPA	unreviewed	unspecified	-
+barretto	B AA0 R EH1 T OW0	cmudict	8885	ARPAbet	unreviewed	unspecified	barretto
+barretto	bɑˈɹɛtoʊ	ipa-dict-en	8193	IPA	unreviewed	unspecified	-
+barrickman	B AE1 R IH0 K M AH0 N	cmudict	8898	ARPAbet	unreviewed	unspecified	barrickman
+barrickman	ˈbæɹɪkmən	ipa-dict-en	8201	IPA	unreviewed	unspecified	-
+bassler	B AE1 S L ER0	cmudict	9185	ARPAbet	unreviewed	unspecified	bassler
+bassler	ˈbæsɫɝ	ipa-dict-en	8461	IPA	unreviewed	unspecified	-
+battery	B AE1 T ER0 IY0	cmudict	9317	ARPAbet	unreviewed	unspecified	battery
+battery	b æ t ə ɹ i	wikipron-eng	29108	IPA	unreviewed	unspecified	-
+battery	ˈbætɝi	ipa-dict-en	8582	IPA	unreviewed	unspecified	-
+belief	B IH0 L IY1 F	cmudict	10232	ARPAbet	unreviewed	unspecified	belief
+belief	b ɪ l iː f	wikipron-eng	29602	IPA	unreviewed	unspecified	-
+belief	bɪˈɫif	ipa-dict-en	9435	IPA	unreviewed	unspecified	-
+bewill	b ɪ w ɪ l	wikipron-eng	29991	IPA	unreviewed	unspecified	-
+bigheadedness	b ɪ ɡ h ɛ d ɪ d n ə s	wikipron-eng	30170	IPA	unreviewed	unspecified	-
+billig	B IH1 L IH0 G	cmudict	11663	ARPAbet	unreviewed	unspecified	billig
+billig	ˈbɪɫɪɡ	ipa-dict-en	10785	IPA	unreviewed	unspecified	-
+binkowski	B IH0 NG K AO1 F S K IY0	cmudict	11760	ARPAbet	unreviewed	unspecified	binkowski
+binkowski	bɪŋˈkɔfski	ipa-dict-en	10881	IPA	unreviewed	unspecified	-
+biosys	B AY1 OW0 S IH0 S	cmudict	11852	ARPAbet	unreviewed	unspecified	biosys
+biosys	ˈbaɪoʊsɪs	ipa-dict-en	10971	IPA	unreviewed	unspecified	-
+birden	B ER1 D AH0 N	cmudict	11897	ARPAbet	unreviewed	unspecified	birden
+birden	ˈbɝdən	ipa-dict-en	11012	IPA	unreviewed	unspecified	-
+bissen	B IH1 S AH0 N	cmudict	12028	ARPAbet	unreviewed	unspecified	bissen
+bissen	ˈbɪsən	ipa-dict-en	11143	IPA	unreviewed	unspecified	-
+bitterness	B IH1 T ER0 N AH0 S	cmudict	12074	ARPAbet	unreviewed	unspecified	bitterness
+bitterness	ˈbɪtɝnəs	ipa-dict-en	11188	IPA	unreviewed	unspecified	-
+blackham	B L AE1 K HH AH0 M	cmudict	12156	ARPAbet	unreviewed	unspecified	blackham
+blackham	ˈbɫækhəm	ipa-dict-en	11266	IPA	unreviewed	unspecified	-
+bleeder	b l i d ɚ	wikipron-eng	30765	IPA	unreviewed	unspecified	-
+bliss'	B L IH1 S	cmudict	12499	ARPAbet	unreviewed	unspecified	bliss'
+bliss'	ˈbɫɪs	ipa-dict-en	11604	IPA	unreviewed	unspecified	-
+blundered	B L AH1 N D ER0 D	cmudict	12791	ARPAbet	unreviewed	unspecified	blundered
+blundered	ˈbɫəndɝd	ipa-dict-en	11888	IPA	unreviewed	unspecified	-
+bober	B AA1 B ER0	cmudict	12924	ARPAbet	unreviewed	unspecified	bober
+bober	ˈbɑbɝ	ipa-dict-en	12017	IPA	unreviewed	unspecified	-
+bogus	B OW1 G AH0 S	cmudict	13135	ARPAbet	unreviewed	unspecified	bogus
+bogus	b o ʊ̯ ɡ ə s	wikipron-eng	31187	IPA	unreviewed	unspecified	-
+bogus	b ɔ ʊ̯ ɡ ə s	wikipron-eng	31188	IPA	unreviewed	unspecified	-
+bogus	ˈboʊɡəs	ipa-dict-en	12215	IPA	unreviewed	unspecified	-
+bolch	B OW1 L CH	cmudict	13238	ARPAbet	unreviewed	unspecified	bolch
+bolch	ˈboʊɫtʃ	ipa-dict-en	12314	IPA	unreviewed	unspecified	-
+boomtown	B UW1 M T AW2 N	cmudict	13621	ARPAbet	unreviewed	unspecified	boomtown
+boomtown	ˈbumˌtaʊn	ipa-dict-en	12683	IPA	unreviewed	unspecified	-
+boondoggles	B UW2 N D AA1 G AH0 L Z	cmudict	13625	ARPAbet	unreviewed	unspecified	boondoggles
+boondoggles	ˌbunˈdɑɡəɫz	ipa-dict-en	12687	IPA	unreviewed	unspecified	-
+boonstra	B UW1 N S T R AH0	cmudict	13628	ARPAbet	unreviewed	unspecified	boonstra
+boonstra	ˈbunstɹə	ipa-dict-en	12690	IPA	unreviewed	unspecified	-
+bop	B AA1 P	cmudict	13683	ARPAbet	unreviewed	unspecified	bop
+bop	b ɑ p	wikipron-eng	31456	IPA	unreviewed	unspecified	-
+bop	ˈbɑp	ipa-dict-en	12745	IPA	unreviewed	unspecified	-
+boschert	B AO1 SH ER0 T	cmudict	13867	ARPAbet	unreviewed	unspecified	boschert
+boschert	ˈbɔʃɝt	ipa-dict-en	12925	IPA	unreviewed	unspecified	-
+bouse	B AW1 S	cmudict	14144	ARPAbet	unreviewed	unspecified	bouse
+bouse	ˈbaʊs	ipa-dict-en	13182	IPA	unreviewed	unspecified	-
+branch	B R AE1 N CH	cmudict	14568	ARPAbet	unreviewed	unspecified	branch
+branch	b ɹ æ n t͡ʃ	wikipron-eng	31939	IPA	unreviewed	unspecified	-
+branch	ˈbɹæntʃ	ipa-dict-en	13585	IPA	unreviewed	unspecified	-
+brasow	B R AE1 S OW0	cmudict	14698	ARPAbet	unreviewed	unspecified	brasow
+brasow	B R AE1 Z OW0	cmudict	14699	ARPAbet	unreviewed	unspecified	brasow(2)
+brasow	ˈbɹæsoʊ/, /ˈbɹæzoʊ	ipa-dict-en	13710	IPA	unreviewed	unspecified	-
+brazeal	B R AH0 Z IY1 L	cmudict	14782	ARPAbet	unreviewed	unspecified	brazeal
+brazeal	bɹəˈziɫ	ipa-dict-en	13792	IPA	unreviewed	unspecified	-
+breighner	B R EY1 N ER0	cmudict	14933	ARPAbet	unreviewed	unspecified	breighner
+breighner	ˈbɹeɪnɝ	ipa-dict-en	13940	IPA	unreviewed	unspecified	-
+bren	B R EH1 N	cmudict	14962	ARPAbet	unreviewed	unspecified	bren
+bren	b ɹ ɛ n	wikipron-eng	32137	IPA	unreviewed	unspecified	-
+bren	ˈbɹɛn	ipa-dict-en	13967	IPA	unreviewed	unspecified	-
+breshears	B R EH1 SH IY0 R Z	cmudict	15005	ARPAbet	unreviewed	unspecified	breshears
+breshears	ˈbɹɛʃiɹz	ipa-dict-en	14008	IPA	unreviewed	unspecified	-
+brian	B R AY1 AH0 N	cmudict	15074	ARPAbet	unreviewed	unspecified	brian
+brian	ˈbɹaɪən	ipa-dict-en	14073	IPA	unreviewed	unspecified	-
+buccopalatal	b ʌ k o ʊ p æ l ə t ə l	wikipron-eng	32608	IPA	unreviewed	unspecified	-
+buczek	B AH1 CH EH0 K	cmudict	16103	ARPAbet	unreviewed	unspecified	buczek
+buczek	ˈbətʃɛk	ipa-dict-en	15058	IPA	unreviewed	unspecified	-
+burkett	B ER1 K IH0 T	cmudict	16715	ARPAbet	unreviewed	unspecified	burkett
+burkett	ˈbɝkɪt	ipa-dict-en	15635	IPA	unreviewed	unspecified	-
+burnup	B ER1 N AH2 P	cmudict	16806	ARPAbet	unreviewed	unspecified	burnup
+burnup	ˈbɝˌnəp	ipa-dict-en	15722	IPA	unreviewed	unspecified	-
+burrowers	B ER1 OW0 ER0 Z	cmudict	16842	ARPAbet	unreviewed	unspecified	burrowers
+burrowers	ˈbɝoʊɝz	ipa-dict-en	15757	IPA	unreviewed	unspecified	-
+burtch	B ER1 CH	cmudict	16861	ARPAbet	unreviewed	unspecified	burtch
+burtch	ˈbɝtʃ	ipa-dict-en	15775	IPA	unreviewed	unspecified	-
+busker's	B AH1 S K ER0 Z	cmudict	16962	ARPAbet	unreviewed	unspecified	busker's
+busker's	ˈbəskɝz	ipa-dict-en	15871	IPA	unreviewed	unspecified	-
+byssus	b ɪ s ə s	wikipron-eng	33159	IPA	unreviewed	unspecified	-
+cabbie	K AE1 B IY0	cmudict	17270	ARPAbet	unreviewed	unspecified	cabbie
+cabbie	k æ b i	wikipron-eng	33199	IPA	unreviewed	unspecified	-
+cabbie	ˈkæbi	ipa-dict-en	16160	IPA	unreviewed	unspecified	-
+cadillacs	K AE1 D AH0 L AE2 K S	cmudict	17398	ARPAbet	unreviewed	unspecified	cadillacs
+cadillacs	ˈkædəˌɫæks	ipa-dict-en	16274	IPA	unreviewed	unspecified	-
+calaboose	k æ l ə b uː s	wikipron-eng	33377	IPA	unreviewed	unspecified	-
+calandra	K AH0 L AE1 N D R AH0	cmudict	17532	ARPAbet	unreviewed	unspecified	calandra
+calandra	kəˈɫændɹə	ipa-dict-en	16400	IPA	unreviewed	unspecified	-
+calmaquip	K AE1 L M AH0 K W IH2 P	cmudict	17706	ARPAbet	unreviewed	unspecified	calmaquip
+calmaquip	ˈkæɫməˌkwɪp	ipa-dict-en	16566	IPA	unreviewed	unspecified	-
+calyx	K AE1 L IH0 K S	cmudict	17779	ARPAbet	unreviewed	unspecified	calyx
+calyx	k e ɪ l ɪ k s	wikipron-eng	33555	IPA	unreviewed	unspecified	-
+calyx	k æ l ɪ k s	wikipron-eng	33556	IPA	unreviewed	unspecified	-
+calyx	ˈkæɫɪks	ipa-dict-en	16627	IPA	unreviewed	unspecified	-
+cammarota	K AA0 M AA0 R OW1 T AH0	cmudict	17862	ARPAbet	unreviewed	unspecified	cammarota
+cammarota	kɑmɑˈɹoʊtə	ipa-dict-en	16703	IPA	unreviewed	unspecified	-
+capley	K AE1 P L IY0	cmudict	18295	ARPAbet	unreviewed	unspecified	capley
+capley	ˈkæpɫi	ipa-dict-en	17108	IPA	unreviewed	unspecified	-
+carbonyl	k ɑː b ə n a ɪ l	wikipron-eng	34058	IPA	unreviewed	unspecified	-
+carbonyl	k ɑː b ə n ɪ l	wikipron-eng	34059	IPA	unreviewed	unspecified	-
+carbonyl	k ɑː ɹ b ə n a ɪ l	wikipron-eng	34060	IPA	unreviewed	unspecified	-
+carbonyl	k ɑː ɹ b ə n ɪ l	wikipron-eng	34061	IPA	unreviewed	unspecified	-
+cardholder	K AA1 R D HH OW2 L D ER0	cmudict	18497	ARPAbet	unreviewed	unspecified	cardholder
+cardholder	ˈkɑɹdˌhoʊɫdɝ	ipa-dict-en	17301	IPA	unreviewed	unspecified	-
+carmen	K AA1 R M AH0 N	cmudict	18718	ARPAbet	unreviewed	unspecified	carmen
+carmen	ˈkɑɹmən	ipa-dict-en	17517	IPA	unreviewed	unspecified	-
+carmy	K AA1 R M IY0	cmudict	18733	ARPAbet	unreviewed	unspecified	carmy
+carmy	ˈkɑɹmi	ipa-dict-en	17532	IPA	unreviewed	unspecified	-
+carny	k ɑː n i	wikipron-eng	34271	IPA	unreviewed	unspecified	-
+carny	k ɑː ɹ n i	wikipron-eng	34272	IPA	unreviewed	unspecified	-
+carosella	K AA0 R OW0 S EH1 L AH0	cmudict	18803	ARPAbet	unreviewed	unspecified	carosella
+carosella	kɑɹoʊˈsɛɫə	ipa-dict-en	17592	IPA	unreviewed	unspecified	-
+cascio	K AE1 S IY0 OW0	cmudict	19066	ARPAbet	unreviewed	unspecified	cascio
+cascio	ˈkæsioʊ	ipa-dict-en	17834	IPA	unreviewed	unspecified	-
+casey's	K EY1 S IY0 Z	cmudict	19090	ARPAbet	unreviewed	unspecified	casey's
+casey's	ˈkeɪsiz	ipa-dict-en	17856	IPA	unreviewed	unspecified	-
+cataclysm	K AE1 T AH0 K L IH2 S AH0 M	cmudict	19307	ARPAbet	unreviewed	unspecified	cataclysm
+cataclysm	k æ t ə k l ɪ z m̩	wikipron-eng	34499	IPA	unreviewed	unspecified	-
+cataclysm	ˈkætəˌkɫɪsəm	ipa-dict-en	18061	IPA	unreviewed	unspecified	-
+celestine	CH EH0 L EH0 S T IY1 N IY0	cmudict	19781	ARPAbet	unreviewed	unspecified	celestine
+celestine	tʃɛɫɛˈstini	ipa-dict-en	18489	IPA	unreviewed	unspecified	-
+cesario	CH EH0 S AA1 R IY0 OW0	cmudict	20061	ARPAbet	unreviewed	unspecified	cesario
+cesario	tʃɛˈsɑɹioʊ	ipa-dict-en	18748	IPA	unreviewed	unspecified	-
+chamblin	CH AE1 M B L IH0 N	cmudict	20221	ARPAbet	unreviewed	unspecified	chamblin
+chamblin	ˈtʃæmbɫɪn	ipa-dict-en	18894	IPA	unreviewed	unspecified	-
+chants	CH AE1 N T S	cmudict	20321	ARPAbet	unreviewed	unspecified	chants
+chants	ˈtʃænts	ipa-dict-en	18983	IPA	unreviewed	unspecified	-
+chapstick	t͡ʃ æ p s t ɪ k	wikipron-eng	35373	IPA	unreviewed	unspecified	-
+chariot	CH EH1 R IY0 AH0 T	cmudict	20412	ARPAbet	unreviewed	unspecified	chariot
+chariot	t͡ʃ æ ɹ i ə t	wikipron-eng	35429	IPA	unreviewed	unspecified	-
+chariot	t͡ʃ ɛ ɹ i ə t	wikipron-eng	35430	IPA	unreviewed	unspecified	-
+chariot	ˈtʃɛɹiət	ipa-dict-en	19070	IPA	unreviewed	unspecified	-
+charred	CH AA1 R D	cmudict	20485	ARPAbet	unreviewed	unspecified	charred
+charred	ˈtʃɑɹd	ipa-dict-en	19135	IPA	unreviewed	unspecified	-
+cheating	CH IY1 T IH0 NG	cmudict	20659	ARPAbet	unreviewed	unspecified	cheating
+cheating	t͡ʃ iː t ɪ ŋ	wikipron-eng	35586	IPA	unreviewed	unspecified	-
+cheating	ˈtʃitɪŋ	ipa-dict-en	19293	IPA	unreviewed	unspecified	-
+cheesecake	CH IY1 Z K EY2 K	cmudict	20732	ARPAbet	unreviewed	unspecified	cheesecake
+cheesecake	t͡ʃ i z k e ɪ k	wikipron-eng	35649	IPA	unreviewed	unspecified	-
+cheesecake	t͡ʃ ɛ z k e ɪ k	wikipron-eng	35650	IPA	unreviewed	unspecified	-
+cheesecake	t͡ʃ ɪ z k e ɪ k	wikipron-eng	35651	IPA	unreviewed	unspecified	-
+cheesecake	ˈtʃizˌkeɪk	ipa-dict-en	19365	IPA	unreviewed	unspecified	-
+chemtrails	k ɛ m t ɹ e ɪ l s	wikipron-eng	35700	IPA	unreviewed	unspecified	-
+chickling	t ʃ ɪ k l ɪ ŋ	wikipron-eng	35819	IPA	unreviewed	unspecified	-
+chits	CH IH1 T S	cmudict	21217	ARPAbet	unreviewed	unspecified	chits
+chits	t͡ʃ ɪ t s	wikipron-eng	36023	IPA	unreviewed	unspecified	-
+chits	ˈtʃɪts	ipa-dict-en	19818	IPA	unreviewed	unspecified	-
+chorals	K AO1 R AH0 L Z	cmudict	21340	ARPAbet	unreviewed	unspecified	chorals
+chorals	ˈkɔɹəɫz	ipa-dict-en	19933	IPA	unreviewed	unspecified	-
+chromatography	K R OW0 M AH0 T AA1 G R AH0 F IY0	cmudict	21477	ARPAbet	unreviewed	unspecified	chromatography
+chromatography	kɹoʊməˈtɑɡɹəfi	ipa-dict-en	20061	IPA	unreviewed	unspecified	-
+citalopram	s a ɪ t æ l ə p ɹ æ m	wikipron-eng	36694	IPA	unreviewed	unspecified	-
+citalopram	s ɪ t æ l ə p ɹ æ m	wikipron-eng	36695	IPA	unreviewed	unspecified	-
+clarksville	K L AA1 R K S V IH2 L	cmudict	22071	ARPAbet	unreviewed	unspecified	clarksville
+clarksville	ˈkɫɑɹksˌvɪɫ	ipa-dict-en	20626	IPA	unreviewed	unspecified	-
+classon	K L AE1 S AH0 N	cmudict	22115	ARPAbet	unreviewed	unspecified	classon
+classon	ˈkɫæsən	ipa-dict-en	20669	IPA	unreviewed	unspecified	-
+climatologist	K L AY2 M AH0 T AA1 L AH0 JH IH0 S T	cmudict	22370	ARPAbet	unreviewed	unspecified	climatologist(2)
+climatologist	K L IH2 M AH0 T AA1 L AH0 JH IH0 S T	cmudict	22369	ARPAbet	unreviewed	unspecified	climatologist
+climatologist	k l a ɪ m ə t ɒ l ə d ʒ ɪ s t	wikipron-eng	37075	IPA	unreviewed	unspecified	-
+climatologist	ˌkɫaɪməˈtɑɫədʒɪst/, /ˌkɫɪməˈtɑɫədʒɪst	ipa-dict-en	20909	IPA	unreviewed	unspecified	-
+clockpost	k l ɒ k p ə ʊ s t	wikipron-eng	37148	IPA	unreviewed	unspecified	-
+cloudscraper	k l a ʊ d s k ɹ e ɪ p ɚ	wikipron-eng	37251	IPA	unreviewed	unspecified	-
+co-opt	K OW0 AA1 P T	cmudict	22668	ARPAbet	unreviewed	unspecified	co-opt
+co-opt	koʊˈɑpt	ipa-dict-en	21189	IPA	unreviewed	unspecified	-
+coaster	K OW1 S T ER0	cmudict	22718	ARPAbet	unreviewed	unspecified	coaster
+coaster	k o ʊ̯ s t ɚ	wikipron-eng	37389	IPA	unreviewed	unspecified	-
+coaster	ˈkoʊstɝ	ipa-dict-en	21238	IPA	unreviewed	unspecified	-
+cockamamie	K AO2 K AH0 M EY1 M IY0	cmudict	22814	ARPAbet	unreviewed	unspecified	cockamamie
+cockamamie	k ɑ k ə m e ɪ m i	wikipron-eng	37452	IPA	unreviewed	unspecified	-
+cockamamie	ˌkɔkəˈmeɪmi	ipa-dict-en	21332	IPA	unreviewed	unspecified	-
+collects	K AH0 L EH1 K T S	cmudict	23228	ARPAbet	unreviewed	unspecified	collects
+collects	kəˈɫɛkts	ipa-dict-en	21731	IPA	unreviewed	unspecified	-
+colley	K AA1 L IY0	cmudict	23252	ARPAbet	unreviewed	unspecified	colley
+colley	ˈkɑɫi	ipa-dict-en	21755	IPA	unreviewed	unspecified	-
+collopy	K AH0 L OW1 P IY0	cmudict	23293	ARPAbet	unreviewed	unspecified	collopy
+collopy	kəˈɫoʊpi	ipa-dict-en	21795	IPA	unreviewed	unspecified	-
+comerica	K AH0 M EH1 R IH0 K AH0	cmudict	23522	ARPAbet	unreviewed	unspecified	comerica
+comerica	kəˈmɛɹɪkə	ipa-dict-en	22013	IPA	unreviewed	unspecified	-
+comfortless	k ʌ m f ə ɹ t l ə s	wikipron-eng	37956	IPA	unreviewed	unspecified	-
+comfyish	k ʌ m f i ɪ ʃ	wikipron-eng	37962	IPA	unreviewed	unspecified	-
+comma	K AA1 M AH0	cmudict	23567	ARPAbet	unreviewed	unspecified	comma
+comma	ˈkɑmə	ipa-dict-en	22057	IPA	unreviewed	unspecified	-
+commerzbank	K AA1 M ER0 Z B AE2 NG K	cmudict	23637	ARPAbet	unreviewed	unspecified	commerzbank
+commerzbank	ˈkɑmɝzˌbæŋk	ipa-dict-en	22123	IPA	unreviewed	unspecified	-
+commie	K AA1 M IY0	cmudict	23639	ARPAbet	unreviewed	unspecified	commie
+commie	k ɑ m i	wikipron-eng	38022	IPA	unreviewed	unspecified	-
+commie	ˈkɑmi	ipa-dict-en	22125	IPA	unreviewed	unspecified	-
+commodify	k ə m ɑ d ɪ f a ɪ	wikipron-eng	38063	IPA	unreviewed	unspecified	-
+community	K AH0 M Y UW1 N AH0 T IY0	cmudict	23731	ARPAbet	unreviewed	unspecified	community
+community	K AH0 M Y UW1 N IH0 T IY0	cmudict	23732	ARPAbet	unreviewed	unspecified	community(2)
+community	k m j u n ə t i	wikipron-eng	38103	IPA	unreviewed	unspecified	-
+community	k ə m j u n ə t i	wikipron-eng	38104	IPA	unreviewed	unspecified	-
+community	kəmˈjunəti/, /kəmˈjunɪti	ipa-dict-en	22208	IPA	unreviewed	unspecified	-
+complementary	K AA2 M P L AH0 M EH1 N CH IY0	cmudict	23869	ARPAbet	unreviewed	unspecified	complementary(2)
+complementary	K AA2 M P L AH0 M EH1 N T R IY0	cmudict	23868	ARPAbet	unreviewed	unspecified	complementary
+complementary	k ɑ m p l ɪ m ɛ n t ə ɹ i	wikipron-eng	38219	IPA	unreviewed	unspecified	-
+complementary	k ɑ m p l ɪ m ɛ n t ɹ i	wikipron-eng	38220	IPA	unreviewed	unspecified	-
+complementary	ˌkɑmpɫəˈmɛntɹi/, /ˌkɑmpɫəˈmɛntʃi	ipa-dict-en	22336	IPA	unreviewed	unspecified	-
+complements	K AA1 M P L AH0 M AH0 N T S	cmudict	23872	ARPAbet	unreviewed	unspecified	complements
+complements	ˈkɑmpɫəmənts	ipa-dict-en	22339	IPA	unreviewed	unspecified	-
+condron	K AA1 N D R AH0 N	cmudict	24234	ARPAbet	unreviewed	unspecified	condron
+condron	ˈkɑndɹən	ipa-dict-en	22670	IPA	unreviewed	unspecified	-
+congregated	K AA1 NG G R IH0 G EY2 T IH0 D	cmudict	24428	ARPAbet	unreviewed	unspecified	congregated
+congregated	ˈkɑŋɡɹɪˌɡeɪtɪd	ipa-dict-en	22844	IPA	unreviewed	unspecified	-
+conjugation	K AA2 N JH AH0 G EY1 SH AH0 N	cmudict	24480	ARPAbet	unreviewed	unspecified	conjugation
+conjugation	k ɑ n d͡ʒ ə ɡ e ɪ ʃ ə n	wikipron-eng	38777	IPA	unreviewed	unspecified	-
+conjugation	ˌkɑndʒəˈɡeɪʃən	ipa-dict-en	22886	IPA	unreviewed	unspecified	-
+consumes	K AH0 N S UW1 M Z	cmudict	24842	ARPAbet	unreviewed	unspecified	consumes
+consumes	kənˈsumz	ipa-dict-en	23226	IPA	unreviewed	unspecified	-
+contiguity	k ɑ n t ɪ ɡ j u ɪ t i	wikipron-eng	39169	IPA	unreviewed	unspecified	-
+coppock	K AA1 P AH0 K	cmudict	25367	ARPAbet	unreviewed	unspecified	coppock
+coppock	ˈkɑpək	ipa-dict-en	23703	IPA	unreviewed	unspecified	-
+coral	K AO1 R AH0 L	cmudict	25404	ARPAbet	unreviewed	unspecified	coral
+coral	k ɔ ɹ ə l	wikipron-eng	39576	IPA	unreviewed	unspecified	-
+coral	ˈkɔɹəɫ	ipa-dict-en	23739	IPA	unreviewed	unspecified	-
+corman	K AO1 R M AH0 N	cmudict	25533	ARPAbet	unreviewed	unspecified	corman
+corman	ˈkɔɹmən	ipa-dict-en	23867	IPA	unreviewed	unspecified	-
+cosgrove	K AA1 S G R AH0 V	cmudict	25826	ARPAbet	unreviewed	unspecified	cosgrove
+cosgrove	ˈkɑsɡɹəv	ipa-dict-en	24144	IPA	unreviewed	unspecified	-
+couches	K AW1 CH IH0 Z	cmudict	25982	ARPAbet	unreviewed	unspecified	couches
+couches	k a ʊ t͡ʃ ɪ z	wikipron-eng	39921	IPA	unreviewed	unspecified	-
+couches	ˈkaʊtʃɪz	ipa-dict-en	24289	IPA	unreviewed	unspecified	-
+crays	K R EY1 Z	cmudict	26620	ARPAbet	unreviewed	unspecified	crays
+crays	ˈkɹeɪz	ipa-dict-en	24883	IPA	unreviewed	unspecified	-
+cream	K R IY1 M	cmudict	26639	ARPAbet	unreviewed	unspecified	cream
+cream	k ɹ iː m	wikipron-eng	40410	IPA	unreviewed	unspecified	-
+cream	ˈkɹim	ipa-dict-en	24902	IPA	unreviewed	unspecified	-
+creolize	K R IY1 OW2 L AY2 Z	cmudict	26764	ARPAbet	unreviewed	unspecified	creolize
+creolize	k ɹ iː ə l a ɪ z	wikipron-eng	40527	IPA	unreviewed	unspecified	-
+creolize	ˈkɹiˌoʊˌɫaɪz	ipa-dict-en	25021	IPA	unreviewed	unspecified	-
+crofoot	K R OW1 F UH0 T	cmudict	27031	ARPAbet	unreviewed	unspecified	crofoot
+crofoot	ˈkɹoʊfʊt	ipa-dict-en	25275	IPA	unreviewed	unspecified	-
+crosthwait	K R AA1 S TH W AH0 T	cmudict	27166	ARPAbet	unreviewed	unspecified	crosthwait
+crosthwait	ˈkɹɑsθwət	ipa-dict-en	25406	IPA	unreviewed	unspecified	-
+curtails	K ER0 T EY1 L Z	cmudict	27750	ARPAbet	unreviewed	unspecified	curtails
+curtails	kɝˈteɪɫz	ipa-dict-en	25969	IPA	unreviewed	unspecified	-
+cutaia	K UW0 T AA1 Y AH0	cmudict	27832	ARPAbet	unreviewed	unspecified	cutaia
+cutaia	kuˈtɑjə	ipa-dict-en	26044	IPA	unreviewed	unspecified	-
+czarist	Z AA1 R IH0 S T	cmudict	28037	ARPAbet	unreviewed	unspecified	czarist
+czarist	ˈzɑɹɪst	ipa-dict-en	26228	IPA	unreviewed	unspecified	-
+daleel	d ə l iː l	wikipron-eng	41750	IPA	unreviewed	unspecified	-
+debor	D EH1 B AO0 R	cmudict	29227	ARPAbet	unreviewed	unspecified	debor
+debor	ˈdɛbɔɹ	ipa-dict-en	27340	IPA	unreviewed	unspecified	-
+deception	D IH0 S EH1 P SH AH0 N	cmudict	29360	ARPAbet	unreviewed	unspecified	deception
+deception	dɪˈsɛpʃən	ipa-dict-en	27462	IPA	unreviewed	unspecified	-
+deems	D IY1 M Z	cmudict	29588	ARPAbet	unreviewed	unspecified	deems
+deems	d iː m z	wikipron-eng	42408	IPA	unreviewed	unspecified	-
+deems	ˈdimz	ipa-dict-en	27677	IPA	unreviewed	unspecified	-
+deere	D IH1 R	cmudict	29605	ARPAbet	unreviewed	unspecified	deere
+deere	ˈdɪɹ	ipa-dict-en	27693	IPA	unreviewed	unspecified	-
+defied	D IH0 F AY1 D	cmudict	29710	ARPAbet	unreviewed	unspecified	defied
+defied	dɪˈfaɪd	ipa-dict-en	27790	IPA	unreviewed	unspecified	-
+dekay	D AH0 K EY1	cmudict	29948	ARPAbet	unreviewed	unspecified	dekay
+dekay	dəˈkeɪ	ipa-dict-en	28016	IPA	unreviewed	unspecified	-
+dekko	d ɛ k ə ʊ	wikipron-eng	42612	IPA	unreviewed	unspecified	-
+delapaz	D EY0 L AA1 P AA0 Z	cmudict	29991	ARPAbet	unreviewed	unspecified	delapaz
+delapaz	deɪˈɫɑpɑz	ipa-dict-en	28057	IPA	unreviewed	unspecified	-
+delouis	D EH2 L UW0 IY1 Z	cmudict	30231	ARPAbet	unreviewed	unspecified	delouis
+delouis	ˌdɛɫuˈiz	ipa-dict-en	28275	IPA	unreviewed	unspecified	-
+delusory	d ɪ l uː z ə ɹ i	wikipron-eng	42718	IPA	unreviewed	unspecified	-
+demeanours	D IH0 M IY1 N ER0 Z	cmudict	30366	ARPAbet	unreviewed	unspecified	demeanours
+demeanours	dɪˈminɝz	ipa-dict-en	28407	IPA	unreviewed	unspecified	-
+depreciate	D IH0 P R IY1 SH IY0 EY2 T	cmudict	30870	ARPAbet	unreviewed	unspecified	depreciate
+depreciate	d ə p ɹ i ʃ i e ɪ t	wikipron-eng	43017	IPA	unreviewed	unspecified	-
+depreciate	d ɪ p ɹ iː ʃ ɪ e ɪ t	wikipron-eng	43018	IPA	unreviewed	unspecified	-
+depreciate	dɪˈpɹiʃiˌeɪt	ipa-dict-en	28873	IPA	unreviewed	unspecified	-
+deregulator	D IY0 R EH1 G Y AH0 L EY0 T ER0	cmudict	30943	ARPAbet	unreviewed	unspecified	deregulator
+deregulator	diˈɹɛɡjəɫeɪtɝ	ipa-dict-en	28942	IPA	unreviewed	unspecified	-
+descension	d ɪ s ɛ n ʃ ə n	wikipron-eng	43131	IPA	unreviewed	unspecified	-
+desertology	d ɛ z ə t ɒ l ə d͡ʒ i	wikipron-eng	43163	IPA	unreviewed	unspecified	-
+desertology	d ɛ z ə ɹ t ɒ l ə d͡ʒ i	wikipron-eng	43164	IPA	unreviewed	unspecified	-
+deva	D EY1 V AH0	cmudict	31482	ARPAbet	unreviewed	unspecified	deva
+deva	d e ɪ v ə	wikipron-eng	43387	IPA	unreviewed	unspecified	-
+deva	ˈdeɪvə	ipa-dict-en	29421	IPA	unreviewed	unspecified	-
+devane	D IH0 V EY1 N	cmudict	31498	ARPAbet	unreviewed	unspecified	devane
+devane	dɪˈveɪn	ipa-dict-en	29434	IPA	unreviewed	unspecified	-
+devo	d iː v o ʊ	wikipron-eng	43438	IPA	unreviewed	unspecified	-
+devo	d ɛ v o ʊ	wikipron-eng	43439	IPA	unreviewed	unspecified	-
+dialect	D AY1 AH0 L EH2 K T	cmudict	31758	ARPAbet	unreviewed	unspecified	dialect
+dialect	d a ɪ ə l ɛ k t	wikipron-eng	43555	IPA	unreviewed	unspecified	-
+dialect	ˈdaɪəˌɫɛkt	ipa-dict-en	29677	IPA	unreviewed	unspecified	-
+diller	D IH1 L ER0	cmudict	32250	ARPAbet	unreviewed	unspecified	diller
+diller	ˈdɪɫɝ	ipa-dict-en	30112	IPA	unreviewed	unspecified	-
+disclusion	d ɪ s k l uː ʒ ə n	wikipron-eng	44290	IPA	unreviewed	unspecified	-
+dissatisfaction	D IH2 S AE0 T IH0 S F AE1 K SH AH0 N	cmudict	33192	ARPAbet	unreviewed	unspecified	dissatisfaction
+dissatisfaction	d ɪ s s æ t ɪ s f æ k ʃ ə n	wikipron-eng	44610	IPA	unreviewed	unspecified	-
+dissatisfaction	ˌdɪsætɪsˈfækʃən	ipa-dict-en	30914	IPA	unreviewed	unspecified	-
+distiller	D IH0 S T IH1 L ER0	cmudict	33276	ARPAbet	unreviewed	unspecified	distiller
+distiller	dɪˈstɪɫɝ	ipa-dict-en	30990	IPA	unreviewed	unspecified	-
+dodos	D OW1 D OW0 Z	cmudict	33706	ARPAbet	unreviewed	unspecified	dodos
+dodos	ˈdoʊdoʊz	ipa-dict-en	31360	IPA	unreviewed	unspecified	-
+doke	D OW1 K	cmudict	33807	ARPAbet	unreviewed	unspecified	doke
+doke	ˈdoʊk	ipa-dict-en	31450	IPA	unreviewed	unspecified	-
+dolour	d o ʊ l ɚ	wikipron-eng	45071	IPA	unreviewed	unspecified	-
+dor	d ɔː	wikipron-eng	45218	IPA	unreviewed	unspecified	-
+dor	d ɔː ɹ	wikipron-eng	45219	IPA	unreviewed	unspecified	-
+doritos	D AO2 R IY1 T OW0 Z	cmudict	34225	ARPAbet	unreviewed	unspecified	doritos
+doritos	ˌdɔˈɹitoʊz	ipa-dict-en	31837	IPA	unreviewed	unspecified	-
+dorst	D AO1 R S T	cmudict	34279	ARPAbet	unreviewed	unspecified	dorst
+dorst	ˈdɔɹst	ipa-dict-en	31888	IPA	unreviewed	unspecified	-
+dotzler	D AA1 T S L ER0	cmudict	34352	ARPAbet	unreviewed	unspecified	dotzler
+dotzler	ˈdɑtsɫɝ	ipa-dict-en	31953	IPA	unreviewed	unspecified	-
+draino	d ɹ e ɪ n o ʊ	wikipron-eng	45515	IPA	unreviewed	unspecified	-
+dressing	D R EH1 S IH0 NG	cmudict	34800	ARPAbet	unreviewed	unspecified	dressing
+dressing	d ɹ ɛ s ɪ ŋ	wikipron-eng	45637	IPA	unreviewed	unspecified	-
+dressing	ˈdɹɛsɪŋ	ipa-dict-en	32378	IPA	unreviewed	unspecified	-
+duchene	D AH1 K IY0 N	cmudict	35160	ARPAbet	unreviewed	unspecified	duchene
+duchene	ˈdəkin	ipa-dict-en	32715	IPA	unreviewed	unspecified	-
+duchossois	D UW0 CH AO1 S W AA2	cmudict	35166	ARPAbet	unreviewed	unspecified	duchossois
+duchossois	duˈtʃɔˌswɑ	ipa-dict-en	32721	IPA	unreviewed	unspecified	-
+dudess	d j uː d ɛ s	wikipron-eng	45910	IPA	unreviewed	unspecified	-
+dudess	d uː d ɛ s	wikipron-eng	45911	IPA	unreviewed	unspecified	-
+dullest	D AH1 L AH0 S T	cmudict	35355	ARPAbet	unreviewed	unspecified	dullest
+dullest	ˈdəɫəst	ipa-dict-en	32899	IPA	unreviewed	unspecified	-
+dumb-ass	D AH1 M B AE2 S	cmudict	35375	ARPAbet	unreviewed	unspecified	dumb-ass
+dumb-ass	ˈdəmˌbæs	ipa-dict-en	32918	IPA	unreviewed	unspecified	-
+dumpster	D AH1 M P S T ER0	cmudict	35411	ARPAbet	unreviewed	unspecified	dumpster
+dumpster	d ʌ m p s t ɚ	wikipron-eng	45985	IPA	unreviewed	unspecified	-
+dumpster	ˈdəmpstɝ	ipa-dict-en	32954	IPA	unreviewed	unspecified	-
+dyche	D AY1 CH	cmudict	35761	ARPAbet	unreviewed	unspecified	dyche
+dyche	ˈdaɪtʃ	ipa-dict-en	33287	IPA	unreviewed	unspecified	-
+dyspraxia	d ɪ s p ɹ æ k s i ə	wikipron-eng	46251	IPA	unreviewed	unspecified	-
+eadie	EH1 D IY0	cmudict	35868	ARPAbet	unreviewed	unspecified	eadie
+eadie	ˈɛdi	ipa-dict-en	33391	IPA	unreviewed	unspecified	-
+eased	IY1 Z D	cmudict	36011	ARPAbet	unreviewed	unspecified	eased
+eased	iː z d	wikipron-eng	46383	IPA	unreviewed	unspecified	-
+eased	ˈizd	ipa-dict-en	33511	IPA	unreviewed	unspecified	-
+easter	IY1 S T ER0	cmudict	36034	ARPAbet	unreviewed	unspecified	easter
+easter	i s t ɚ	wikipron-eng	46397	IPA	unreviewed	unspecified	-
+easter	ˈistɝ	ipa-dict-en	33534	IPA	unreviewed	unspecified	-
+eberl	EH1 B ER0 L	cmudict	36132	ARPAbet	unreviewed	unspecified	eberl
+eberl	ˈɛbɝɫ	ipa-dict-en	33621	IPA	unreviewed	unspecified	-
+ecumenopoleis	ɛ k j u m ɛ n ɒ p ɒ l ɛ ɪ z	wikipron-eng	46569	IPA	unreviewed	unspecified	-
+edges	EH1 JH AH0 Z	cmudict	36386	ARPAbet	unreviewed	unspecified	edges
+edges	EH1 JH IH0 Z	cmudict	36387	ARPAbet	unreviewed	unspecified	edges(2)
+edges	ɛ d͡ʒ ɪ z	wikipron-eng	46589	IPA	unreviewed	unspecified	-
+edges	ˈɛdʒəz/, /ˈɛdʒɪz	ipa-dict-en	33832	IPA	unreviewed	unspecified	-
+edizione	EH0 D IY2 Z IY0 OW1 N IY0	cmudict	36456	ARPAbet	unreviewed	unspecified	edizione
+edizione	ɛˌdiziˈoʊni	ipa-dict-en	33896	IPA	unreviewed	unspecified	-
+edwardson	EH1 D W AO0 R D S AH0 N	cmudict	36541	ARPAbet	unreviewed	unspecified	edwardson
+edwardson	ˈɛdwɔɹdsən	ipa-dict-en	33965	IPA	unreviewed	unspecified	-
+ehle	EH1 L	cmudict	36704	ARPAbet	unreviewed	unspecified	ehle
+ehle	ˈɛɫ	ipa-dict-en	34113	IPA	unreviewed	unspecified	-
+elance	ɪ l æ n s	wikipron-eng	46884	IPA	unreviewed	unspecified	-
+elance	ɪ l ɑː n s	wikipron-eng	46885	IPA	unreviewed	unspecified	-
+elisa's	AH0 L IY1 S AH0 Z	cmudict	37215	ARPAbet	unreviewed	unspecified	elisa's
+elisa's	AH0 L IY1 Z AH0 Z	cmudict	37216	ARPAbet	unreviewed	unspecified	elisa's(2)
+elisa's	əˈɫisəz/, /əˈɫizəz	ipa-dict-en	34585	IPA	unreviewed	unspecified	-
+enantiornithine	ɪ n æ n t i ɔː n ɪ θ a ɪ n	wikipron-eng	47454	IPA	unreviewed	unspecified	-
+enantiornithine	ɪ n æ n t i ɔː ɹ n ɪ θ a ɪ n	wikipron-eng	47455	IPA	unreviewed	unspecified	-
+enforcing	EH0 N F AO1 R S IH0 NG	cmudict	38159	ARPAbet	unreviewed	unspecified	enforcing
+enforcing	ɛnˈfɔɹsɪŋ	ipa-dict-en	35403	IPA	unreviewed	unspecified	-
+enscripturating	ɪ n s k ɹ ɪ p t͡ʃ ə ɹ e ɪ t ɪ ŋ	wikipron-eng	47833	IPA	unreviewed	unspecified	-
+ensile	ɛ n s a ɪ l	wikipron-eng	47849	IPA	unreviewed	unspecified	-
+ensile	ɛ n s a ɪ ə l	wikipron-eng	47850	IPA	unreviewed	unspecified	-
+entrees	AA1 N T R EY2 Z	cmudict	38583	ARPAbet	unreviewed	unspecified	entrees
+entrees	ˈɑnˌtɹeɪz	ipa-dict-en	35760	IPA	unreviewed	unspecified	-
+entwined	EH0 N T W AY1 N D	cmudict	38610	ARPAbet	unreviewed	unspecified	entwined
+entwined	ɛntˈwaɪnd	ipa-dict-en	35785	IPA	unreviewed	unspecified	-
+enum	i n ʌ m	wikipron-eng	47991	IPA	unreviewed	unspecified	-
+enum	ɪ n u m	wikipron-eng	47992	IPA	unreviewed	unspecified	-
+epigyne	ɛ p ɪ d͡ʒ a ɪ n	wikipron-eng	48131	IPA	unreviewed	unspecified	-
+eplerenone	ɛ p l ɛ ɹ ə n o ʊ n	wikipron-eng	48221	IPA	unreviewed	unspecified	-
+equibank	EH1 K W AH0 B AE2 NG K	cmudict	38828	ARPAbet	unreviewed	unspecified	equibank
+equibank	ˈɛkwəˌbæŋk	ipa-dict-en	35981	IPA	unreviewed	unspecified	-
+esthiomene	ɛ s θ i ɒ m ə n i	wikipron-eng	48606	IPA	unreviewed	unspecified	-
+expensive	IH0 K S P EH1 N S IH0 V	cmudict	40306	ARPAbet	unreviewed	unspecified	expensive
+expensive	ɪ k s p ɛ n s ɪ v	wikipron-eng	49439	IPA	unreviewed	unspecified	-
+expensive	ɪ k s p ɪ n s ɪ v	wikipron-eng	49440	IPA	unreviewed	unspecified	-
+expensive	ɪkˈspɛnsɪv	ipa-dict-en	37267	IPA	unreviewed	unspecified	-
+exploded	IH0 K S P L OW1 D AH0 D	cmudict	40356	ARPAbet	unreviewed	unspecified	exploded
+exploded	IH0 K S P L OW1 D IH0 D	cmudict	40357	ARPAbet	unreviewed	unspecified	exploded(2)
+exploded	ɪksˈpɫoʊdəd/, /ɪksˈpɫoʊdɪd	ipa-dict-en	37317	IPA	unreviewed	unspecified	-
+expose	IH0 K S P OW1 Z	cmudict	40405	ARPAbet	unreviewed	unspecified	expose
+expose	ɛ k s p o ʊ z	wikipron-eng	49522	IPA	unreviewed	unspecified	-
+expose	ɪ k s p o ʊ z	wikipron-eng	49523	IPA	unreviewed	unspecified	-
+expose	ɪkˈspoʊz	ipa-dict-en	37358	IPA	unreviewed	unspecified	-
+exposures	IH0 K S P OW1 ZH ER0 Z	cmudict	40414	ARPAbet	unreviewed	unspecified	exposures
+exposures	ɪkˈspoʊʒɝz	ipa-dict-en	37366	IPA	unreviewed	unspecified	-
+fabricated	F AE1 B R IH0 K EY2 T AH0 D	cmudict	40683	ARPAbet	unreviewed	unspecified	fabricated
+fabricated	F AE1 B R IH0 K EY2 T IH0 D	cmudict	40684	ARPAbet	unreviewed	unspecified	fabricated(2)
+fabricated	ˈfæbɹɪˌkeɪtəd/, /ˈfæbɹɪˌkeɪtɪd	ipa-dict-en	37622	IPA	unreviewed	unspecified	-
+facetious	F AH0 S IY1 SH AH0 S	cmudict	40720	ARPAbet	unreviewed	unspecified	facetious
+facetious	f ə s iː ʃ ə s	wikipron-eng	49860	IPA	unreviewed	unspecified	-
+facetious	fəˈsiʃəs	ipa-dict-en	37657	IPA	unreviewed	unspecified	-
+facilitating	F AH0 S IH1 L AH0 T EY2 T IH0 NG	cmudict	40733	ARPAbet	unreviewed	unspecified	facilitating
+facilitating	fəˈsɪɫəˌteɪtɪŋ	ipa-dict-en	37670	IPA	unreviewed	unspecified	-
+falconi	F AA0 L K OW1 N IY0	cmudict	40937	ARPAbet	unreviewed	unspecified	falconi
+falconi	fɑɫˈkoʊni	ipa-dict-en	37867	IPA	unreviewed	unspecified	-
+farnum	F AA1 R N AH0 M	cmudict	41224	ARPAbet	unreviewed	unspecified	farnum
+farnum	ˈfɑɹnəm	ipa-dict-en	38136	IPA	unreviewed	unspecified	-
+fatherland	F AA1 DH ER0 L AE2 N D	cmudict	41364	ARPAbet	unreviewed	unspecified	fatherland
+fatherland	ˈfɑðɝˌɫænd	ipa-dict-en	38268	IPA	unreviewed	unspecified	-
+fice	f a ɪ s	wikipron-eng	50860	IPA	unreviewed	unspecified	-
+fifa	F IH1 F AA0	cmudict	42404	ARPAbet	unreviewed	unspecified	fifa
+fifa	ˈfɪfɑ	ipa-dict-en	39231	IPA	unreviewed	unspecified	-
+firming	F ER1 M IH0 NG	cmudict	42899	ARPAbet	unreviewed	unspecified	firming
+firming	ˈfɝmɪŋ	ipa-dict-en	39680	IPA	unreviewed	unspecified	-
+flahive	F L AE1 HH IH0 V	cmudict	43127	ARPAbet	unreviewed	unspecified	flahive
+flahive	ˈfɫæhɪv	ipa-dict-en	39895	IPA	unreviewed	unspecified	-
+flamboyant	F L AE0 M B OY1 AH0 N T	cmudict	43140	ARPAbet	unreviewed	unspecified	flamboyant
+flamboyant	f l æ m b ɔ ɪ j ə n t	wikipron-eng	51387	IPA	unreviewed	unspecified	-
+flamboyant	f l æ m b ɔ ɪ ə n t	wikipron-eng	51388	IPA	unreviewed	unspecified	-
+flamboyant	fɫæmˈbɔɪənt	ipa-dict-en	39908	IPA	unreviewed	unspecified	-
+flames	F L EY1 M Z	cmudict	43147	ARPAbet	unreviewed	unspecified	flames
+flames	f l e ɪ m z	wikipron-eng	51394	IPA	unreviewed	unspecified	-
+flames	ˈfɫeɪmz	ipa-dict-en	39915	IPA	unreviewed	unspecified	-
+flinn	F L IH1 N	cmudict	43433	ARPAbet	unreviewed	unspecified	flinn
+flinn	ˈfɫɪn	ipa-dict-en	40192	IPA	unreviewed	unspecified	-
+floating	F L OW1 T IH0 NG	cmudict	43471	ARPAbet	unreviewed	unspecified	floating
+floating	f l o ʊ t ɪ ŋ	wikipron-eng	51668	IPA	unreviewed	unspecified	-
+floating	ˈfɫoʊtɪŋ	ipa-dict-en	40229	IPA	unreviewed	unspecified	-
+foci	f o ʊ k a ɪ	wikipron-eng	51935	IPA	unreviewed	unspecified	-
+foci	f o ʊ s a ɪ	wikipron-eng	51936	IPA	unreviewed	unspecified	-
+fontainebleau	F AA1 N T AH0 N B L OW2	cmudict	43929	ARPAbet	unreviewed	unspecified	fontainebleau
+fontainebleau	F AA1 N T AH0 N B L UW2	cmudict	43930	ARPAbet	unreviewed	unspecified	fontainebleau(2)
+fontainebleau	ˈfɑntənˌbɫoʊ/, /ˈfɑntənˌbɫu	ipa-dict-en	40644	IPA	unreviewed	unspecified	-
+foofaraw	f u f ə ɹ ɔ	wikipron-eng	52052	IPA	unreviewed	unspecified	-
+forworn	f ɔː w ɔː n	wikipron-eng	52474	IPA	unreviewed	unspecified	-
+forworn	f ɔː w ɔː ɹ n	wikipron-eng	52475	IPA	unreviewed	unspecified	-
+forworn	f ɔː ɹ w ɔː n	wikipron-eng	52476	IPA	unreviewed	unspecified	-
+forworn	f ɔː ɹ w ɔː ɹ n	wikipron-eng	52477	IPA	unreviewed	unspecified	-
+forworn	f ə w ɔː n	wikipron-eng	52478	IPA	unreviewed	unspecified	-
+forworn	f ə w ɔː ɹ n	wikipron-eng	52479	IPA	unreviewed	unspecified	-
+forworn	f ə ɹ w ɔː n	wikipron-eng	52480	IPA	unreviewed	unspecified	-
+forworn	f ə ɹ w ɔː ɹ n	wikipron-eng	52481	IPA	unreviewed	unspecified	-
+frolo	F R OW1 L OW0	cmudict	45382	ARPAbet	unreviewed	unspecified	frolo
+frolo	ˈfɹoʊɫoʊ	ipa-dict-en	41967	IPA	unreviewed	unspecified	-
+frum	F R AH1 M	cmudict	45471	ARPAbet	unreviewed	unspecified	frum
+frum	f ɹ ɪ m	wikipron-eng	53061	IPA	unreviewed	unspecified	-
+frum	f ɹ ʊ m	wikipron-eng	53062	IPA	unreviewed	unspecified	-
+frum	ˈfɹəm	ipa-dict-en	42054	IPA	unreviewed	unspecified	-
+fugue	F Y UW1 G	cmudict	45559	ARPAbet	unreviewed	unspecified	fugue
+fugue	f j uː ɡ	wikipron-eng	53175	IPA	unreviewed	unspecified	-
+fugue	ˈfjuɡ	ipa-dict-en	42138	IPA	unreviewed	unspecified	-
+garibaldi	G AE2 R AH0 B AO1 L D IY0	cmudict	46571	ARPAbet	unreviewed	unspecified	garibaldi
+garibaldi	ɡ æ ɹ ɪ b æ l d i	wikipron-eng	53858	IPA	unreviewed	unspecified	-
+garibaldi	ˌɡæɹəˈbɔɫdi	ipa-dict-en	43096	IPA	unreviewed	unspecified	-
+georgiades	JH AO2 R JH IY0 AA1 D AH0 S	cmudict	47498	ARPAbet	unreviewed	unspecified	georgiades
+georgiades	ˌdʒɔɹdʒiˈɑdəs	ipa-dict-en	43949	IPA	unreviewed	unspecified	-
+gerrymandered	JH EH2 R IY0 M AE1 N D ER0 D	cmudict	47651	ARPAbet	unreviewed	unspecified	gerrymandered
+gerrymandered	ˌdʒɛɹiˈmændɝd	ipa-dict-en	44098	IPA	unreviewed	unspecified	-
+gigged	ɡ ɪ ɡ d	wikipron-eng	54561	IPA	unreviewed	unspecified	-
+glabrescent	ɡ l e ɪ b ɹ ɛ s ə n t	wikipron-eng	54721	IPA	unreviewed	unspecified	-
+glitazar	ɡ l ɪ t ə z ɑ ɹ	wikipron-eng	54880	IPA	unreviewed	unspecified	-
+glodowski	G L AH0 D AO1 F S K IY0	cmudict	48671	ARPAbet	unreviewed	unspecified	glodowski
+glodowski	ɡɫəˈdɔfski	ipa-dict-en	45056	IPA	unreviewed	unspecified	-
+glotfelty	G L AA1 T F IH0 L T IY0	cmudict	48714	ARPAbet	unreviewed	unspecified	glotfelty
+glotfelty	ˈɡɫɑtfɪɫti	ipa-dict-en	45098	IPA	unreviewed	unspecified	-
+godspeed	G AA1 D S P IY0 D	cmudict	48936	ARPAbet	unreviewed	unspecified	godspeed
+godspeed	ˈɡɑdspid	ipa-dict-en	45312	IPA	unreviewed	unspecified	-
+gosha	G OW1 SH AH0	cmudict	49492	ARPAbet	unreviewed	unspecified	gosha
+gosha	ɡ o ʊ ʃ ə	wikipron-eng	55430	IPA	unreviewed	unspecified	-
+gosha	ˈɡoʊʃə	ipa-dict-en	45842	IPA	unreviewed	unspecified	-
+grandchildren's	G R AE1 N CH IH2 L D R AH0 N Z	cmudict	49891	ARPAbet	unreviewed	unspecified	grandchildren's
+grandchildren's	G R AE1 N D CH IH2 L D R AH0 N Z	cmudict	49892	ARPAbet	unreviewed	unspecified	grandchildren's(2)
+grandchildren's	ˈɡɹænˌtʃɪɫdɹənz/, /ˈɡɹændˌtʃɪɫdɹənz	ipa-dict-en	46197	IPA	unreviewed	unspecified	-
+grandon	G R AE1 N D AA0 N	cmudict	49945	ARPAbet	unreviewed	unspecified	grandon
+grandon	ˈɡɹændɑn	ipa-dict-en	46239	IPA	unreviewed	unspecified	-
+grasshawk	ɡ ɹ æ s h ɔː k	wikipron-eng	55738	IPA	unreviewed	unspecified	-
+grasshawk	ɡ ɹ ɑː s h ɔː k	wikipron-eng	55739	IPA	unreviewed	unspecified	-
+greenhouse	G R IY1 N HH AW2 S	cmudict	50268	ARPAbet	unreviewed	unspecified	greenhouse
+greenhouse	ɡ ɹː n a ʊ s	wikipron-eng	55890	IPA	unreviewed	unspecified	-
+greenhouse	ɡ ɹː n h a ʊ s	wikipron-eng	55891	IPA	unreviewed	unspecified	-
+greenhouse	ˈɡɹinˌhaʊs	ipa-dict-en	46548	IPA	unreviewed	unspecified	-
+gridded	ɡ ɹ ɪ d ɪ d	wikipron-eng	55941	IPA	unreviewed	unspecified	-
+grieco	G R IY1 K OW0	cmudict	50455	ARPAbet	unreviewed	unspecified	grieco
+grieco	ˈɡɹikoʊ	ipa-dict-en	46727	IPA	unreviewed	unspecified	-
+grimmest	G R IH1 M AH0 S T	cmudict	50549	ARPAbet	unreviewed	unspecified	grimmest
+grimmest	ˈɡɹɪməst	ipa-dict-en	46815	IPA	unreviewed	unspecified	-
+gripe	G R AY1 P	cmudict	50591	ARPAbet	unreviewed	unspecified	gripe
+gripe	ɡ ɹ a ɪ p	wikipron-eng	56020	IPA	unreviewed	unspecified	-
+gripe	ˈɡɹaɪp	ipa-dict-en	46854	IPA	unreviewed	unspecified	-
+grool	ɡ ɹ uː l	wikipron-eng	56083	IPA	unreviewed	unspecified	-
+groseclose	G R AA0 S IH0 K L OW1 Z	cmudict	50742	ARPAbet	unreviewed	unspecified	groseclose
+groseclose	ɡɹɑsɪˈkɫoʊz	ipa-dict-en	47002	IPA	unreviewed	unspecified	-
+gypsum's	JH IH1 P S AH0 M Z	cmudict	51648	ARPAbet	unreviewed	unspecified	gypsum's
+gypsum's	ˈdʒɪpsəmz	ipa-dict-en	47856	IPA	unreviewed	unspecified	-
+haberstroh	HH AA0 B EH1 R S T R OW0	cmudict	51717	ARPAbet	unreviewed	unspecified	haberstroh
+haberstroh	hɑˈbɛɹstɹoʊ	ipa-dict-en	47923	IPA	unreviewed	unspecified	-
+hakim	AA0 K IY1 M	cmudict	52032	ARPAbet	unreviewed	unspecified	hakim(2)
+hakim	HH AA0 K IY1 M	cmudict	52031	ARPAbet	unreviewed	unspecified	hakim
+hakim	ɑˈkim/, /hɑˈkim	ipa-dict-en	48217	IPA	unreviewed	unspecified	-
+hallucinating	HH AH0 L UW1 S AH0 N EY0 T IH0 NG	cmudict	52175	ARPAbet	unreviewed	unspecified	hallucinating
+hallucinating	HH AH0 L UW1 S IH0 N EY0 T IH0 NG	cmudict	52176	ARPAbet	unreviewed	unspecified	hallucinating(2)
+hallucinating	həˈɫusəneɪtɪŋ/, /həˈɫusɪneɪtɪŋ	ipa-dict-en	48354	IPA	unreviewed	unspecified	-
+halmi	HH AO1 L M IY0	cmudict	52189	ARPAbet	unreviewed	unspecified	halmi
+halmi	ˈhɔɫmi	ipa-dict-en	48367	IPA	unreviewed	unspecified	-
+hammond	HH AE1 M AH0 N D	cmudict	52345	ARPAbet	unreviewed	unspecified	hammond
+hammond	ˈhæmənd	ipa-dict-en	48516	IPA	unreviewed	unspecified	-
+hander	HH AE1 N D ER0	cmudict	52450	ARPAbet	unreviewed	unspecified	hander
+hander	h æ n d ə	wikipron-eng	57015	IPA	unreviewed	unspecified	-
+hander	h æ n d ɚ	wikipron-eng	57016	IPA	unreviewed	unspecified	-
+hander	ˈhændɝ	ipa-dict-en	48612	IPA	unreviewed	unspecified	-
+hanja	h ɑ n d͡ʒ ɑ	wikipron-eng	57103	IPA	unreviewed	unspecified	-
+hanja	h ɑ n d͡ʒ ə	wikipron-eng	57104	IPA	unreviewed	unspecified	-
+hardwoods	HH AA1 R D W UH2 D Z	cmudict	52856	ARPAbet	unreviewed	unspecified	hardwoods
+hardwoods	ˈhɑɹdˌwʊdz	ipa-dict-en	49000	IPA	unreviewed	unspecified	-
+harlow	HH AA1 R L OW0	cmudict	52933	ARPAbet	unreviewed	unspecified	harlow
+harlow	ˈhɑɹɫoʊ	ipa-dict-en	49076	IPA	unreviewed	unspecified	-
+harryman	HH AE1 R IY0 M AH0 N	cmudict	53077	ARPAbet	unreviewed	unspecified	harryman
+harryman	ˈhæɹimən	ipa-dict-en	49214	IPA	unreviewed	unspecified	-
+hassing	HH AE1 S IH0 NG	cmudict	53276	ARPAbet	unreviewed	unspecified	hassing
+hassing	ˈhæsɪŋ	ipa-dict-en	49405	IPA	unreviewed	unspecified	-
+haubrich	HH AW1 B R IH0 K	cmudict	53376	ARPAbet	unreviewed	unspecified	haubrich
+haubrich	ˈhaʊbɹɪk	ipa-dict-en	49498	IPA	unreviewed	unspecified	-
+hauntological	h ɔː n t ə l ɒ d ʒ ɪ k ə l	wikipron-eng	57374	IPA	unreviewed	unspecified	-
+hebephrenia	h iː b ɪ f ɹ iː n ɪ ə	wikipron-eng	57615	IPA	unreviewed	unspecified	-
+hectad	h ɛ k t æ d	wikipron-eng	57642	IPA	unreviewed	unspecified	-
+henpeck	HH EH1 N P EH2 K	cmudict	54559	ARPAbet	unreviewed	unspecified	henpeck
+henpeck	h ɛ n p ɛ k	wikipron-eng	57913	IPA	unreviewed	unspecified	-
+henpeck	ˈhɛnˌpɛk	ipa-dict-en	50642	IPA	unreviewed	unspecified	-
+hexachlorophene	HH EH2 K S AH0 K L AO1 R AH0 F IY2 N	cmudict	55041	ARPAbet	unreviewed	unspecified	hexachlorophene
+hexachlorophene	ˌhɛksəˈkɫɔɹəˌfin	ipa-dict-en	51075	IPA	unreviewed	unspecified	-
+hitchens	HH IH1 CH AH0 N Z	cmudict	55668	ARPAbet	unreviewed	unspecified	hitchens
+hitchens	ˈhɪtʃənz	ipa-dict-en	51670	IPA	unreviewed	unspecified	-
+hitchman	HH IH1 CH M AH0 N	cmudict	55679	ARPAbet	unreviewed	unspecified	hitchman
+hitchman	ˈhɪtʃmən	ipa-dict-en	51681	IPA	unreviewed	unspecified	-
+holsey	HH OW1 L S IY0	cmudict	56231	ARPAbet	unreviewed	unspecified	holsey
+holsey	ˈhoʊɫsi	ipa-dict-en	52205	IPA	unreviewed	unspecified	-
+hotshots	HH AA1 SH AA2 T S	cmudict	56937	ARPAbet	unreviewed	unspecified	hotshots
+hotshots	ˈhɑˌʃɑts	ipa-dict-en	52884	IPA	unreviewed	unspecified	-
+houri	h u ɹ i	wikipron-eng	59098	IPA	unreviewed	unspecified	-
+houri	h ʊ ɹ i	wikipron-eng	59099	IPA	unreviewed	unspecified	-
+huhn	HH AH1 N	cmudict	57440	ARPAbet	unreviewed	unspecified	huhn
+huhn	ˈhən	ipa-dict-en	53327	IPA	unreviewed	unspecified	-
+hurdling	HH ER1 D AH0 L IH0 NG	cmudict	57743	ARPAbet	unreviewed	unspecified	hurdling
+hurdling	HH ER1 D L IH0 NG	cmudict	57744	ARPAbet	unreviewed	unspecified	hurdling(2)
+hurdling	ˈhɝdəɫɪŋ/, /ˈhɝdɫɪŋ	ipa-dict-en	53594	IPA	unreviewed	unspecified	-
+hydracid	h a ɪ d ɹ æ s ɪ d	wikipron-eng	59500	IPA	unreviewed	unspecified	-
+hydrick	HH IH1 D R IH0 K	cmudict	57957	ARPAbet	unreviewed	unspecified	hydrick
+hydrick	ˈhɪdɹɪk	ipa-dict-en	53795	IPA	unreviewed	unspecified	-
+hypnotizes	HH IH1 P N AH0 T AY2 Z AH0 Z	cmudict	58097	ARPAbet	unreviewed	unspecified	hypnotizes
+hypnotizes	ˈhɪpnəˌtaɪzəz	ipa-dict-en	53927	IPA	unreviewed	unspecified	-
+i.s	AY1 Z	cmudict	58159	ARPAbet	unreviewed	unspecified	i.s
+i.s	ˈaɪz	ipa-dict-en	53979	IPA	unreviewed	unspecified	-
+immiscible	IH2 M IH1 S AH0 B AH0 L	cmudict	58654	ARPAbet	unreviewed	unspecified	immiscible
+immiscible	ˌɪˈmɪsəbəɫ	ipa-dict-en	54450	IPA	unreviewed	unspecified	-
+immunotherapy	IH2 M Y UW0 N OW0 TH EH1 R AH0 P IY0	cmudict	58700	ARPAbet	unreviewed	unspecified	immunotherapy
+immunotherapy	ˌɪmjunoʊˈθɛɹəpi	ipa-dict-en	54493	IPA	unreviewed	unspecified	-
+imperfective	ɪ m p ɚ f ɛ k t ɪ v	wikipron-eng	60431	IPA	unreviewed	unspecified	-
+inco	IH2 N K OW1	cmudict	59181	ARPAbet	unreviewed	unspecified	inco
+inco	ˌɪnˈkoʊ	ipa-dict-en	54918	IPA	unreviewed	unspecified	-
+incontaminate	ɪ ŋ k ə n t æ m ɪ n ə t	wikipron-eng	60838	IPA	unreviewed	unspecified	-
+infallibly	ɪ n f æ l ɪ b l i	wikipron-eng	61154	IPA	unreviewed	unspecified	-
+inroad	IH1 N R OW2 D	cmudict	60033	ARPAbet	unreviewed	unspecified	inroad
+inroad	ɪ n ɹ o ʊ d	wikipron-eng	61547	IPA	unreviewed	unspecified	-
+inroad	ˈɪnˌɹoʊd	ipa-dict-en	55694	IPA	unreviewed	unspecified	-
+insulinotropic	ɪ n s j ʊ l ɪ n ə t ɹ ɒ p ɪ k	wikipron-eng	61744	IPA	unreviewed	unspecified	-
+insulinotropic	ɪ n s ʊ l ɪ n ə t ɹ ɒ p ɪ k	wikipron-eng	61745	IPA	unreviewed	unspecified	-
+insurgencies	IH2 N S ER1 JH AH0 N S IY0 Z	cmudict	60284	ARPAbet	unreviewed	unspecified	insurgencies
+insurgencies	ˌɪnˈsɝdʒənsiz	ipa-dict-en	55919	IPA	unreviewed	unspecified	-
+interrelate	IH2 N T ER0 R IH0 L EY1 T	cmudict	60676	ARPAbet	unreviewed	unspecified	interrelate
+interrelate	ˌɪntɝɹɪˈɫeɪt	ipa-dict-en	56209	IPA	unreviewed	unspecified	-
+inverted	IH2 N V ER1 T IH0 D	cmudict	60936	ARPAbet	unreviewed	unspecified	inverted
+inverted	ˌɪnˈvɝtɪd	ipa-dict-en	56437	IPA	unreviewed	unspecified	-
+involucre	ɪ n v ə l uː k ə	wikipron-eng	62362	IPA	unreviewed	unspecified	-
+involucre	ɪ n v ə l uː k ɚ	wikipron-eng	62363	IPA	unreviewed	unspecified	-
+irreparate	ɪ ɹ ɛ p ə ɹ ə t	wikipron-eng	62492	IPA	unreviewed	unspecified	-
+ischemiae	ɪ s k i m i a ɪ	wikipron-eng	62542	IPA	unreviewed	unspecified	-
+israelis'	IH2 Z R EY1 L IY0 Z	cmudict	61429	ARPAbet	unreviewed	unspecified	israelis'
+israelis'	ˌɪzˈɹeɪɫiz	ipa-dict-en	56863	IPA	unreviewed	unspecified	-
+jackowski	Y AH0 S K AO1 F S K IY0	cmudict	61676	ARPAbet	unreviewed	unspecified	jackowski
+jackowski	jəˈskɔfski	ipa-dict-en	57089	IPA	unreviewed	unspecified	-
+jagielski	Y AH0 G IY1 L S K IY0	cmudict	61772	ARPAbet	unreviewed	unspecified	jagielski
+jagielski	jəˈɡiɫski	ipa-dict-en	57176	IPA	unreviewed	unspecified	-
+janicki	JH AH0 N IH1 K IY0	cmudict	61919	ARPAbet	unreviewed	unspecified	janicki
+janicki	dʒəˈnɪki	ipa-dict-en	57313	IPA	unreviewed	unspecified	-
+japan's	JH AH0 P AE1 N Z	cmudict	61993	ARPAbet	unreviewed	unspecified	japan's
+japan's	dʒəˈpænz	ipa-dict-en	57386	IPA	unreviewed	unspecified	-
+jeancourt	JH IY1 N K AO2 R T	cmudict	62163	ARPAbet	unreviewed	unspecified	jeancourt
+jeancourt	ZH AA1 NG K AO1 R T	cmudict	62164	ARPAbet	unreviewed	unspecified	jeancourt(2)
+jeancourt	ˈdʒinˌkɔɹt/, /ˈʒɑŋˈkɔɹt	ipa-dict-en	57547	IPA	unreviewed	unspecified	-
+jeera	d͡ʒ iː ɹ ə	wikipron-eng	62936	IPA	unreviewed	unspecified	-
+jerald	JH EH1 R AH0 L D	cmudict	62317	ARPAbet	unreviewed	unspecified	jerald
+jerald	ˈdʒɛɹəɫd	ipa-dict-en	57697	IPA	unreviewed	unspecified	-
+jersians	JH ER1 Z IY0 AH0 N Z	cmudict	62370	ARPAbet	unreviewed	unspecified	jersians
+jersians	ˈdʒɝziənz	ipa-dict-en	57748	IPA	unreviewed	unspecified	-
+johansson	JH OW2 HH AA1 N S AH0 N	cmudict	62677	ARPAbet	unreviewed	unspecified	johansson(2)
+johansson	Y OW2 HH AA1 N S AH0 N	cmudict	62676	ARPAbet	unreviewed	unspecified	johansson
+johansson	ˌdʒoʊˈhɑnsən/, /ˌjoʊˈhɑnsən	ipa-dict-en	58031	IPA	unreviewed	unspecified	-
+jordie	JH AO1 R D IY0	cmudict	62817	ARPAbet	unreviewed	unspecified	jordie
+jordie	ˈdʒɔɹdi	ipa-dict-en	58167	IPA	unreviewed	unspecified	-
+justino	JH AH0 S T IY1 N OW0	cmudict	63266	ARPAbet	unreviewed	unspecified	justino
+justino	dʒəˈstinoʊ	ipa-dict-en	58568	IPA	unreviewed	unspecified	-
+kainz	K EY1 N Z	cmudict	63415	ARPAbet	unreviewed	unspecified	kainz
+kainz	ˈkeɪnz	ipa-dict-en	58705	IPA	unreviewed	unspecified	-
+kaminski	K AH0 M IH1 N S K IY0	cmudict	63543	ARPAbet	unreviewed	unspecified	kaminski
+kaminski	kəˈmɪnski	ipa-dict-en	58825	IPA	unreviewed	unspecified	-
+kaohsiung	K EY2 OW1 S IY0 AH0 NG	cmudict	63663	ARPAbet	unreviewed	unspecified	kaohsiung
+kaohsiung	ˌkeɪˈoʊsiəŋ	ipa-dict-en	58937	IPA	unreviewed	unspecified	-
+karber	K AA1 R B ER0	cmudict	63733	ARPAbet	unreviewed	unspecified	karber
+karber	ˈkɑɹbɝ	ipa-dict-en	59003	IPA	unreviewed	unspecified	-
+karibu	K EH2 R IY1 B UW0	cmudict	63760	ARPAbet	unreviewed	unspecified	karibu
+karibu	ˌkɛˈɹibu	ipa-dict-en	59029	IPA	unreviewed	unspecified	-
+kasriel	K AE1 S R IY0 AH0 L	cmudict	63897	ARPAbet	unreviewed	unspecified	kasriel
+kasriel	ˈkæsɹiəɫ	ipa-dict-en	59162	IPA	unreviewed	unspecified	-
+katz	K AE1 T S	cmudict	63991	ARPAbet	unreviewed	unspecified	katz
+katz	ˈkæts	ipa-dict-en	59251	IPA	unreviewed	unspecified	-
+kendzior	K IH0 N JH IY1 ER0	cmudict	64412	ARPAbet	unreviewed	unspecified	kendzior
+kendzior	kɪnˈdʒiɝ	ipa-dict-en	59660	IPA	unreviewed	unspecified	-
+kinfirm	k ɪ n f ɜ ɹ m	wikipron-eng	64001	IPA	unreviewed	unspecified	-
+kipfel	k ɪ p f ə l	wikipron-eng	64037	IPA	unreviewed	unspecified	-
+kohen	K OW1 AH0 N	cmudict	66106	ARPAbet	unreviewed	unspecified	kohen
+kohen	ˈkoʊən	ipa-dict-en	61273	IPA	unreviewed	unspecified	-
+kooky	K UW1 K IY0	cmudict	66320	ARPAbet	unreviewed	unspecified	kooky
+kooky	k u k i	wikipron-eng	64350	IPA	unreviewed	unspecified	-
+kooky	ˈkuki	ipa-dict-en	61475	IPA	unreviewed	unspecified	-
+koreans	K AO2 R IY1 AH0 N Z	cmudict	66415	ARPAbet	unreviewed	unspecified	koreans
+koreans	K ER0 R IY1 AH0 N Z	cmudict	66417	ARPAbet	unreviewed	unspecified	koreans(3)
+koreans	K R IY1 AH0 N Z	cmudict	66416	ARPAbet	unreviewed	unspecified	koreans(2)
+koreans	ˈkɹiənz/, /ˌkɔˈɹiənz/, /kɝˈɹiənz	ipa-dict-en	61562	IPA	unreviewed	unspecified	-
+kreider	K R AY1 D ER0	cmudict	66798	ARPAbet	unreviewed	unspecified	kreider
+kreider	ˈkɹaɪdɝ	ipa-dict-en	61928	IPA	unreviewed	unspecified	-
+kroupa	K R UW1 P AH0	cmudict	67004	ARPAbet	unreviewed	unspecified	kroupa
+kroupa	ˈkɹupə	ipa-dict-en	62131	IPA	unreviewed	unspecified	-
+krugman	K R AH1 G M AH0 N	cmudict	67023	ARPAbet	unreviewed	unspecified	krugman
+krugman	ˈkɹəɡmən	ipa-dict-en	62150	IPA	unreviewed	unspecified	-
+kuschel	K AH1 SH AH0 L	cmudict	67354	ARPAbet	unreviewed	unspecified	kuschel
+kuschel	ˈkəʃəɫ	ipa-dict-en	62466	IPA	unreviewed	unspecified	-
+kvale	K V EY1 L	cmudict	67402	ARPAbet	unreviewed	unspecified	kvale
+kvale	ˈkveɪɫ	ipa-dict-en	62513	IPA	unreviewed	unspecified	-
+lafond	L AH0 F AA1 N D	cmudict	67764	ARPAbet	unreviewed	unspecified	lafond
+lafond	ɫəˈfɑnd	ipa-dict-en	62861	IPA	unreviewed	unspecified	-
+lamotrigine	l ə m ɑ t ɹ ɪ d͡ʒ i n	wikipron-eng	64753	IPA	unreviewed	unspecified	-
+landry's	L AE1 N D R IY0 Z	cmudict	68204	ARPAbet	unreviewed	unspecified	landry's
+landry's	ˈɫændɹiz	ipa-dict-en	63284	IPA	unreviewed	unspecified	-
+las-vegas	L AA1 S V EY1 G AH0 S	cmudict	68586	ARPAbet	unreviewed	unspecified	las-vegas
+las-vegas	ˈɫɑsˈveɪɡəs	ipa-dict-en	63641	IPA	unreviewed	unspecified	-
+latourette	L AE1 T UH0 R EH0 T	cmudict	68748	ARPAbet	unreviewed	unspecified	latourette
+latourette	ˈɫætʊɹɛt	ipa-dict-en	63795	IPA	unreviewed	unspecified	-
+launching	L AO1 N CH IH0 NG	cmudict	68851	ARPAbet	unreviewed	unspecified	launching
+launching	ˈɫɔntʃɪŋ	ipa-dict-en	63891	IPA	unreviewed	unspecified	-
+laureano	L AO0 R IY1 N OW0	cmudict	68872	ARPAbet	unreviewed	unspecified	laureano
+laureano	ɫɔˈɹinoʊ	ipa-dict-en	63912	IPA	unreviewed	unspecified	-
+lear	L IH1 R	cmudict	69228	ARPAbet	unreviewed	unspecified	lear
+lear	l ɪ ɹ	wikipron-eng	65287	IPA	unreviewed	unspecified	-
+lear	ˈɫɪɹ	ipa-dict-en	64253	IPA	unreviewed	unspecified	-
+legislators	L EH1 JH AH0 S L EY2 T ER0 Z	cmudict	69565	ARPAbet	unreviewed	unspecified	legislators
+legislators	ˈɫɛdʒəˌsɫeɪtɝz	ipa-dict-en	64585	IPA	unreviewed	unspecified	-
+lifecycle	L AY1 F S AY2 K AH0 L	cmudict	70569	ARPAbet	unreviewed	unspecified	lifecycle
+lifecycle	ˈɫaɪfˌsaɪkəɫ	ipa-dict-en	65534	IPA	unreviewed	unspecified	-
+liggett	L IH1 G IH0 T	cmudict	70619	ARPAbet	unreviewed	unspecified	liggett
+liggett	ˈɫɪɡɪt	ipa-dict-en	65583	IPA	unreviewed	unspecified	-
+lightnings	L AY1 T N IH0 NG Z	cmudict	70659	ARPAbet	unreviewed	unspecified	lightnings
+lightnings	ˈɫaɪtnɪŋz	ipa-dict-en	65621	IPA	unreviewed	unspecified	-
+lineup	L AY1 N AH2 P	cmudict	70927	ARPAbet	unreviewed	unspecified	lineup
+lineup	l a ɪ n ʌ p	wikipron-eng	66088	IPA	unreviewed	unspecified	-
+lineup	ˈɫaɪˌnəp	ipa-dict-en	65874	IPA	unreviewed	unspecified	-
+linh	L IH1 N	cmudict	70957	ARPAbet	unreviewed	unspecified	linh
+linh	ˈɫɪn	ipa-dict-en	65902	IPA	unreviewed	unspecified	-
+linty	l ɪ n t i	wikipron-eng	66161	IPA	unreviewed	unspecified	-
+loggers	L AA1 G ER0 Z	cmudict	71666	ARPAbet	unreviewed	unspecified	loggers
+loggers	ˈɫɑɡɝz	ipa-dict-en	66580	IPA	unreviewed	unspecified	-
+lollard	L AA1 L ER0 D	cmudict	71743	ARPAbet	unreviewed	unspecified	lollard
+lollard	ˈɫɑɫɝd	ipa-dict-en	66656	IPA	unreviewed	unspecified	-
+louisianian	L UW0 IY2 Z IY0 AE1 N IY0 AH0 N	cmudict	72181	ARPAbet	unreviewed	unspecified	louisianian
+louisianian	ɫuˌiziˈæniən	ipa-dict-en	67078	IPA	unreviewed	unspecified	-
+lovered	l ʌ v ɚ d	wikipron-eng	66801	IPA	unreviewed	unspecified	-
+lucas's	L UW1 K AH0 S IH0 Z	cmudict	72414	ARPAbet	unreviewed	unspecified	lucas's
+lucas's	ˈɫukəsɪz	ipa-dict-en	67300	IPA	unreviewed	unspecified	-
+lunch	L AH1 N CH	cmudict	72703	ARPAbet	unreviewed	unspecified	lunch
+lunch	l ʌ n t͡ʃ	wikipron-eng	66980	IPA	unreviewed	unspecified	-
+lunch	l ʌ n ʃ	wikipron-eng	66981	IPA	unreviewed	unspecified	-
+lunch	ˈɫəntʃ	ipa-dict-en	67582	IPA	unreviewed	unspecified	-
+lunchbox	l ʌ n t ʃ b ɒ k s	wikipron-eng	66982	IPA	unreviewed	unspecified	-
+luscombe	L UW0 S K OW1 M B IY0	cmudict	72810	ARPAbet	unreviewed	unspecified	luscombe
+luscombe	ɫuˈskoʊmbi	ipa-dict-en	67689	IPA	unreviewed	unspecified	-
+lustrate	l ʌ s t ɹ e ɪ t	wikipron-eng	67046	IPA	unreviewed	unspecified	-
+macera	M AH0 S EH1 R AH0	cmudict	73126	ARPAbet	unreviewed	unspecified	macera
+macera	məˈsɛɹə	ipa-dict-en	67987	IPA	unreviewed	unspecified	-
+magnifier	M AE1 G N AH0 F AY2 ER0	cmudict	73572	ARPAbet	unreviewed	unspecified	magnifier
+magnifier	ˈmæɡnəˌfaɪɝ	ipa-dict-en	68395	IPA	unreviewed	unspecified	-
+mahl	M AA1 L	cmudict	73647	ARPAbet	unreviewed	unspecified	mahl
+mahl	ˈmɑɫ	ipa-dict-en	68467	IPA	unreviewed	unspecified	-
+mails	M EY1 L Z	cmudict	73721	ARPAbet	unreviewed	unspecified	mails
+mails	m e ɪ l z	wikipron-eng	67471	IPA	unreviewed	unspecified	-
+mails	ˈmeɪɫz	ipa-dict-en	68538	IPA	unreviewed	unspecified	-
+malburg	M AE1 L B ER0 G	cmudict	73916	ARPAbet	unreviewed	unspecified	malburg
+malburg	ˈmæɫbɝɡ	ipa-dict-en	68728	IPA	unreviewed	unspecified	-
+manninen	M AE1 N IH0 N AH0 N	cmudict	74410	ARPAbet	unreviewed	unspecified	manninen
+manninen	ˈmænɪnən	ipa-dict-en	69201	IPA	unreviewed	unspecified	-
+manniversary	m æ n ə v ɝ s ə ɹ i	wikipron-eng	67897	IPA	unreviewed	unspecified	-
+manniversary	m æ n ə v ɝ s ɹ i	wikipron-eng	67898	IPA	unreviewed	unspecified	-
+manniversary	m æ n ɪ v ɝ s ə ɹ i	wikipron-eng	67899	IPA	unreviewed	unspecified	-
+manniversary	m æ n ɪ v ɝ s ɹ i	wikipron-eng	67900	IPA	unreviewed	unspecified	-
+manteufel	M AE1 N T OY0 F AH0 L	cmudict	74464	ARPAbet	unreviewed	unspecified	manteufel
+manteufel	ˈmæntɔɪfəɫ	ipa-dict-en	69255	IPA	unreviewed	unspecified	-
+manthei	M AE1 N DH AY0	cmudict	74467	ARPAbet	unreviewed	unspecified	manthei
+manthei	ˈmænðaɪ	ipa-dict-en	69258	IPA	unreviewed	unspecified	-
+mapco	M AE1 P K OW0	cmudict	74533	ARPAbet	unreviewed	unspecified	mapco
+mapco	ˈmæpkoʊ	ipa-dict-en	69323	IPA	unreviewed	unspecified	-
+markowitz	M AA1 R K AH0 W IH0 T S	cmudict	74983	ARPAbet	unreviewed	unspecified	markowitz
+markowitz	ˈmɑɹkəwɪts	ipa-dict-en	69754	IPA	unreviewed	unspecified	-
+matin	m æ t ɪ n	wikipron-eng	68436	IPA	unreviewed	unspecified	-
+matron	M EY1 T R AH0 N	cmudict	75736	ARPAbet	unreviewed	unspecified	matron
+matron	m e ɪ t ɹ ə n	wikipron-eng	68464	IPA	unreviewed	unspecified	-
+matron	ˈmeɪtɹən	ipa-dict-en	70474	IPA	unreviewed	unspecified	-
+matthewson	M AE1 TH Y UW0 S AH0 N	cmudict	75792	ARPAbet	unreviewed	unspecified	matthewson
+matthewson	ˈmæθjusən	ipa-dict-en	70527	IPA	unreviewed	unspecified	-
+mayner	M EY1 N ER0	cmudict	76061	ARPAbet	unreviewed	unspecified	mayner
+mayner	ˈmeɪnɝ	ipa-dict-en	70778	IPA	unreviewed	unspecified	-
+mcdonnell	M AH0 K D AA1 N AH0 L	cmudict	76540	ARPAbet	unreviewed	unspecified	mcdonnell
+mcdonnell	məkˈdɑnəɫ	ipa-dict-en	71238	IPA	unreviewed	unspecified	-
+mcfarren	M AH0 K F EH1 R AH0 N	cmudict	76623	ARPAbet	unreviewed	unspecified	mcfarren
+mcfarren	məkˈfɛɹən	ipa-dict-en	71319	IPA	unreviewed	unspecified	-
+mcfun's	M AH0 K F AH1 N Z	cmudict	76640	ARPAbet	unreviewed	unspecified	mcfun's
+mcfun's	məkˈfənz	ipa-dict-en	71336	IPA	unreviewed	unspecified	-
+mcquaide	M AH0 K W EY1 D	cmudict	77106	ARPAbet	unreviewed	unspecified	mcquaide
+mcquaide	məˈkweɪd	ipa-dict-en	71788	IPA	unreviewed	unspecified	-
+meat-eating	M IY1 T IY2 T IH0 NG	cmudict	77259	ARPAbet	unreviewed	unspecified	meat-eating
+meat-eating	ˈmiˌtitɪŋ	ipa-dict-en	71938	IPA	unreviewed	unspecified	-
+mesencephalon	m ɛ z ə n s ɛ f ə l ɒ n	wikipron-eng	69185	IPA	unreviewed	unspecified	-
+mesencephalon	m ɛ z ə n s ɛ f ə l ə n	wikipron-eng	69186	IPA	unreviewed	unspecified	-
+michela	M IH0 K EY1 L AH0	cmudict	78633	ARPAbet	unreviewed	unspecified	michela
+michela	mɪˈkeɪɫə	ipa-dict-en	73242	IPA	unreviewed	unspecified	-
+michio	M IH1 CH IY0 OW0	cmudict	78667	ARPAbet	unreviewed	unspecified	michio
+michio	ˈmɪtʃioʊ	ipa-dict-en	73271	IPA	unreviewed	unspecified	-
+mick	M IH1 K	cmudict	78673	ARPAbet	unreviewed	unspecified	mick
+mick	m ɪ k	wikipron-eng	69503	IPA	unreviewed	unspecified	-
+mick	ˈmɪk	ipa-dict-en	73277	IPA	unreviewed	unspecified	-
+mimnaugh	M IH1 M N AW0	cmudict	79271	ARPAbet	unreviewed	unspecified	mimnaugh
+mimnaugh	ˈmɪmnaʊ	ipa-dict-en	73856	IPA	unreviewed	unspecified	-
+minehan	M IH1 N IH0 HH AE0 N	cmudict	79343	ARPAbet	unreviewed	unspecified	minehan
+minehan	ˈmɪnɪhæn	ipa-dict-en	73924	IPA	unreviewed	unspecified	-
+ministers	M IH1 N AH0 S T ER0 Z	cmudict	79457	ARPAbet	unreviewed	unspecified	ministers
+ministers	M IH1 N IH0 S T ER0 Z	cmudict	79458	ARPAbet	unreviewed	unspecified	ministers(2)
+ministers	m ɪ n ə s t ɚ z	wikipron-eng	69888	IPA	unreviewed	unspecified	-
+ministers	m ɪ n ɪ s t ɚ z	wikipron-eng	69889	IPA	unreviewed	unspecified	-
+ministers	ˈmɪnəstɝz/, /ˈmɪnɪstɝz	ipa-dict-en	74025	IPA	unreviewed	unspecified	-
+minuend	m ɪ n j ʊ ɛ n d	wikipron-eng	69928	IPA	unreviewed	unspecified	-
+miscegenetic	m ɪ s ɛ d͡ʒ ə n ɛ t ɪ k	wikipron-eng	70052	IPA	unreviewed	unspecified	-
+mismeasure	m ɪ s m ɛ ʒ ə	wikipron-eng	70246	IPA	unreviewed	unspecified	-
+mismeasure	m ɪ s m ɛ ʒ ɚ	wikipron-eng	70247	IPA	unreviewed	unspecified	-
+mogul	M OW1 G AH0 L	cmudict	80419	ARPAbet	unreviewed	unspecified	mogul
+mogul	m o ʊ ɡ ə l	wikipron-eng	70588	IPA	unreviewed	unspecified	-
+mogul	ˈmoʊɡəɫ	ipa-dict-en	74894	IPA	unreviewed	unspecified	-
+momokawa	M OW2 M OW0 K AA1 W AH0	cmudict	80617	ARPAbet	unreviewed	unspecified	momokawa
+momokawa	ˌmoʊmoʊˈkɑwə	ipa-dict-en	75083	IPA	unreviewed	unspecified	-
+moneyless	M AH1 N IY0 L IH0 S	cmudict	80702	ARPAbet	unreviewed	unspecified	moneyless
+moneyless	m ʌ n i l ə s	wikipron-eng	70710	IPA	unreviewed	unspecified	-
+moneyless	ˈməniɫɪs	ipa-dict-en	75162	IPA	unreviewed	unspecified	-
+montelongo	M AA2 N T EH0 L OW1 NG G OW0	cmudict	80913	ARPAbet	unreviewed	unspecified	montelongo
+montelongo	ˌmɑntɛˈɫoʊŋɡoʊ	ipa-dict-en	75367	IPA	unreviewed	unspecified	-
+motocross	m o ʊ d o ʊ k ɹ ɔ s	wikipron-eng	71126	IPA	unreviewed	unspecified	-
+motoren	M OW1 T ER0 AH0 N	cmudict	81580	ARPAbet	unreviewed	unspecified	motoren
+motoren	ˈmoʊtɝən	ipa-dict-en	75979	IPA	unreviewed	unspecified	-
+musica's	M Y UW1 Z IH0 K AH0 Z	cmudict	82386	ARPAbet	unreviewed	unspecified	musica's
+musica's	ˈmjuzɪkəz	ipa-dict-en	76733	IPA	unreviewed	unspecified	-
+muslin	M AH1 Z L AH0 N	cmudict	82426	ARPAbet	unreviewed	unspecified	muslin
+muslin	m ʌ z l ɪ n	wikipron-eng	71600	IPA	unreviewed	unspecified	-
+muslin	ˈməzɫən	ipa-dict-en	76770	IPA	unreviewed	unspecified	-
+nanos	N AA1 N OW0 Z	cmudict	82859	ARPAbet	unreviewed	unspecified	nanos
+nanos	N AE1 N OW0 Z	cmudict	82860	ARPAbet	unreviewed	unspecified	nanos(2)
+nanos	ˈnænoʊz/, /ˈnɑnoʊz	ipa-dict-en	77185	IPA	unreviewed	unspecified	-
+nara	N AA1 R AH0	cmudict	82909	ARPAbet	unreviewed	unspecified	nara
+nara	ˈnɑɹə	ipa-dict-en	77232	IPA	unreviewed	unspecified	-
+nephron	N EH1 F R AA0 N	cmudict	83643	ARPAbet	unreviewed	unspecified	nephron
+nephron	n ɛ f ɹ ɑ n	wikipron-eng	72416	IPA	unreviewed	unspecified	-
+nephron	ˈnɛfɹɑn	ipa-dict-en	77899	IPA	unreviewed	unspecified	-
+neri	N EH1 R IY0	cmudict	83657	ARPAbet	unreviewed	unspecified	neri
+neri	ˈnɛɹi	ipa-dict-en	77912	IPA	unreviewed	unspecified	-
+nessi	N EH1 S IY0	cmudict	83698	ARPAbet	unreviewed	unspecified	nessi
+nessi	ˈnɛsi	ipa-dict-en	77951	IPA	unreviewed	unspecified	-
+nicked	N IH1 K T	cmudict	84203	ARPAbet	unreviewed	unspecified	nicked
+nicked	ˈnɪkt	ipa-dict-en	78421	IPA	unreviewed	unspecified	-
+nimmons	N IH1 M AH0 N Z	cmudict	84466	ARPAbet	unreviewed	unspecified	nimmons
+nimmons	ˈnɪmənz	ipa-dict-en	78672	IPA	unreviewed	unspecified	-
+nitrite	n a ɪ t ɹ a ɪ t	wikipron-eng	72891	IPA	unreviewed	unspecified	-
+non-economic	N AA2 N EH2 K AH0 N AA1 M IH0 K	cmudict	84849	ARPAbet	unreviewed	unspecified	non-economic
+non-economic	ˌnɑˌnɛkəˈnɑmɪk	ipa-dict-en	79035	IPA	unreviewed	unspecified	-
+non-sequiturs	N AA1 N S EH1 K W IH0 T ER0 Z	cmudict	84931	ARPAbet	unreviewed	unspecified	non-sequiturs
+non-sequiturs	ˈnɑnˈsɛkwɪtɝz	ipa-dict-en	79114	IPA	unreviewed	unspecified	-
+norway's	N AO1 R W EY2 Z	cmudict	85354	ARPAbet	unreviewed	unspecified	norway's
+norway's	ˈnɔɹˌweɪz	ipa-dict-en	79528	IPA	unreviewed	unspecified	-
+notochord	N OW1 T AH0 K AO2 R D	cmudict	85457	ARPAbet	unreviewed	unspecified	notochord
+notochord	ˈnoʊtəˌkɔɹd	ipa-dict-en	79623	IPA	unreviewed	unspecified	-
+nuffer	N AH1 F ER0	cmudict	85621	ARPAbet	unreviewed	unspecified	nuffer
+nuffer	ˈnəfɝ	ipa-dict-en	79783	IPA	unreviewed	unspecified	-
+numbers	N AH1 M B ER0 Z	cmudict	85656	ARPAbet	unreviewed	unspecified	numbers
+numbers	n ʌ m b ɚ z	wikipron-eng	73474	IPA	unreviewed	unspecified	-
+numbers	ˈnəmbɝz	ipa-dict-en	79817	IPA	unreviewed	unspecified	-
+nunn	N AH1 N	cmudict	85692	ARPAbet	unreviewed	unspecified	nunn
+nunn	ˈnən	ipa-dict-en	79852	IPA	unreviewed	unspecified	-
+nussbaum	N AH1 S B AA2 M	cmudict	85742	ARPAbet	unreviewed	unspecified	nussbaum(2)
+nussbaum	N AH1 S B AW2 M	cmudict	85741	ARPAbet	unreviewed	unspecified	nussbaum
+nussbaum	ˈnəsˌbaʊm/, /ˈnəsˌbɑm	ipa-dict-en	79898	IPA	unreviewed	unspecified	-
+nycum	N AY1 K AH0 M	cmudict	85803	ARPAbet	unreviewed	unspecified	nycum(2)
+nycum	N IH1 K AH0 M	cmudict	85802	ARPAbet	unreviewed	unspecified	nycum
+nycum	ˈnaɪkəm/, /ˈnɪkəm	ipa-dict-en	79955	IPA	unreviewed	unspecified	-
+ocular	AO1 K Y UW0 L ER0	cmudict	86359	ARPAbet	unreviewed	unspecified	ocular
+ocular	ɑ k j ə l ɚ	wikipron-eng	74002	IPA	unreviewed	unspecified	-
+ocular	ɑ k j ʊ l ɚ	wikipron-eng	74003	IPA	unreviewed	unspecified	-
+ocular	ˈɔkjuɫɝ	ipa-dict-en	80475	IPA	unreviewed	unspecified	-
+oki	OW1 K IY0	cmudict	86724	ARPAbet	unreviewed	unspecified	oki
+oki	ˈoʊki	ipa-dict-en	80818	IPA	unreviewed	unspecified	-
+olsalazine	o ʊ l s æ l ə z i n	wikipron-eng	74287	IPA	unreviewed	unspecified	-
+omitted	OW0 M IH1 T AH0 D	cmudict	87000	ARPAbet	unreviewed	unspecified	omitted
+omitted	OW0 M IH1 T IH0 D	cmudict	87001	ARPAbet	unreviewed	unspecified	omitted(2)
+omitted	o ʊ̯ m ɪ t ɪ d	wikipron-eng	74333	IPA	unreviewed	unspecified	-
+omitted	oʊˈmɪtəd/, /oʊˈmɪtɪd	ipa-dict-en	81079	IPA	unreviewed	unspecified	-
+orlan	AO1 R L AH0 N	cmudict	87597	ARPAbet	unreviewed	unspecified	orlan
+orlan	ˈɔɹɫən	ipa-dict-en	81624	IPA	unreviewed	unspecified	-
+oscillate	AA1 S AH0 L EY2 T	cmudict	87799	ARPAbet	unreviewed	unspecified	oscillate
+oscillate	ɑ s ɪ l e ɪ t	wikipron-eng	75102	IPA	unreviewed	unspecified	-
+oscillate	ˈɑsəˌɫeɪt	ipa-dict-en	81819	IPA	unreviewed	unspecified	-
+ostentatiously	AA2 S T AH0 N T EY1 SH AH0 S L IY0	cmudict	87890	ARPAbet	unreviewed	unspecified	ostentatiously
+ostentatiously	ˌɑstənˈteɪʃəsɫi	ipa-dict-en	81907	IPA	unreviewed	unspecified	-
+ostrowski	AH0 S T R AO1 F S K IY0	cmudict	87942	ARPAbet	unreviewed	unspecified	ostrowski
+ostrowski	əˈstɹɔfski	ipa-dict-en	81956	IPA	unreviewed	unspecified	-
+outruns	AW0 T R AH1 N Z	cmudict	88243	ARPAbet	unreviewed	unspecified	outruns
+outruns	aʊˈtɹənz	ipa-dict-en	82238	IPA	unreviewed	unspecified	-
+outspending	AW1 T S P EH2 N D IH0 NG	cmudict	88277	ARPAbet	unreviewed	unspecified	outspending
+outspending	ˈaʊtˌspɛndɪŋ	ipa-dict-en	82272	IPA	unreviewed	unspecified	-
+overcomes	OW1 V ER0 K AH2 M Z	cmudict	88375	ARPAbet	unreviewed	unspecified	overcomes
+overcomes	ˈoʊvɝˌkəmz	ipa-dict-en	82365	IPA	unreviewed	unspecified	-
+overdependent	OW1 V ER0 D IH0 P EH2 N D AH0 N T	cmudict	88390	ARPAbet	unreviewed	unspecified	overdependent
+overdependent	ˈoʊvɝdɪˌpɛndənt	ipa-dict-en	82380	IPA	unreviewed	unspecified	-
+overly	OW1 V ER0 L IY0	cmudict	88507	ARPAbet	unreviewed	unspecified	overly
+overly	ˈoʊvɝɫi	ipa-dict-en	82495	IPA	unreviewed	unspecified	-
+overreached	OW1 V ER0 R IY2 CH T	cmudict	88561	ARPAbet	unreviewed	unspecified	overreached
+overreached	ˈoʊvɝˌɹitʃt	ipa-dict-en	82549	IPA	unreviewed	unspecified	-
+oyez	o ʊ j e ɪ	wikipron-eng	75911	IPA	unreviewed	unspecified	-
+palliasse	p æ l j a s	wikipron-eng	76194	IPA	unreviewed	unspecified	-
+palliasse	p æ l j ɑː s	wikipron-eng	76195	IPA	unreviewed	unspecified	-
+palliasse	p æ l ɪ a s	wikipron-eng	76196	IPA	unreviewed	unspecified	-
+palliasse	p æ l ɪ ɑː s	wikipron-eng	76197	IPA	unreviewed	unspecified	-
+pamaquine	p æ m ə k w iː n	wikipron-eng	76253	IPA	unreviewed	unspecified	-
+pamaquine	p æ m ə k w ɪ n	wikipron-eng	76254	IPA	unreviewed	unspecified	-
+panelists	P AE1 N AH0 L IH0 S T S	cmudict	89342	ARPAbet	unreviewed	unspecified	panelists
+panelists	ˈpænəɫɪsts	ipa-dict-en	83297	IPA	unreviewed	unspecified	-
+pannell	P AE1 N AH0 L	cmudict	89395	ARPAbet	unreviewed	unspecified	pannell
+pannell	ˈpænəɫ	ipa-dict-en	83349	IPA	unreviewed	unspecified	-
+pardi	P AA1 R D IY0	cmudict	89666	ARPAbet	unreviewed	unspecified	pardi
+pardi	ˈpɑɹdi	ipa-dict-en	83606	IPA	unreviewed	unspecified	-
+parlee	P AA1 R L IY2	cmudict	89780	ARPAbet	unreviewed	unspecified	parlee
+parlee	ˈpɑɹˌɫi	ipa-dict-en	83714	IPA	unreviewed	unspecified	-
+parrent	P AA1 R AH0 N T	cmudict	89839	ARPAbet	unreviewed	unspecified	parrent
+parrent	ˈpɑɹənt	ipa-dict-en	83772	IPA	unreviewed	unspecified	-
+pas-de-deux	P AA1 D AH0 D UW1	cmudict	89978	ARPAbet	unreviewed	unspecified	pas-de-deux
+pas-de-deux	ˈpɑdəˈdu	ipa-dict-en	83902	IPA	unreviewed	unspecified	-
+payroll's	P EY1 R OW2 L Z	cmudict	90480	ARPAbet	unreviewed	unspecified	payroll's
+payroll's	ˈpeɪˌɹoʊɫz	ipa-dict-en	84384	IPA	unreviewed	unspecified	-
+peakish	p iː k ɪ ʃ	wikipron-eng	77286	IPA	unreviewed	unspecified	-
+peffer	P EH1 F ER0	cmudict	90746	ARPAbet	unreviewed	unspecified	peffer
+peffer	ˈpɛfɝ	ipa-dict-en	84630	IPA	unreviewed	unspecified	-
+peisant	p e ɪ s ə n t	wikipron-eng	77478	IPA	unreviewed	unspecified	-
+peisant	p e ɪ z ə n t	wikipron-eng	77479	IPA	unreviewed	unspecified	-
+pelagreeny	P EH0 L AH0 G R IY1 N IY0	cmudict	90794	ARPAbet	unreviewed	unspecified	pelagreeny
+pelagreeny	pɛɫəˈɡɹini	ipa-dict-en	84677	IPA	unreviewed	unspecified	-
+penitential	p ɛ n ɪ t ɛ n ʃ ə l	wikipron-eng	77594	IPA	unreviewed	unspecified	-
+pentane	P EH1 N T EY2 N	cmudict	91044	ARPAbet	unreviewed	unspecified	pentane
+pentane	p ɛ n t e ɪ n	wikipron-eng	77638	IPA	unreviewed	unspecified	-
+pentane	ˈpɛnˌteɪn	ipa-dict-en	84916	IPA	unreviewed	unspecified	-
+percentile	P ER0 S EH1 N T AY2 L	cmudict	91151	ARPAbet	unreviewed	unspecified	percentile
+percentile	p ə s ɛ n t a ɪ l	wikipron-eng	77712	IPA	unreviewed	unspecified	-
+percentile	p ə ɹ s ɛ n t a ɪ l	wikipron-eng	77713	IPA	unreviewed	unspecified	-
+percentile	p ɚ s ɛ n t a ɪ l	wikipron-eng	77714	IPA	unreviewed	unspecified	-
+percentile	pɝˈsɛnˌtaɪɫ	ipa-dict-en	85016	IPA	unreviewed	unspecified	-
+periglacial	p ɛ ɹ ɪ ɡ l e ɪ ʃ ə l	wikipron-eng	77836	IPA	unreviewed	unspecified	-
+personhood	p ɝ s ə n h ʊ d	wikipron-eng	78065	IPA	unreviewed	unspecified	-
+perturbs	P ER0 T ER1 B Z	cmudict	91578	ARPAbet	unreviewed	unspecified	perturbs
+perturbs	pɝˈtɝbz	ipa-dict-en	85418	IPA	unreviewed	unspecified	-
+photoepilepsy	f o ʊ t o ʊ ɛ p ɪ l ɛ p s i	wikipron-eng	78583	IPA	unreviewed	unspecified	-
+physicians'	F IH0 Z IH1 SH AH0 N Z	cmudict	92271	ARPAbet	unreviewed	unspecified	physicians'
+physicians'	fɪˈzɪʃənz	ipa-dict-en	86076	IPA	unreviewed	unspecified	-
+pitsenbarger	P IH1 T S IH0 N B AA0 R G ER0	cmudict	92961	ARPAbet	unreviewed	unspecified	pitsenbarger
+pitsenbarger	ˈpɪtsɪnbɑɹɡɝ	ipa-dict-en	86737	IPA	unreviewed	unspecified	-
+playground	P L EY1 G R AW2 N	cmudict	93274	ARPAbet	unreviewed	unspecified	playground(2)
+playground	P L EY1 G R AW2 N D	cmudict	93273	ARPAbet	unreviewed	unspecified	playground
+playground	p l e ɪ ɡ ɹ a ʊ n d	wikipron-eng	79473	IPA	unreviewed	unspecified	-
+playground	ˈpɫeɪˌɡɹaʊn/, /ˈpɫeɪˌɡɹaʊnd	ipa-dict-en	87034	IPA	unreviewed	unspecified	-
+playhouses	P L EY1 HH AW2 S IH0 Z	cmudict	93278	ARPAbet	unreviewed	unspecified	playhouses
+playhouses	ˈpɫeɪˌhaʊsɪz	ipa-dict-en	87037	IPA	unreviewed	unspecified	-
+plinth	P L IH1 N TH	cmudict	93408	ARPAbet	unreviewed	unspecified	plinth
+plinth	p l ɪ n θ	wikipron-eng	79588	IPA	unreviewed	unspecified	-
+plinth	ˈpɫɪnθ	ipa-dict-en	87154	IPA	unreviewed	unspecified	-
+plowshares	P L AW1 SH EY2 R Z	cmudict	93465	ARPAbet	unreviewed	unspecified	plowshares
+plowshares	ˈpɫaʊˌʃeɪɹz	ipa-dict-en	87210	IPA	unreviewed	unspecified	-
+plurennial	p l ʊ ə ɹ ɛ n ɪ ə l	wikipron-eng	79682	IPA	unreviewed	unspecified	-
+pontificates	P AA0 N T IH1 F AH0 K EY2 T S	cmudict	94106	ARPAbet	unreviewed	unspecified	pontificates
+pontificates	pɑnˈtɪfəˌkeɪts	ipa-dict-en	87823	IPA	unreviewed	unspecified	-
+poplit	p ɑ p l ɪ t	wikipron-eng	80244	IPA	unreviewed	unspecified	-
+porate	p ɔː ɹ e ɪ t	wikipron-eng	80270	IPA	unreviewed	unspecified	-
+pornhwa	p ɔ ɹ n h w ɑː	wikipron-eng	80304	IPA	unreviewed	unspecified	-
+pornhwa	p ɔ ɹ n w ɑː	wikipron-eng	80305	IPA	unreviewed	unspecified	-
+portera	P AO0 R T EH1 R AH0	cmudict	94338	ARPAbet	unreviewed	unspecified	portera
+portera	pɔɹˈtɛɹə	ipa-dict-en	88047	IPA	unreviewed	unspecified	-
+posited	P AA1 Z AH0 T IH0 D	cmudict	94409	ARPAbet	unreviewed	unspecified	posited
+posited	ˈpɑzətɪd	ipa-dict-en	88113	IPA	unreviewed	unspecified	-
+postliminious	p ə ʊ s t l ɪ m ɪ n i ə s	wikipron-eng	80497	IPA	unreviewed	unspecified	-
+postliminious	p ə ʊ s t l ɪ m ɪ n j ə s	wikipron-eng	80498	IPA	unreviewed	unspecified	-
+pottage	P AA1 T AH0 JH	cmudict	94603	ARPAbet	unreviewed	unspecified	pottage
+pottage	p ɑ t ɪ d͡ʒ	wikipron-eng	80578	IPA	unreviewed	unspecified	-
+pottage	ˈpɑtədʒ	ipa-dict-en	88282	IPA	unreviewed	unspecified	-
+poythress	P OY1 TH R IH0 S	cmudict	94733	ARPAbet	unreviewed	unspecified	poythress
+poythress	ˈpɔɪθɹɪs	ipa-dict-en	88410	IPA	unreviewed	unspecified	-
+pranksome	p ɹ æ ŋ k s ə m	wikipron-eng	80712	IPA	unreviewed	unspecified	-
+precertificate	p ɹ i s ə ɹ t ɪ f ɪ k ɪ t	wikipron-eng	80806	IPA	unreviewed	unspecified	-
+precipice	P R EH1 S AH0 P AH0 S	cmudict	94906	ARPAbet	unreviewed	unspecified	precipice
+precipice	p ɹ ɛ s ɪ p ɪ s	wikipron-eng	80814	IPA	unreviewed	unspecified	-
+precipice	ˈpɹɛsəpəs	ipa-dict-en	88566	IPA	unreviewed	unspecified	-
+prefect	P R IY1 F EH2 K T	cmudict	95040	ARPAbet	unreviewed	unspecified	prefect
+prefect	p ɹ iː f ɛ k t	wikipron-eng	80920	IPA	unreviewed	unspecified	-
+prefect	ˈpɹiˌfɛkt	ipa-dict-en	88676	IPA	unreviewed	unspecified	-
+presidency's	P R EH1 Z AH0 D AH0 N S IY0 Z	cmudict	95286	ARPAbet	unreviewed	unspecified	presidency's
+presidency's	ˈpɹɛzədənsiz	ipa-dict-en	88869	IPA	unreviewed	unspecified	-
+presnall	P R EH1 S N AH0 L	cmudict	95309	ARPAbet	unreviewed	unspecified	presnall
+presnall	ˈpɹɛsnəɫ	ipa-dict-en	88886	IPA	unreviewed	unspecified	-
+priapus	p ɹ a ɪ e ɪ p ə s	wikipron-eng	81264	IPA	unreviewed	unspecified	-
+principalities	P R IH2 N S IH0 P AE1 L IH0 T IY0 Z	cmudict	95617	ARPAbet	unreviewed	unspecified	principalities
+principalities	ˌpɹɪnsɪˈpæɫɪtiz	ipa-dict-en	89157	IPA	unreviewed	unspecified	-
+pringle's	P R IH1 NG G AH0 L Z	cmudict	95633	ARPAbet	unreviewed	unspecified	pringle's
+pringle's	ˈpɹɪŋɡəɫz	ipa-dict-en	89173	IPA	unreviewed	unspecified	-
+priscilla's	P R IH0 S IH1 L AH0 Z	cmudict	95688	ARPAbet	unreviewed	unspecified	priscilla's
+priscilla's	pɹɪˈsɪɫəz	ipa-dict-en	89218	IPA	unreviewed	unspecified	-
+probation	P R OW0 B EY1 SH AH0 N	cmudict	95774	ARPAbet	unreviewed	unspecified	probation
+probation	p ɹ o ʊ b e ɪ ʃ ə n	wikipron-eng	81457	IPA	unreviewed	unspecified	-
+probation	pɹoʊˈbeɪʃən	ipa-dict-en	89288	IPA	unreviewed	unspecified	-
+promethazine	p ɹ o ʊ m ɛ θ ə z i n	wikipron-eng	81762	IPA	unreviewed	unspecified	-
+prosecutable	P R AA1 S IH0 K Y UW2 T AH0 B AH0 L	cmudict	96256	ARPAbet	unreviewed	unspecified	prosecutable
+prosecutable	ˈpɹɑsɪkˌjutəbəɫ	ipa-dict-en	89713	IPA	unreviewed	unspecified	-
+prussia	P R AH1 SH AH0	cmudict	96547	ARPAbet	unreviewed	unspecified	prussia
+prussia	ˈpɹəʃə	ipa-dict-en	89985	IPA	unreviewed	unspecified	-
+puddings	P UH1 D IH0 NG Z	cmudict	96694	ARPAbet	unreviewed	unspecified	puddings
+puddings	ˈpʊdɪŋz	ipa-dict-en	90126	IPA	unreviewed	unspecified	-
+puffin	P AH1 F IH2 N	cmudict	96730	ARPAbet	unreviewed	unspecified	puffin
+puffin	p ʌ f ɪ n	wikipron-eng	82477	IPA	unreviewed	unspecified	-
+puffin	ˈpəˌfɪn	ipa-dict-en	90155	IPA	unreviewed	unspecified	-
+qualcomm	K W AA1 L K AA2 M	cmudict	97251	ARPAbet	unreviewed	unspecified	qualcomm
+qualcomm	ˈkwɑɫˌkɑm	ipa-dict-en	90643	IPA	unreviewed	unspecified	-
+quinoa	K IY2 N OW1 AH0	cmudict	97547	ARPAbet	unreviewed	unspecified	quinoa
+quinoa	k i n o ʊ ə	wikipron-eng	83406	IPA	unreviewed	unspecified	-
+quinoa	k i n w ɑ	wikipron-eng	83407	IPA	unreviewed	unspecified	-
+quinoa	ˌkiˈnoʊə	ipa-dict-en	90918	IPA	unreviewed	unspecified	-
+rahman	R AA1 M AH0 N	cmudict	97987	ARPAbet	unreviewed	unspecified	rahman
+rahman	ˈɹɑmən	ipa-dict-en	91335	IPA	unreviewed	unspecified	-
+rajala	R AA0 JH AA1 L AH0	cmudict	98104	ARPAbet	unreviewed	unspecified	rajala(2)
+rajala	R AA0 Y AA1 L AH0	cmudict	98103	ARPAbet	unreviewed	unspecified	rajala
+rajala	ɹɑˈdʒɑɫə/, /ɹɑˈjɑɫə	ipa-dict-en	91447	IPA	unreviewed	unspecified	-
+rales's	R EY1 L Z IH0 Z	cmudict	98135	ARPAbet	unreviewed	unspecified	rales's
+rales's	ˈɹeɪɫzɪz	ipa-dict-en	91477	IPA	unreviewed	unspecified	-
+ramification	R AE2 M AH0 F AH0 K EY1 SH AH0 N	cmudict	98194	ARPAbet	unreviewed	unspecified	ramification
+ramification	ɹ æ m ə f ə k e ɪ ʃ ə n	wikipron-eng	83790	IPA	unreviewed	unspecified	-
+ramification	ˌɹæməfəˈkeɪʃən	ipa-dict-en	91529	IPA	unreviewed	unspecified	-
+rand's	R AE1 N D Z	cmudict	98287	ARPAbet	unreviewed	unspecified	rand's
+rand's	ˈɹændz	ipa-dict-en	91614	IPA	unreviewed	unspecified	-
+rascoe	R AE1 S K OW0	cmudict	98476	ARPAbet	unreviewed	unspecified	rascoe
+rascoe	ˈɹæskoʊ	ipa-dict-en	91794	IPA	unreviewed	unspecified	-
+rationale	R AE2 SH AH0 N AE1 L	cmudict	98580	ARPAbet	unreviewed	unspecified	rationale
+rationale	ɹ æ ʃ ə n æ l	wikipron-eng	83986	IPA	unreviewed	unspecified	-
+rationale	ˌɹæʃəˈnæɫ	ipa-dict-en	91891	IPA	unreviewed	unspecified	-
+rattles	R AE1 T AH0 L Z	cmudict	98622	ARPAbet	unreviewed	unspecified	rattles
+rattles	ˈɹætəɫz	ipa-dict-en	91926	IPA	unreviewed	unspecified	-
+rayman	R EY1 M AH0 N	cmudict	98747	ARPAbet	unreviewed	unspecified	rayman
+rayman	ˈɹeɪmən	ipa-dict-en	92046	IPA	unreviewed	unspecified	-
+rayos	R EY1 OW0 Z	cmudict	98766	ARPAbet	unreviewed	unspecified	rayos
+rayos	ˈɹeɪoʊz	ipa-dict-en	92065	IPA	unreviewed	unspecified	-
+realignment	R IY0 AH0 L AY1 N M AH0 N T	cmudict	98900	ARPAbet	unreviewed	unspecified	realignment
+realignment	ɹ iː j ə l a ɪ n m ə n t	wikipron-eng	84119	IPA	unreviewed	unspecified	-
+realignment	ɹiəˈɫaɪnmənt	ipa-dict-en	92187	IPA	unreviewed	unspecified	-
+reawakened	R IY2 AH0 W EY1 K AH0 N D	cmudict	99053	ARPAbet	unreviewed	unspecified	reawakened
+reawakened	ˌɹiəˈweɪkənd	ipa-dict-en	92327	IPA	unreviewed	unspecified	-
+rebman	R EH1 B M AH0 N	cmudict	99092	ARPAbet	unreviewed	unspecified	rebman
+rebman	ˈɹɛbmən	ipa-dict-en	92363	IPA	unreviewed	unspecified	-
+recycled	R IY0 S AY1 K AH0 L D	cmudict	99526	ARPAbet	unreviewed	unspecified	recycled
+recycled	ɹiˈsaɪkəɫd	ipa-dict-en	92711	IPA	unreviewed	unspecified	-
+reflection	R IH0 F L EH1 K SH AH0 N	cmudict	99896	ARPAbet	unreviewed	unspecified	reflection
+reflection	ɹ ɪ f l ɛ k ʃ ə n	wikipron-eng	84678	IPA	unreviewed	unspecified	-
+reflection	ɹɪˈfɫɛkʃən	ipa-dict-en	93041	IPA	unreviewed	unspecified	-
+refudiate	ɹ ɪ f j uː d i e ɪ t	wikipron-eng	84720	IPA	unreviewed	unspecified	-
+registrars	R EH1 JH IH0 S T R AA2 R Z	cmudict	100083	ARPAbet	unreviewed	unspecified	registrars
+registrars	ˈɹɛdʒɪˌstɹɑɹz	ipa-dict-en	93212	IPA	unreviewed	unspecified	-
+rehability	R IY2 AH0 B IH1 L AH0 T IY0	cmudict	100149	ARPAbet	unreviewed	unspecified	rehability(2)
+rehability	R IY2 HH AH0 B IH1 L AH0 T IY0	cmudict	100148	ARPAbet	unreviewed	unspecified	rehability
+rehability	ˌɹiəˈbɪɫəti/, /ˌɹihəˈbɪɫəti	ipa-dict-en	93268	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d j ə	wikipron-eng	84906	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d j ɚ	wikipron-eng	84907	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d j ʊ ə	wikipron-eng	84908	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d j ʊ ɚ	wikipron-eng	84909	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d͡ʒ ə	wikipron-eng	84910	IPA	unreviewed	unspecified	-
+rejoindure	ɹ ɪ d͡ʒ ɔ ɪ n d͡ʒ ɚ	wikipron-eng	84911	IPA	unreviewed	unspecified	-
+reminiscence	R EH2 M AH0 N IH1 S AH0 N S	cmudict	100711	ARPAbet	unreviewed	unspecified	reminiscence
+reminiscence	ɹ ɛ m ə n ɪ s ə n s	wikipron-eng	85072	IPA	unreviewed	unspecified	-
+reminiscence	ˌɹɛməˈnɪsəns	ipa-dict-en	93758	IPA	unreviewed	unspecified	-
+reserving	R IH0 Z ER1 V IH0 NG	cmudict	101372	ARPAbet	unreviewed	unspecified	reserving
+reserving	R IY0 Z ER1 V IH0 NG	cmudict	101373	ARPAbet	unreviewed	unspecified	reserving(2)
+reserving	ɹiˈzɝvɪŋ/, /ɹɪˈzɝvɪŋ	ipa-dict-en	94330	IPA	unreviewed	unspecified	-
+resolutely	R EH1 S AH0 L UW2 T L IY0	cmudict	101479	ARPAbet	unreviewed	unspecified	resolutely
+resolutely	R EH1 Z AH0 L UW2 T L IY0	cmudict	101480	ARPAbet	unreviewed	unspecified	resolutely(2)
+resolutely	ɹ ɛ z ə l u t l i	wikipron-eng	85515	IPA	unreviewed	unspecified	-
+resolutely	ˈɹɛsəˌɫutɫi/, /ˈɹɛzəˌɫutɫi	ipa-dict-en	94402	IPA	unreviewed	unspecified	-
+restore	R IH0 S T AO1 R	cmudict	101626	ARPAbet	unreviewed	unspecified	restore
+restore	ɹ ɪ s t o ɹ	wikipron-eng	85627	IPA	unreviewed	unspecified	-
+restore	ɹɪˈstɔɹ	ipa-dict-en	94517	IPA	unreviewed	unspecified	-
+rexana	R IH0 G Z AE1 N AH0	cmudict	102161	ARPAbet	unreviewed	unspecified	rexana
+rexana	ɹɪɡˈzænə	ipa-dict-en	94950	IPA	unreviewed	unspecified	-
+rexroat	R EH1 K S R OW0 T	cmudict	102168	ARPAbet	unreviewed	unspecified	rexroat
+rexroat	ˈɹɛksɹoʊt	ipa-dict-en	94957	IPA	unreviewed	unspecified	-
+rica	R IY1 K AH0	cmudict	102332	ARPAbet	unreviewed	unspecified	rica
+rica	ˈɹikə	ipa-dict-en	95119	IPA	unreviewed	unspecified	-
+ricotta	R IY0 K AA1 T AH0	cmudict	102453	ARPAbet	unreviewed	unspecified	ricotta
+ricotta	ɹ ə k ɑ t ə	wikipron-eng	86171	IPA	unreviewed	unspecified	-
+ricotta	ɹ ɪ k ɑ t ə	wikipron-eng	86172	IPA	unreviewed	unspecified	-
+ricotta	ɹiˈkɑtə	ipa-dict-en	95237	IPA	unreviewed	unspecified	-
+ridgepole	ɹ ɪ d ʒ p o ʊ l	wikipron-eng	86194	IPA	unreviewed	unspecified	-
+rieker	R IY1 K ER0	cmudict	102546	ARPAbet	unreviewed	unspecified	rieker
+rieker	ˈɹikɝ	ipa-dict-en	95328	IPA	unreviewed	unspecified	-
+rierson	R IY1 R S AH0 N	cmudict	102559	ARPAbet	unreviewed	unspecified	rierson
+rierson	ˈɹiɹsən	ipa-dict-en	95341	IPA	unreviewed	unspecified	-
+rilwanu	R IH0 L W AA1 N UW0	cmudict	102698	ARPAbet	unreviewed	unspecified	rilwanu
+rilwanu	ɹɪɫˈwɑnu	ipa-dict-en	95475	IPA	unreviewed	unspecified	-
+robby	R AA1 B IY0	cmudict	103117	ARPAbet	unreviewed	unspecified	robby
+robby	ˈɹɑbi	ipa-dict-en	95877	IPA	unreviewed	unspecified	-
+rolanda	R OW0 L AA1 N D AH0	cmudict	103529	ARPAbet	unreviewed	unspecified	rolanda
+rolanda	ɹoʊˈɫɑndə	ipa-dict-en	96265	IPA	unreviewed	unspecified	-
+romero	R OW0 M EH1 R OW0	cmudict	103663	ARPAbet	unreviewed	unspecified	romero
+romero	ɹoʊˈmɛɹoʊ	ipa-dict-en	96394	IPA	unreviewed	unspecified	-
+rontosecond	ɹ ɑ n t o ʊ s ɛ k ə n d	wikipron-eng	86591	IPA	unreviewed	unspecified	-
+rosarium	ɹ o ʊ z ɛ ɹ i ə m	wikipron-eng	86668	IPA	unreviewed	unspecified	-
+rousette	ɹ uː z ɛ t	wikipron-eng	86801	IPA	unreviewed	unspecified	-
+rowaine	R OW0 EY1 N	cmudict	104236	ARPAbet	unreviewed	unspecified	rowaine
+rowaine	ɹoʊˈeɪn	ipa-dict-en	96937	IPA	unreviewed	unspecified	-
+ruining	R UW1 IH0 N IH0 NG	cmudict	104587	ARPAbet	unreviewed	unspecified	ruining
+ruining	ˈɹuɪnɪŋ	ipa-dict-en	97276	IPA	unreviewed	unspecified	-
+rullman	R AH1 L M AH0 N	cmudict	104615	ARPAbet	unreviewed	unspecified	rullman
+rullman	ˈɹəɫmən	ipa-dict-en	97301	IPA	unreviewed	unspecified	-
+ruzicka	R UW2 Z IH1 K AH0	cmudict	104912	ARPAbet	unreviewed	unspecified	ruzicka
+ruzicka	ˌɹuˈzɪkə	ipa-dict-en	97587	IPA	unreviewed	unspecified	-
+sadlier	S AE1 D L IY0 ER0	cmudict	105186	ARPAbet	unreviewed	unspecified	sadlier
+sadlier	ˈsædɫiɝ	ipa-dict-en	97839	IPA	unreviewed	unspecified	-
+salaz	S AA1 L AA0 Z	cmudict	105400	ARPAbet	unreviewed	unspecified	salaz
+salaz	ˈsɑɫɑz	ipa-dict-en	98050	IPA	unreviewed	unspecified	-
+salzgitter	S AO1 L T S G IH2 T ER0	cmudict	105600	ARPAbet	unreviewed	unspecified	salzgitter
+salzgitter	ˈsɔɫtsˌɡɪtɝ	ipa-dict-en	98242	IPA	unreviewed	unspecified	-
+sandcastle	s æ n d k æ s ə l	wikipron-eng	87528	IPA	unreviewed	unspecified	-
+sandcastle	s æ n k æ s ə l	wikipron-eng	87529	IPA	unreviewed	unspecified	-
+satcoms	s a t k ɑ m z	wikipron-eng	87712	IPA	unreviewed	unspecified	-
+satiric	S AH0 T IH1 R IH0 K	cmudict	106197	ARPAbet	unreviewed	unspecified	satiric
+satiric	səˈtɪɹɪk	ipa-dict-en	98813	IPA	unreviewed	unspecified	-
+schoolitis	s k uː l a ɪ t ɪ s	wikipron-eng	88169	IPA	unreviewed	unspecified	-
+schum	SH AH1 M	cmudict	107476	ARPAbet	unreviewed	unspecified	schum
+schum	ˈʃəm	ipa-dict-en	100032	IPA	unreviewed	unspecified	-
+schwa	SH W AA1	cmudict	107512	ARPAbet	unreviewed	unspecified	schwa
+schwa	ʃ w ɑ	wikipron-eng	88185	IPA	unreviewed	unspecified	-
+schwa	ˈʃwɑ	ipa-dict-en	100068	IPA	unreviewed	unspecified	-
+schwartzman	SH W AO1 R T S M AH0 N	cmudict	107542	ARPAbet	unreviewed	unspecified	schwartzman
+schwartzman	ˈʃwɔɹtsmən	ipa-dict-en	100097	IPA	unreviewed	unspecified	-
+schwi	ʃ w iː	wikipron-eng	88196	IPA	unreviewed	unspecified	-
+scientific's	S AY2 AH0 N T IH1 F IH0 K S	cmudict	107636	ARPAbet	unreviewed	unspecified	scientific's
+scientific's	ˌsaɪənˈtɪfɪks	ipa-dict-en	100186	IPA	unreviewed	unspecified	-
+scoria	s k o ɹ i ə	wikipron-eng	88327	IPA	unreviewed	unspecified	-
+seams	S IY1 M Z	cmudict	108107	ARPAbet	unreviewed	unspecified	seams
+seams	s iː m z	wikipron-eng	88609	IPA	unreviewed	unspecified	-
+seams	ˈsimz	ipa-dict-en	100638	IPA	unreviewed	unspecified	-
+self-congratulation	S EH2 L F K AH0 N G R AE2 CH AH0 L EY1 SH AH0 N	cmudict	108635	ARPAbet	unreviewed	unspecified	self-congratulation
+self-congratulation	ˌsɛɫfkənˌɡɹætʃəˈɫeɪʃən	ipa-dict-en	101144	IPA	unreviewed	unspecified	-
+sememe	s ɛ m iː m	wikipron-eng	88961	IPA	unreviewed	unspecified	-
+serological	S EH0 R AH0 L AO1 JH IH0 K AH0 L	cmudict	109215	ARPAbet	unreviewed	unspecified	serological
+serological	sɛɹəˈɫɔdʒɪkəɫ	ipa-dict-en	101637	IPA	unreviewed	unspecified	-
+sestak	S EH1 S T AH0 K	cmudict	109307	ARPAbet	unreviewed	unspecified	sestak
+sestak	ˈsɛstək	ipa-dict-en	101723	IPA	unreviewed	unspecified	-
+shaler	SH EY1 L ER0	cmudict	109599	ARPAbet	unreviewed	unspecified	shaler
+shaler	ˈʃeɪɫɝ	ipa-dict-en	102001	IPA	unreviewed	unspecified	-
+shecession	ʃ i s ɛ ʃ n̩	wikipron-eng	89771	IPA	unreviewed	unspecified	-
+shigeru	SH IH0 G EY1 R UW2	cmudict	110214	ARPAbet	unreviewed	unspecified	shigeru
+shigeru	ʃɪˈɡeɪˌɹu	ipa-dict-en	102597	IPA	unreviewed	unspecified	-
+shoff	SH AO1 F	cmudict	110455	ARPAbet	unreviewed	unspecified	shoff
+shoff	ˈʃɔf	ipa-dict-en	102834	IPA	unreviewed	unspecified	-
+shootdown	SH UW1 T D AW2 N	cmudict	110494	ARPAbet	unreviewed	unspecified	shootdown
+shootdown	ˈʃutˌdaʊn	ipa-dict-en	102873	IPA	unreviewed	unspecified	-
+shreds	SH R EH1 D Z	cmudict	110695	ARPAbet	unreviewed	unspecified	shreds
+shreds	ˈʃɹɛdz	ipa-dict-en	103066	IPA	unreviewed	unspecified	-
+shurgard	SH UH1 R G AA2 R D	cmudict	110842	ARPAbet	unreviewed	unspecified	shurgard
+shurgard	ˈʃʊɹˌɡɑɹd	ipa-dict-en	103206	IPA	unreviewed	unspecified	-
+sibyl	S IH1 B AH0 L	cmudict	110910	ARPAbet	unreviewed	unspecified	sibyl
+sibyl	s ɪ b ə l	wikipron-eng	90338	IPA	unreviewed	unspecified	-
+sibyl	ˈsɪbəɫ	ipa-dict-en	103271	IPA	unreviewed	unspecified	-
+sigourney	S IH0 G AO1 R N IY0	cmudict	111189	ARPAbet	unreviewed	unspecified	sigourney
+sigourney	sɪˈɡɔɹni	ipa-dict-en	103536	IPA	unreviewed	unspecified	-
+sizable	S AY1 Z AH0 B AH0 L	cmudict	111738	ARPAbet	unreviewed	unspecified	sizable
+sizable	s a ɪ z ə b ə l	wikipron-eng	90817	IPA	unreviewed	unspecified	-
+sizable	ˈsaɪzəbəɫ	ipa-dict-en	104054	IPA	unreviewed	unspecified	-
+skenned	s k ɛ n d	wikipron-eng	90867	IPA	unreviewed	unspecified	-
+skeptics	S K EH1 P T IH0 K S	cmudict	111824	ARPAbet	unreviewed	unspecified	skeptics
+skeptics	ˈskɛptɪks	ipa-dict-en	104134	IPA	unreviewed	unspecified	-
+skylawn	S K AY1 L AO2 N	cmudict	112004	ARPAbet	unreviewed	unspecified	skylawn
+skylawn	ˈskaɪˌɫɔn	ipa-dict-en	104311	IPA	unreviewed	unspecified	-
+slurs	S L ER1 Z	cmudict	112419	ARPAbet	unreviewed	unspecified	slurs
+slurs	ˈsɫɝz	ipa-dict-en	104716	IPA	unreviewed	unspecified	-
+smetana	S M EH1 T AH0 N AH0	cmudict	112525	ARPAbet	unreviewed	unspecified	smetana
+smetana	s m ɛ t ə n ə	wikipron-eng	91377	IPA	unreviewed	unspecified	-
+smetana	ˈsmɛtənə	ipa-dict-en	104822	IPA	unreviewed	unspecified	-
+smithhart	S M IH1 TH HH AA2 R T	cmudict	112569	ARPAbet	unreviewed	unspecified	smithhart
+smithhart	ˈsmɪθˌhɑɹt	ipa-dict-en	104865	IPA	unreviewed	unspecified	-
+smull	S M AH1 L	cmudict	112671	ARPAbet	unreviewed	unspecified	smull
+smull	ˈsməɫ	ipa-dict-en	104960	IPA	unreviewed	unspecified	-
+sneezer	s n i z ɚ	wikipron-eng	91576	IPA	unreviewed	unspecified	-
+snowcock	s n o ʊ k ɑ k	wikipron-eng	91664	IPA	unreviewed	unspecified	-
+sofitel	S AA1 F AH0 T EH2 L	cmudict	113097	ARPAbet	unreviewed	unspecified	sofitel
+sofitel	ˈsɑfəˌtɛɫ	ipa-dict-en	105379	IPA	unreviewed	unspecified	-
+sophoi	s o f ɔ ɪ	wikipron-eng	92087	IPA	unreviewed	unspecified	-
+soubrette	s uː b ɹ ɛ t	wikipron-eng	92159	IPA	unreviewed	unspecified	-
+south's	S AW1 TH S	cmudict	113682	ARPAbet	unreviewed	unspecified	south's
+south's	ˈsaʊθs	ipa-dict-en	105928	IPA	unreviewed	unspecified	-
+sprunt	s p ɹ ʌ n t	wikipron-eng	93001	IPA	unreviewed	unspecified	-
+stable	S T EY1 B AH0 L	cmudict	114900	ARPAbet	unreviewed	unspecified	stable
+stable	s t e ɪ b ə l	wikipron-eng	93180	IPA	unreviewed	unspecified	-
+stable	ˈsteɪbəɫ	ipa-dict-en	107084	IPA	unreviewed	unspecified	-
+steez	s t i z	wikipron-eng	93526	IPA	unreviewed	unspecified	-
+stench	S T EH1 N CH	cmudict	115820	ARPAbet	unreviewed	unspecified	stench
+stench	s t ɛ n t͡ʃ	wikipron-eng	93556	IPA	unreviewed	unspecified	-
+stench	ˈstɛntʃ	ipa-dict-en	107987	IPA	unreviewed	unspecified	-
+stentors	S T EH1 N T ER0 Z	cmudict	115851	ARPAbet	unreviewed	unspecified	stentors
+stentors	ˈstɛntɝz	ipa-dict-en	108017	IPA	unreviewed	unspecified	-
+stepmeal	s t ɛ p m i l	wikipron-eng	93579	IPA	unreviewed	unspecified	-
+storting	S T AO1 R T IH0 NG	cmudict	116514	ARPAbet	unreviewed	unspecified	storting
+storting	ˈstɔɹtɪŋ	ipa-dict-en	108656	IPA	unreviewed	unspecified	-
+storyboard	S T AO1 R IY0 B AO2 R D	cmudict	116519	ARPAbet	unreviewed	unspecified	storyboard
+storyboard	ˈstɔɹiˌbɔɹd	ipa-dict-en	108661	IPA	unreviewed	unspecified	-
+stringent	S T R IH1 N JH AH0 N T	cmudict	116873	ARPAbet	unreviewed	unspecified	stringent
+stringent	s t ɹ ɪ n d͡ʒ ə n t	wikipron-eng	94097	IPA	unreviewed	unspecified	-
+stringent	ˈstɹɪndʒənt	ipa-dict-en	109000	IPA	unreviewed	unspecified	-
+strohecker	S T R OW1 IH0 K ER0	cmudict	116920	ARPAbet	unreviewed	unspecified	strohecker
+strohecker	ˈstɹoʊɪkɝ	ipa-dict-en	109047	IPA	unreviewed	unspecified	-
+structuring	S T R AH1 K CH ER0 IH0 NG	cmudict	117001	ARPAbet	unreviewed	unspecified	structuring
+structuring	ˈstɹəktʃɝɪŋ	ipa-dict-en	109126	IPA	unreviewed	unspecified	-
+sudbury	S AH1 D B EH2 R IY0	cmudict	117547	ARPAbet	unreviewed	unspecified	sudbury
+sudbury	ˈsədˌbɛɹi	ipa-dict-en	109636	IPA	unreviewed	unspecified	-
+sugarcakes	ʃ ʊ ɡ ɚ k e ɪ k s	wikipron-eng	94688	IPA	unreviewed	unspecified	-
+supply	S AH0 P L AY1	cmudict	118108	ARPAbet	unreviewed	unspecified	supply
+supply	s ə p l a ɪ	wikipron-eng	95086	IPA	unreviewed	unspecified	-
+supply	s ʌ p l i	wikipron-eng	95087	IPA	unreviewed	unspecified	-
+supply	səˈpɫaɪ	ipa-dict-en	110168	IPA	unreviewed	unspecified	-
+surinam	S UH2 R AH0 N AA1 M	cmudict	118199	ARPAbet	unreviewed	unspecified	surinam
+surinam	ˌsʊɹəˈnɑm	ipa-dict-en	110252	IPA	unreviewed	unspecified	-
+swagman	s w æ ɡ m æ n	wikipron-eng	95348	IPA	unreviewed	unspecified	-
+swash	s w ɑ ʃ	wikipron-eng	95385	IPA	unreviewed	unspecified	-
+swelt	s w ɛ l t	wikipron-eng	95446	IPA	unreviewed	unspecified	-
+swoodles	z uː d l z	wikipron-eng	95521	IPA	unreviewed	unspecified	-
+swoodles	z uː d ə l z	wikipron-eng	95522	IPA	unreviewed	unspecified	-
+symbolists	S IH1 M B AH0 L AH0 S T S	cmudict	118874	ARPAbet	unreviewed	unspecified	symbolists
+symbolists	S IH1 M B AH0 L IH0 S T S	cmudict	118875	ARPAbet	unreviewed	unspecified	symbolists(2)
+symbolists	ˈsɪmbəɫəsts/, /ˈsɪmbəɫɪsts	ipa-dict-en	110880	IPA	unreviewed	unspecified	-
+systems	S IH1 S T AH0 M Z	cmudict	119042	ARPAbet	unreviewed	unspecified	systems
+systems	s ɪ s t ə m z	wikipron-eng	95774	IPA	unreviewed	unspecified	-
+systems	ˈsɪstəmz	ipa-dict-en	111036	IPA	unreviewed	unspecified	-
+tamura	T AA0 M UH1 R AH0	cmudict	119504	ARPAbet	unreviewed	unspecified	tamura
+tamura	tɑˈmʊɹə	ipa-dict-en	111481	IPA	unreviewed	unspecified	-
+tarlton	T AA1 R L T AH0 N	cmudict	119706	ARPAbet	unreviewed	unspecified	tarlton
+tarlton	ˈtɑɹɫtən	ipa-dict-en	111662	IPA	unreviewed	unspecified	-
+telephoto	T EH1 L AH0 F OW2 T OW0	cmudict	120276	ARPAbet	unreviewed	unspecified	telephoto
+telephoto	ˈtɛɫəˌfoʊtoʊ	ipa-dict-en	112209	IPA	unreviewed	unspecified	-
+telesis's	T EH1 L AH0 S IH0 S IH0 Z	cmudict	120296	ARPAbet	unreviewed	unspecified	telesis's
+telesis's	ˈtɛɫəsɪsɪz	ipa-dict-en	112229	IPA	unreviewed	unspecified	-
+tennesseans	T EH2 N IH0 S IY1 AH0 N Z	cmudict	120501	ARPAbet	unreviewed	unspecified	tennesseans
+tennesseans	ˌtɛnɪˈsiənz	ipa-dict-en	112419	IPA	unreviewed	unspecified	-
+thalman	TH AE1 L M AH0 N	cmudict	120896	ARPAbet	unreviewed	unspecified	thalman
+thalman	ˈθæɫmən	ipa-dict-en	112789	IPA	unreviewed	unspecified	-
+thiol	θ a ɪ ɒ l	wikipron-eng	97578	IPA	unreviewed	unspecified	-
+thomasine	T AA0 M AA0 S IY1 N	cmudict	121301	ARPAbet	unreviewed	unspecified	thomasine(3)
+thomasine	T AA0 M AA0 S IY1 N IY0	cmudict	121300	ARPAbet	unreviewed	unspecified	thomasine(2)
+thomasine	TH OW0 M AA0 S IY1 N IY0	cmudict	121299	ARPAbet	unreviewed	unspecified	thomasine
+thomasine	tɑmɑˈsin/, /tɑmɑˈsini/, /θoʊmɑˈsini	ipa-dict-en	113157	IPA	unreviewed	unspecified	-
+throes	TH R OW1 Z	cmudict	121498	ARPAbet	unreviewed	unspecified	throes
+throes	ˈθɹoʊz	ipa-dict-en	113337	IPA	unreviewed	unspecified	-
+throes	θ ɹ o ʊ z	wikipron-eng	97775	IPA	unreviewed	unspecified	-
+tigers'	T AY1 G ER0 Z	cmudict	121762	ARPAbet	unreviewed	unspecified	tigers'
+tigers'	ˈtaɪɡɝz	ipa-dict-en	113585	IPA	unreviewed	unspecified	-
+tisane	t ɪ z æ n	wikipron-eng	98159	IPA	unreviewed	unspecified	-
+tisane	t ɪ z ɑ n	wikipron-eng	98160	IPA	unreviewed	unspecified	-
+toccer	t ɑ k ɚ	wikipron-eng	98255	IPA	unreviewed	unspecified	-
+tomilson	T AA1 M AH0 L S AH0 N	cmudict	122349	ARPAbet	unreviewed	unspecified	tomilson
+tomilson	ˈtɑməɫsən	ipa-dict-en	114149	IPA	unreviewed	unspecified	-
+toppling	T AA1 P AH0 L IH0 NG	cmudict	122544	ARPAbet	unreviewed	unspecified	toppling
+toppling	T AA1 P L IH0 NG	cmudict	122545	ARPAbet	unreviewed	unspecified	toppling(2)
+toppling	ˈtɑpəɫɪŋ/, /ˈtɑpɫɪŋ	ipa-dict-en	114329	IPA	unreviewed	unspecified	-
+torte	T AO1 R T	cmudict	122660	ARPAbet	unreviewed	unspecified	torte
+torte	t ɔ ɹ t	wikipron-eng	98562	IPA	unreviewed	unspecified	-
+torte	ˈtɔɹt	ipa-dict-en	114440	IPA	unreviewed	unspecified	-
+tortorella	T AO0 R T AO0 R EH1 L AH0	cmudict	122667	ARPAbet	unreviewed	unspecified	tortorella
+tortorella	tɔɹtɔˈɹɛɫə	ipa-dict-en	114447	IPA	unreviewed	unspecified	-
+tosto	T OW1 S T OW0	cmudict	122711	ARPAbet	unreviewed	unspecified	tosto
+tosto	ˈtoʊstoʊ	ipa-dict-en	114491	IPA	unreviewed	unspecified	-
+treys	t ɹ e ɪ z	wikipron-eng	99290	IPA	unreviewed	unspecified	-
+trick	T R IH1 K	cmudict	123658	ARPAbet	unreviewed	unspecified	trick
+trick	t ɹ ɪ k	wikipron-eng	99359	IPA	unreviewed	unspecified	-
+trick	ˈtɹɪk	ipa-dict-en	115371	IPA	unreviewed	unspecified	-
+trieste	T R IY1 S T	cmudict	123686	ARPAbet	unreviewed	unspecified	trieste
+trieste	ˈtɹist	ipa-dict-en	115399	IPA	unreviewed	unspecified	-
+trimmers	T R IH1 M ER0 Z	cmudict	123726	ARPAbet	unreviewed	unspecified	trimmers
+trimmers	ˈtɹɪmɝz	ipa-dict-en	115439	IPA	unreviewed	unspecified	-
+triticum	t ɹ ɪ t ɪ k ə m	wikipron-eng	99546	IPA	unreviewed	unspecified	-
+ture	T UH1 R	cmudict	124424	ARPAbet	unreviewed	unspecified	ture
+ture	ˈtʊɹ	ipa-dict-en	116088	IPA	unreviewed	unspecified	-
+unhappiness	AH0 N HH AE1 P IY0 N IH0 S	cmudict	125652	ARPAbet	unreviewed	unspecified	unhappiness
+unhappiness	ənˈhæpinɪs	ipa-dict-en	117262	IPA	unreviewed	unspecified	-
+unleashed	AH0 N L IY1 SH T	cmudict	125841	ARPAbet	unreviewed	unspecified	unleashed
+unleashed	ənˈɫiʃt	ipa-dict-en	117441	IPA	unreviewed	unspecified	-
+unmanly	ʌ n m æ n l i	wikipron-eng	101325	IPA	unreviewed	unspecified	-
+unplugged	AH0 N P L AH1 G D	cmudict	125932	ARPAbet	unreviewed	unspecified	unplugged
+unplugged	AH1 N P L AH1 G D	cmudict	125933	ARPAbet	unreviewed	unspecified	unplugged(2)
+unplugged	ʌ n p l ʌ ɡ d	wikipron-eng	101415	IPA	unreviewed	unspecified	-
+unplugged	ˈənˈpɫəɡd/, /ənˈpɫəɡd	ipa-dict-en	117524	IPA	unreviewed	unspecified	-
+unspent	AH0 N S P EH1 N T	cmudict	126100	ARPAbet	unreviewed	unspecified	unspent
+unspent	ənˈspɛnt	ipa-dict-en	117679	IPA	unreviewed	unspecified	-
+uresis	j ʊ ɹ iː s ɪ s	wikipron-eng	101788	IPA	unreviewed	unspecified	-
+urick	Y ER1 R IH0 K	cmudict	126440	ARPAbet	unreviewed	unspecified	urick
+urick	ˈjɝɹɪk	ipa-dict-en	117996	IPA	unreviewed	unspecified	-
+vaginamony	v ə d͡ʒ a ɪ n ə m ə n i	wikipron-eng	102044	IPA	unreviewed	unspecified	-
+valadez	V AA0 L AA1 D EH0 Z	cmudict	126728	ARPAbet	unreviewed	unspecified	valadez
+valadez	vɑˈɫɑdɛz	ipa-dict-en	118255	IPA	unreviewed	unspecified	-
+valentini	V AE2 L AH0 N T IY1 N IY0	cmudict	126766	ARPAbet	unreviewed	unspecified	valentini
+valentini	ˌvæɫənˈtini	ipa-dict-en	118293	IPA	unreviewed	unspecified	-
+vanvliet	V AE2 N V L IY1 T	cmudict	127224	ARPAbet	unreviewed	unspecified	vanvliet
+vanvliet	ˌvænvˈɫit	ipa-dict-en	118740	IPA	unreviewed	unspecified	-
+variously	V EH1 R IY0 AH0 S L IY0	cmudict	127303	ARPAbet	unreviewed	unspecified	variously
+variously	ˈvɛɹiəsɫi	ipa-dict-en	118818	IPA	unreviewed	unspecified	-
+viewer's	V Y UW1 ER0 Z	cmudict	128170	ARPAbet	unreviewed	unspecified	viewer's
+viewer's	ˈvjuɝz	ipa-dict-en	119632	IPA	unreviewed	unspecified	-
+viloria	V IY0 L AO1 R IY2 AH0	cmudict	128290	ARPAbet	unreviewed	unspecified	viloria
+viloria	viˈɫɔˌɹiə	ipa-dict-en	119746	IPA	unreviewed	unspecified	-
+visx	V IH1 S EH2 K S	cmudict	128534	ARPAbet	unreviewed	unspecified	visx
+visx	ˈvɪˌsɛks	ipa-dict-en	119973	IPA	unreviewed	unspecified	-
+vorwerk	V AO1 R W ER0 K	cmudict	128881	ARPAbet	unreviewed	unspecified	vorwerk
+vorwerk	ˈvɔɹwɝk	ipa-dict-en	120299	IPA	unreviewed	unspecified	-
+wading	W EY1 D IH0 NG	cmudict	129060	ARPAbet	unreviewed	unspecified	wading
+wading	ˈweɪdɪŋ	ipa-dict-en	120468	IPA	unreviewed	unspecified	-
+wakid	W EY1 K AH0 D	cmudict	129221	ARPAbet	unreviewed	unspecified	wakid
+wakid	ˈweɪkəd	ipa-dict-en	120619	IPA	unreviewed	unspecified	-
+wannamaker	W AA1 N AH0 M EY2 K ER0	cmudict	129522	ARPAbet	unreviewed	unspecified	wannamaker
+wannamaker	ˈwɑnəˌmeɪkɝ	ipa-dict-en	120903	IPA	unreviewed	unspecified	-
+warcraft	W AO1 R K R AE2 F T	cmudict	129567	ARPAbet	unreviewed	unspecified	warcraft
+warcraft	w ɔ ɹ k ɹ æ f t	wikipron-eng	103704	IPA	unreviewed	unspecified	-
+warcraft	ˈwɔɹˌkɹæft	ipa-dict-en	120941	IPA	unreviewed	unspecified	-
+waterstone's	W AO1 T ER0 S T OW2 N Z	cmudict	129890	ARPAbet	unreviewed	unspecified	waterstone's
+waterstone's	ˈwɔtɝˌstoʊnz	ipa-dict-en	121244	IPA	unreviewed	unspecified	-
+weasellike	W IY1 Z AH0 L L AY2 K	cmudict	130048	ARPAbet	unreviewed	unspecified	weasellike
+weasellike	ˈwizəɫˌɫaɪk	ipa-dict-en	121395	IPA	unreviewed	unspecified	-
+websterite	w ɛ b s t ə ɹ a ɪ t	wikipron-eng	104038	IPA	unreviewed	unspecified	-
+weightlifters	W EY1 T L IH2 F T ER0 Z	cmudict	130275	ARPAbet	unreviewed	unspecified	weightlifters
+weightlifters	ˈweɪtˌɫɪftɝz	ipa-dict-en	121614	IPA	unreviewed	unspecified	-
+weiler	W AY1 L ER0	cmudict	130298	ARPAbet	unreviewed	unspecified	weiler
+weiler	ˈwaɪɫɝ	ipa-dict-en	121634	IPA	unreviewed	unspecified	-
+wernet	W ER1 N IH0 T	cmudict	130621	ARPAbet	unreviewed	unspecified	wernet
+wernet	ˈwɝnɪt	ipa-dict-en	121940	IPA	unreviewed	unspecified	-
+westcap	W EH1 S T K AE2 P	cmudict	130704	ARPAbet	unreviewed	unspecified	westcap
+westcap	ˈwɛstˌkæp	ipa-dict-en	122019	IPA	unreviewed	unspecified	-
+westerman	W EH1 S T ER0 M AH0 N	cmudict	130731	ARPAbet	unreviewed	unspecified	westerman
+westerman	ˈwɛstɝmən	ipa-dict-en	122046	IPA	unreviewed	unspecified	-
+wherewithal	HH W EH1 R W IH0 DH AO2 L	cmudict	131057	ARPAbet	unreviewed	unspecified	wherewithal(2)
+wherewithal	W EH1 R W IH0 DH AO2 L	cmudict	131056	ARPAbet	unreviewed	unspecified	wherewithal
+wherewithal	w ɛ ɚ w ɪ ð ɔ l	wikipron-eng	104409	IPA	unreviewed	unspecified	-
+wherewithal	w ɛ ɚ w ɪ θ ɔ l	wikipron-eng	104410	IPA	unreviewed	unspecified	-
+wherewithal	ˈhwɛɹwɪˌðɔɫ/, /ˈwɛɹwɪˌðɔɫ	ipa-dict-en	122267	IPA	unreviewed	unspecified	-
+wigfield	W IH1 G F IY2 L D	cmudict	131791	ARPAbet	unreviewed	unspecified	wigfield
+wigfield	ˈwɪɡˌfiɫd	ipa-dict-en	122745	IPA	unreviewed	unspecified	-
+wignall	W IH1 G N AH0 L	cmudict	131815	ARPAbet	unreviewed	unspecified	wignall
+wignall	ˈwɪɡnəɫ	ipa-dict-en	122768	IPA	unreviewed	unspecified	-
+wilbur	W IH1 L B ER0	cmudict	131849	ARPAbet	unreviewed	unspecified	wilbur
+wilbur	ˈwɪɫbɝ	ipa-dict-en	122802	IPA	unreviewed	unspecified	-
+wilcox	W IH1 L K AA0 K S	cmudict	131853	ARPAbet	unreviewed	unspecified	wilcox
+wilcox	ˈwɪɫkɑks	ipa-dict-en	122806	IPA	unreviewed	unspecified	-
+winings	W AY1 N IH0 NG Z	cmudict	132261	ARPAbet	unreviewed	unspecified	winings
+winings	ˈwaɪnɪŋz	ipa-dict-en	123198	IPA	unreviewed	unspecified	-
+wite	w a ɪ t	wikipron-eng	104987	IPA	unreviewed	unspecified	-
+woefully	W OW1 F AH0 L IY0	cmudict	132628	ARPAbet	unreviewed	unspecified	woefully
+woefully	ˈwoʊfəɫi	ipa-dict-en	123538	IPA	unreviewed	unspecified	-
+wowed	W AW1 D	cmudict	133156	ARPAbet	unreviewed	unspecified	wowed
+wowed	ˈwaʊd	ipa-dict-en	124052	IPA	unreviewed	unspecified	-
+wristwatches	R IH1 S T W AA2 CH IH0 Z	cmudict	133251	ARPAbet	unreviewed	unspecified	wristwatches
+wristwatches	ˈɹɪstˌwɑtʃɪz	ipa-dict-en	124137	IPA	unreviewed	unspecified	-
+yanick	Y AE1 N IH0 K	cmudict	133605	ARPAbet	unreviewed	unspecified	yanick
+yanick	ˈjænɪk	ipa-dict-en	124475	IPA	unreviewed	unspecified	-
+yarrum	j æ ɹ ə m	wikipron-eng	105976	IPA	unreviewed	unspecified	-
+yett	Y EH1 T	cmudict	133890	ARPAbet	unreviewed	unspecified	yett
+yett	ˈjɛt	ipa-dict-en	124737	IPA	unreviewed	unspecified	-
+youngerman	Y AH1 NG ER0 M AH0 N	cmudict	134092	ARPAbet	unreviewed	unspecified	youngerman
+youngerman	ˈjəŋɝmən	ipa-dict-en	124923	IPA	unreviewed	unspecified	-
+ythedes	ə θ iː d z	wikipron-eng	106281	IPA	unreviewed	unspecified	-
+zadok	Z AA1 D AH0 K	cmudict	134285	ARPAbet	unreviewed	unspecified	zadok
+zadok	ˈzɑdək	ipa-dict-en	125102	IPA	unreviewed	unspecified	-
+zakat	z ə k ɑ t	wikipron-eng	106363	IPA	unreviewed	unspecified	-
+zappala	Z AA0 P AA1 L AH0	cmudict	134430	ARPAbet	unreviewed	unspecified	zappala
+zappala	zɑˈpɑɫə	ipa-dict-en	125242	IPA	unreviewed	unspecified	-
+zieg	Z IY1 G	cmudict	134770	ARPAbet	unreviewed	unspecified	zieg
+zieg	ˈziɡ	ipa-dict-en	125554	IPA	unreviewed	unspecified	-
+ziemian	Z IY1 M IY0 AH0 N	cmudict	134787	ARPAbet	unreviewed	unspecified	ziemian
+ziemian	ˈzimiən	ipa-dict-en	125571	IPA	unreviewed	unspecified	-
+zoloft	Z AA1 L AA0 F T	cmudict	134977	ARPAbet	unreviewed	unspecified	zoloft
+zoloft	Z OW1 L AA0 F T	cmudict	134978	ARPAbet	unreviewed	unspecified	zoloft(2)
+zoloft	ˈzɑɫɑft/, /ˈzoʊɫɑft	ipa-dict-en	125753	IPA	unreviewed	unspecified	-
