@@ -1,0 +1,5289 @@
+{
+  "schema": 1,
+  "kind": "phoneme-reference-not-speech-replacement",
+  "review": "ALL locally unreviewed; no voice/device/fluent acceptance",
+  "case_policy": "exact stored spelling; no case folding, mark removal or transliteration",
+  "names": "sources include names, but no complete name tagging or coverage claim",
+  "corpus": {
+    "version": "2026-12-22",
+    "versionCode": 20261222,
+    "package": "com.srqstudio.reshupdfreader",
+    "layout": "v<version>/<Language>/<bucket>.tsv"
+  },
+  "sources": {
+    "cmudict": {
+      "alphabet": "ARPAbet",
+      "license": "CMU-permissive",
+      "citation": "Carnegie Mellon University, CMU Pronouncing Dictionary"
+    },
+    "google-hi-ur": {
+      "alphabet": "Google-hi_ur-phones",
+      "license": "Apache-2.0",
+      "citation": "Google LLC, language-resources hi_ur_pron.tsv"
+    },
+    "punjabi-cv": {
+      "alphabet": "Epitran-IPA-phones",
+      "license": "CC-BY-4.0-conservative",
+      "citation": "Ahn and Chodroff, VoxCommunis 2022; MFA Punjabi CV v2.0.0"
+    },
+    "zuhri-urdu": {
+      "alphabet": "IPA",
+      "license": "Apache-2.0",
+      "citation": "Humair Munir, URDU G2P (Zuhri) v1.0, 2025"
+    },
+    "wikipron-eng": {
+      "alphabet": "IPA",
+      "license": "CC-BY-SA-3.0",
+      "share_alike": true,
+      "citation": "WikiPron (CUNY-CL), English US broad, Wiktionary data"
+    },
+    "wikipron-hin": {
+      "alphabet": "IPA",
+      "license": "CC-BY-SA-3.0",
+      "share_alike": true,
+      "citation": "WikiPron (CUNY-CL), Hindi Deva broad, Wiktionary data"
+    },
+    "wikipron-urd": {
+      "alphabet": "IPA",
+      "license": "CC-BY-SA-3.0",
+      "share_alike": true,
+      "citation": "WikiPron (CUNY-CL), Urdu Arab broad, Wiktionary data"
+    },
+    "librispeech": {
+      "alphabet": "ARPAbet",
+      "license": "CC-BY-4.0",
+      "citation": "LibriSpeech lexicon (OpenSLR SLR11/SLR12)"
+    },
+    "ipa-dict-en": {
+      "alphabet": "IPA",
+      "license": "MIT-data-from-CMUdict",
+      "citation": "ipa-dict (open-dict-data), en_US, derived from CMUdict"
+    }
+  },
+  "upstream_files": {
+    "cmudict": {
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "bytes": 3618488
+    },
+    "google-hi-ur": {
+      "url": "https://raw.githubusercontent.com/google/language-resources/a90601024f07ab7e96c911243324e0adeb16da96/hi_ur/hi_ur_pron.tsv",
+      "sha256": "1fa4224203b83fb9a1ab70c0cdb9eae92808c24279ccdd539cfafad4d7bb621d",
+      "bytes": 36014
+    },
+    "punjabi-cv": {
+      "url": "https://raw.githubusercontent.com/MontrealCorpusTools/mfa-models/d6eff86a42c6a90b641e17dfdf7a16555b934483/dictionary/punjabi/cv/v2.0.0/punjabi_cv.dict",
+      "sha256": "308c56e07796d7e5177865fad301c1f3aff3c5e477762a9e08a7025c02c0c917",
+      "bytes": 95913
+    },
+    "zuhri-urdu": {
+      "url": "https://huggingface.co/datasets/humairmunirawn/UrduG2P/resolve/c51a56745251240f63be916a577b5edcf6204caf/advnc_output-28k.csv",
+      "sha256": "9e50cf6170dff3bc1bb4adf4882af8ef2bfe437768de9fc6d0780cc21a7068f2",
+      "bytes": 943554
+    },
+    "wikipron-eng": {
+      "url": "https://raw.githubusercontent.com/CUNY-CL/wikipron/d282e848a211ea31cfd730f0ced8bc8cdab9e83d/data/scrape/tsv/eng_latn_us_broad.tsv",
+      "sha256": "f304b8f0565466e8abfe4c04a30d99421e1590d2aa17c4a08ebfa5942c587e75",
+      "bytes": 2875614
+    },
+    "wikipron-hin": {
+      "url": "https://raw.githubusercontent.com/CUNY-CL/wikipron/d282e848a211ea31cfd730f0ced8bc8cdab9e83d/data/scrape/tsv/hin_deva_broad.tsv",
+      "sha256": "7f154171876cfe807196b96d788a053d589d802fe62e992618030859fb50f03c",
+      "bytes": 1365051
+    },
+    "wikipron-urd": {
+      "url": "https://raw.githubusercontent.com/CUNY-CL/wikipron/d282e848a211ea31cfd730f0ced8bc8cdab9e83d/data/scrape/tsv/urd_arab_broad.tsv",
+      "sha256": "5530b71670423fc810e245680a9077ca3c72c79de0cdf6d2df21bbec5130d1e5",
+      "bytes": 217483
+    },
+    "librispeech": {
+      "url": "https://www.openslr.org/resources/11/librispeech-lexicon.txt",
+      "sha256": "d722bc29908cd338ae738edd70f61826a6fca29aaa704a9493f0006773f79d71",
+      "bytes": 5627653
+    },
+    "ipa-dict-en": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+      "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "bytes": 3180267
+    }
+  },
+  "languages": {
+    "English": {
+      "records": 574528,
+      "distinct_words": 377309,
+      "distinct_words_casefolded": 293157,
+      "by_source": {
+        "cmudict": 135164,
+        "wikipron-eng": 106930,
+        "librispeech": 206507,
+        "ipa-dict-en": 125927
+      }
+    },
+    "Hindi": {
+      "records": 33904,
+      "distinct_words": 30642,
+      "distinct_words_casefolded": 30642,
+      "by_source": {
+        "google-hi-ur": 847,
+        "wikipron-hin": 33057
+      }
+    },
+    "Punjabi": {
+      "records": 3230,
+      "distinct_words": 3230,
+      "distinct_words_casefolded": 3230,
+      "by_source": {
+        "punjabi-cv": 3230
+      }
+    },
+    "Urdu": {
+      "records": 22946,
+      "distinct_words": 19809,
+      "distinct_words_casefolded": 19809,
+      "by_source": {
+        "google-hi-ur": 844,
+        "zuhri-urdu": 14394,
+        "wikipron-urd": 7708
+      }
+    }
+  },
+  "rejected": {
+    "cmudict:exact-duplicate": 2,
+    "google-hi-ur:exact-duplicate": 3,
+    "punjabi-cv:nonlexical-token": 1,
+    "zuhri-urdu:exact-duplicate": 1928,
+    "zuhri-urdu:upstream-invalid": 1,
+    "wikipron-eng:garbage": 1,
+    "wikipron-urd:garbage": 1,
+    "librispeech:exact-duplicate": 1
+  },
+  "shards": {
+    "v2026-12-22/English/00.tsv": {
+      "sha256": "17c312791799b0a13db90c4c81d0621c21d3686ace652f1eff368fe6d6318f5d",
+      "bytes": 177390,
+      "records": 2326
+    },
+    "v2026-12-22/English/01.tsv": {
+      "sha256": "1da40b887fe7c1e2987187704a7b66775b4ea955052f5673fa07cf8704f6a22f",
+      "bytes": 179428,
+      "records": 2340
+    },
+    "v2026-12-22/English/02.tsv": {
+      "sha256": "d70cb26998ea834896c8ee1cd0231ccc93aec560e04a8f7dc138b09318cd67f4",
+      "bytes": 163832,
+      "records": 2146
+    },
+    "v2026-12-22/English/03.tsv": {
+      "sha256": "015736d6e16d9fa8585cb0d79f0a9dc0da8dc16abddac3118011b737eb08fd6c",
+      "bytes": 162817,
+      "records": 2126
+    },
+    "v2026-12-22/English/04.tsv": {
+      "sha256": "21c29af5cb14c8667ab00e3cec6431c49c8ac44bd6a376a078d951e157523745",
+      "bytes": 175210,
+      "records": 2289
+    },
+    "v2026-12-22/English/05.tsv": {
+      "sha256": "31e4b3c6573274de9cb00c9724ce0e3f70f7a143d937c9ad2ec5230b032b70e4",
+      "bytes": 169188,
+      "records": 2210
+    },
+    "v2026-12-22/English/06.tsv": {
+      "sha256": "2b36081965f833a088b8432f1c369bb03b5e9540910444f1f3eaf4a944d90f58",
+      "bytes": 181117,
+      "records": 2373
+    },
+    "v2026-12-22/English/07.tsv": {
+      "sha256": "5bcf4ce9b71ca9881578af0637f00c607360558c9ff4ddb5a107a04220cc02e1",
+      "bytes": 171310,
+      "records": 2239
+    },
+    "v2026-12-22/English/08.tsv": {
+      "sha256": "c58a45ca240823b534a545ffc20630ee27fe1cef1ccdba89733a1b8c84896cc2",
+      "bytes": 172727,
+      "records": 2255
+    },
+    "v2026-12-22/English/09.tsv": {
+      "sha256": "0961baa43abda2a910882347470f43b77d9fd77417c1a3248e01bc59db57eb42",
+      "bytes": 162475,
+      "records": 2133
+    },
+    "v2026-12-22/English/0a.tsv": {
+      "sha256": "8f397b20426ec5a4adea8356af69d83db9e66117cbc35f003ec3fc0cbee576e2",
+      "bytes": 176174,
+      "records": 2288
+    },
+    "v2026-12-22/English/0b.tsv": {
+      "sha256": "a896a7c39e31230fdbff69f88fb3b82e9c481e3ff1922c3c7dfc914cd4aea581",
+      "bytes": 183259,
+      "records": 2398
+    },
+    "v2026-12-22/English/0c.tsv": {
+      "sha256": "8fbada51982c4e78d99a78b6c416aca1f24b3ca8989d727856a71eb60495d203",
+      "bytes": 174774,
+      "records": 2291
+    },
+    "v2026-12-22/English/0d.tsv": {
+      "sha256": "63dc1b468573196c562b9e876f6fb07d910df3f21ee9a397cf7ccb83ea2d1f9f",
+      "bytes": 168427,
+      "records": 2187
+    },
+    "v2026-12-22/English/0e.tsv": {
+      "sha256": "70d9b39b0f18577805505341b8033171db05aeef2b3bc43e1e3e67db15f55d2b",
+      "bytes": 175732,
+      "records": 2297
+    },
+    "v2026-12-22/English/0f.tsv": {
+      "sha256": "dd96869648c830627e3ff5653b136164e311be293acf6c4696e73a22856a13cf",
+      "bytes": 179414,
+      "records": 2351
+    },
+    "v2026-12-22/English/10.tsv": {
+      "sha256": "bea0de451d9718204308198ed6a9089a945d052b0960cb4a752479440bf7be71",
+      "bytes": 174184,
+      "records": 2272
+    },
+    "v2026-12-22/English/11.tsv": {
+      "sha256": "d327af0c03ff20fcbffcc297a55aabbab2730883fac3c0832dd46aaea93a7c70",
+      "bytes": 173839,
+      "records": 2287
+    },
+    "v2026-12-22/English/12.tsv": {
+      "sha256": "85aa212c89d78fc0acc128f2fc9099221830a27c34b37d35685e40e49328ee84",
+      "bytes": 165488,
+      "records": 2163
+    },
+    "v2026-12-22/English/13.tsv": {
+      "sha256": "274defad885cb59bba7ce086ae4223bf20ce52f1d0580fbd0eaedd2e21cc9769",
+      "bytes": 163958,
+      "records": 2157
+    },
+    "v2026-12-22/English/14.tsv": {
+      "sha256": "9965bed6c2dd0aa8eef040c8f8610c364b38326b8c283954aacede3487ec1ac8",
+      "bytes": 168100,
+      "records": 2181
+    },
+    "v2026-12-22/English/15.tsv": {
+      "sha256": "2178a546e19f0fe994a6784089e15089cf6977d78e411c5b85882d508486d12e",
+      "bytes": 169572,
+      "records": 2226
+    },
+    "v2026-12-22/English/16.tsv": {
+      "sha256": "8dbdf578977e74d3115d2589866d0ef33868e1f4df19879970fbc7ff21913093",
+      "bytes": 173629,
+      "records": 2273
+    },
+    "v2026-12-22/English/17.tsv": {
+      "sha256": "231260bf13dd6f60d685fbbddf3f9ae17299243527b0174c396eb73d863539b9",
+      "bytes": 168269,
+      "records": 2201
+    },
+    "v2026-12-22/English/18.tsv": {
+      "sha256": "95f5bce19e1523d968750092cf8128895eca34d6beed9ee82150d89022f749b1",
+      "bytes": 167153,
+      "records": 2178
+    },
+    "v2026-12-22/English/19.tsv": {
+      "sha256": "c17522d23453c5765835f3b76931aa0042b117448ab3ec2c3cfb7cbdd17192cd",
+      "bytes": 170731,
+      "records": 2235
+    },
+    "v2026-12-22/English/1a.tsv": {
+      "sha256": "ef7e9c1093626f09e44877fc03f3773aebfcaaf22ab5e19785a9d574eacf395e",
+      "bytes": 176025,
+      "records": 2298
+    },
+    "v2026-12-22/English/1b.tsv": {
+      "sha256": "4c77c8d50e748e2b736575619040db02c0183efeed7123a8c2540ebefae91ce4",
+      "bytes": 183533,
+      "records": 2414
+    },
+    "v2026-12-22/English/1c.tsv": {
+      "sha256": "bab0f8b0e5203b5102fe828caca1ecf9796ffff7aa056215d750bba5475a3b84",
+      "bytes": 170829,
+      "records": 2245
+    },
+    "v2026-12-22/English/1d.tsv": {
+      "sha256": "5fd8a1dcb6af2d316d6dfa19306fbf64102a5502818419385610f5319d2bdbeb",
+      "bytes": 173694,
+      "records": 2267
+    },
+    "v2026-12-22/English/1e.tsv": {
+      "sha256": "43154310c8b54f50d7006d5c11e805bb01309e30bc15dc94d7e1c35c30af1198",
+      "bytes": 166920,
+      "records": 2182
+    },
+    "v2026-12-22/English/1f.tsv": {
+      "sha256": "a58fba2bf0a1b119748a020874f9cd6f13e2867fd49481da1f62f09c7eafb4e0",
+      "bytes": 166441,
+      "records": 2178
+    },
+    "v2026-12-22/English/20.tsv": {
+      "sha256": "e2808899653f1b04d92e7a47d501b8c14c57b43de94bb8d7c7c6a35fa1024cf1",
+      "bytes": 173534,
+      "records": 2259
+    },
+    "v2026-12-22/English/21.tsv": {
+      "sha256": "76c436a5400ac34649b88c6e0689d7965147a20337e111336a4b19e8f3cb2de2",
+      "bytes": 166779,
+      "records": 2178
+    },
+    "v2026-12-22/English/22.tsv": {
+      "sha256": "2926d607a7faa5bcfab1f929236853b701f8e9a1759a6f6f85cafb7f04b4b7ac",
+      "bytes": 164488,
+      "records": 2134
+    },
+    "v2026-12-22/English/23.tsv": {
+      "sha256": "12a41ee05849892ae6ab5d035f891b6e50b508828869da867bb578c97d9c0dbb",
+      "bytes": 174870,
+      "records": 2284
+    },
+    "v2026-12-22/English/24.tsv": {
+      "sha256": "e9b57b705d4cc60d3f725991e69ddaea36660e8ab3b2176d286f866a87b571ee",
+      "bytes": 172167,
+      "records": 2254
+    },
+    "v2026-12-22/English/25.tsv": {
+      "sha256": "661f2a848684dd3403f9f9e7bb742c4f5de735781e6f8549f9e8f5a6a294d3a0",
+      "bytes": 172481,
+      "records": 2245
+    },
+    "v2026-12-22/English/26.tsv": {
+      "sha256": "09126b5751fa7eb89d5682a5bce0d51cdaaaeb0529d807a26d5eb99fbafb61fb",
+      "bytes": 170370,
+      "records": 2243
+    },
+    "v2026-12-22/English/27.tsv": {
+      "sha256": "d2f57e025e5ac8164fc752dfb7be4efd4601f9578c494d08937daa490686443d",
+      "bytes": 168059,
+      "records": 2191
+    },
+    "v2026-12-22/English/28.tsv": {
+      "sha256": "c9eb6667f2091b81f331ced93bf75d64ffaabe042793b49e386a190d07da5e7e",
+      "bytes": 173890,
+      "records": 2265
+    },
+    "v2026-12-22/English/29.tsv": {
+      "sha256": "dd9988ed686b9cfea84bd9f78852f5683a95c72710a4d0943428667e74a7d09c",
+      "bytes": 180813,
+      "records": 2364
+    },
+    "v2026-12-22/English/2a.tsv": {
+      "sha256": "bcf514ed4b258780ab2cf63a7291e6f73d5c0ae6866f498b862b9c6ad669201a",
+      "bytes": 169931,
+      "records": 2219
+    },
+    "v2026-12-22/English/2b.tsv": {
+      "sha256": "58320474191b7ffe957b1dd71b657a809bd6e8b20ffc845d4f813c93a512852e",
+      "bytes": 183599,
+      "records": 2386
+    },
+    "v2026-12-22/English/2c.tsv": {
+      "sha256": "cb882a1ee5feb50f1f3f7cb0ccff3b5afbfdda68a96e67eec61c57743efdc6b9",
+      "bytes": 171494,
+      "records": 2247
+    },
+    "v2026-12-22/English/2d.tsv": {
+      "sha256": "924d1bb623daaaf6782296570652347e864d9b97d9e3daaea7c58a4856120416",
+      "bytes": 173003,
+      "records": 2269
+    },
+    "v2026-12-22/English/2e.tsv": {
+      "sha256": "3b46c31eeff456070fe0f7fe8338a91e143bb7a045b41fc8af24c5a0e54327d2",
+      "bytes": 172907,
+      "records": 2278
+    },
+    "v2026-12-22/English/2f.tsv": {
+      "sha256": "bb9f9fb227b07bc51334fa8eea59d1f4b9962f7fcc589d73e065b1daa4186b59",
+      "bytes": 163660,
+      "records": 2125
+    },
+    "v2026-12-22/English/30.tsv": {
+      "sha256": "857045f43c74548a389dcd06140dfc9f0cf73c193d663bcbc5a1762ee96f8507",
+      "bytes": 174585,
+      "records": 2283
+    },
+    "v2026-12-22/English/31.tsv": {
+      "sha256": "9274c720718e011ca8dd732e2e91d4f94ecd42a6eea527921dce2c6ad6a9dd00",
+      "bytes": 178398,
+      "records": 2338
+    },
+    "v2026-12-22/English/32.tsv": {
+      "sha256": "4f5f1d8431ccf87f1f43b42762495b86bee9ad236b79249a70fce26391ccc722",
+      "bytes": 174401,
+      "records": 2289
+    },
+    "v2026-12-22/English/33.tsv": {
+      "sha256": "f8e24b544d30256906db1d24dd485bb339cc3307edd25da1c22d5824842d58a4",
+      "bytes": 168409,
+      "records": 2204
+    },
+    "v2026-12-22/English/34.tsv": {
+      "sha256": "17182441b35c80d59d6455de2eba89eee0f8830ed9e04f589aa518da04530177",
+      "bytes": 169763,
+      "records": 2216
+    },
+    "v2026-12-22/English/35.tsv": {
+      "sha256": "8290289f4462337053d3fb2797005e586681125b9e4557e93ff555189c25152b",
+      "bytes": 174939,
+      "records": 2304
+    },
+    "v2026-12-22/English/36.tsv": {
+      "sha256": "6004ce8491a095ff32b44e710d264f7bbde77c7e19622eb384479a97f8753419",
+      "bytes": 171991,
+      "records": 2247
+    },
+    "v2026-12-22/English/37.tsv": {
+      "sha256": "bcf7463c3ba2d4d458d1796f062d9e9d3c3a7a35df19ddfb1d2ae03cb38ba8a5",
+      "bytes": 174260,
+      "records": 2270
+    },
+    "v2026-12-22/English/38.tsv": {
+      "sha256": "6b3194396ef226c7f74dc54478e5b4e0944b7c99934beb05248d54ebec809e5e",
+      "bytes": 169666,
+      "records": 2218
+    },
+    "v2026-12-22/English/39.tsv": {
+      "sha256": "2aa900662f50929fd5477697a8eba46d002ea1138a66083ff1ddb41dab0ca45f",
+      "bytes": 174810,
+      "records": 2294
+    },
+    "v2026-12-22/English/3a.tsv": {
+      "sha256": "ef8c64614fc59a2b73ca7f0e970be359413c6c8fd88a099469a9d27082c6f860",
+      "bytes": 177859,
+      "records": 2328
+    },
+    "v2026-12-22/English/3b.tsv": {
+      "sha256": "c876c53ba0f183b683789db55ea0518b53ca2946344761746ef4767652cade4d",
+      "bytes": 182251,
+      "records": 2377
+    },
+    "v2026-12-22/English/3c.tsv": {
+      "sha256": "a7fa75e2a57e106bef54cf998d507897d15fa58a11a8c153cdaa848a3f2511b7",
+      "bytes": 176742,
+      "records": 2307
+    },
+    "v2026-12-22/English/3d.tsv": {
+      "sha256": "54dce89702ffb7e0cbd66b42986608484e8a3e4aab971499d906e25b9f1c7ae6",
+      "bytes": 165939,
+      "records": 2171
+    },
+    "v2026-12-22/English/3e.tsv": {
+      "sha256": "d92b10cc7f8c75fca8953b1a4025e26e3539d997abfb6cfb491cb30b60ad2710",
+      "bytes": 177332,
+      "records": 2324
+    },
+    "v2026-12-22/English/3f.tsv": {
+      "sha256": "3c751c09a36dc79d2faecc84aa9bf60c015d5e3a6dc2776c2adeb6365d4f0f0a",
+      "bytes": 174898,
+      "records": 2285
+    },
+    "v2026-12-22/English/40.tsv": {
+      "sha256": "cc1e7bbddc6052c92acc10fa1478924b239c3175d77c5921e57befc2160493fc",
+      "bytes": 169244,
+      "records": 2208
+    },
+    "v2026-12-22/English/41.tsv": {
+      "sha256": "566408d443a90586cca900b1fb7c95904773d36b3f5019d6952352d1ae8c5309",
+      "bytes": 177172,
+      "records": 2315
+    },
+    "v2026-12-22/English/42.tsv": {
+      "sha256": "10ccc71ee284851deb2e17de31d18e807afd325df39bee9de3c463484e091c2e",
+      "bytes": 171744,
+      "records": 2244
+    },
+    "v2026-12-22/English/43.tsv": {
+      "sha256": "b0fc8a3dfa0b9072b954b6a4b859ca8409365704586c0c6715dc22bfbae8d3a4",
+      "bytes": 176894,
+      "records": 2298
+    },
+    "v2026-12-22/English/44.tsv": {
+      "sha256": "b21a6c7c863ed2bab78d8d105c6292110ccf2a178202135534cf93f5dbe2ed7a",
+      "bytes": 173614,
+      "records": 2278
+    },
+    "v2026-12-22/English/45.tsv": {
+      "sha256": "7eaf6b274762be697b28389794599d1208006f7da7b34181ba6fddf129e5bac8",
+      "bytes": 166322,
+      "records": 2171
+    },
+    "v2026-12-22/English/46.tsv": {
+      "sha256": "134032a6a21a97ee6252d45ac7fb6e8eed3b8b020abfd43412a0f5c5fbeb191e",
+      "bytes": 172688,
+      "records": 2248
+    },
+    "v2026-12-22/English/47.tsv": {
+      "sha256": "3fe4bef69410f73fe7e875f499defac1f3827e2d13b50f6a4bac8a304b1483c5",
+      "bytes": 164530,
+      "records": 2143
+    },
+    "v2026-12-22/English/48.tsv": {
+      "sha256": "3eaeec693645f177412f6554e6cf2c85cbfc3fb4ce6145de626846d9f6721341",
+      "bytes": 177722,
+      "records": 2319
+    },
+    "v2026-12-22/English/49.tsv": {
+      "sha256": "51d281596ee1b211b6159e34b450d4d86aa7c4a76fc2f097b0a01786c2818c02",
+      "bytes": 167240,
+      "records": 2186
+    },
+    "v2026-12-22/English/4a.tsv": {
+      "sha256": "efc7e8afcf5f7bd78569e98df58bae33e3a394d0f95742c52b179690c1a524e1",
+      "bytes": 167085,
+      "records": 2194
+    },
+    "v2026-12-22/English/4b.tsv": {
+      "sha256": "787b1c9e67d9f963b0827ee45de434d5b337a7d3e275a4be883f8f47111b63e7",
+      "bytes": 172422,
+      "records": 2256
+    },
+    "v2026-12-22/English/4c.tsv": {
+      "sha256": "0b3d915d48d97359547f6fda295984bd06cb477945cc2bdbc9d87a912acb72be",
+      "bytes": 168086,
+      "records": 2201
+    },
+    "v2026-12-22/English/4d.tsv": {
+      "sha256": "09903162b739f5e4865dba358c4166873a508dc9c64a56b70dadccbbfda56269",
+      "bytes": 180272,
+      "records": 2357
+    },
+    "v2026-12-22/English/4e.tsv": {
+      "sha256": "6b9fcf4cfb2339e4cd6f623bec42012949b1c29fc6f8278e158f3b36828777d3",
+      "bytes": 156302,
+      "records": 2055
+    },
+    "v2026-12-22/English/4f.tsv": {
+      "sha256": "59f6a578593182816e74c83ef7fd8d11c63bcdfb61e3ca24c16c84aaddcc500d",
+      "bytes": 167406,
+      "records": 2181
+    },
+    "v2026-12-22/English/50.tsv": {
+      "sha256": "6e388e7ad69da12657d30178ba5b2385ab9b2e1a19ed10620a7506af277a0181",
+      "bytes": 174538,
+      "records": 2287
+    },
+    "v2026-12-22/English/51.tsv": {
+      "sha256": "bec6aa0eb514be0f5268f8fc236df7258d7488c366b7f2982a8cc06eeba7009e",
+      "bytes": 169662,
+      "records": 2200
+    },
+    "v2026-12-22/English/52.tsv": {
+      "sha256": "cd33c2034dda3f9923eb0c338539aa94645ef94edcb9b3484a34bdf3317ee3de",
+      "bytes": 165896,
+      "records": 2173
+    },
+    "v2026-12-22/English/53.tsv": {
+      "sha256": "b6d5c30fdc5a7d9925c31e47f886625a8c84662ae4c7468c1313b0a4f9d907e0",
+      "bytes": 173860,
+      "records": 2266
+    },
+    "v2026-12-22/English/54.tsv": {
+      "sha256": "66b716715aa9472d5e06fcfd378c34eaf4603566d9607c3271ef45a096acf9df",
+      "bytes": 174171,
+      "records": 2269
+    },
+    "v2026-12-22/English/55.tsv": {
+      "sha256": "7b12272de135a5fd808189d52e7b84aa89abe4a618e7846f9ba5e0d675c9d062",
+      "bytes": 171568,
+      "records": 2257
+    },
+    "v2026-12-22/English/56.tsv": {
+      "sha256": "2ea2fef1192d052ac298fef9879035ceeef9db00d03e2616f8ec04de3b281fb0",
+      "bytes": 168493,
+      "records": 2204
+    },
+    "v2026-12-22/English/57.tsv": {
+      "sha256": "55cd3ed632cfb34ab86fbd2db11185839ac33d4a0fa327ac2e15d7c319afeb26",
+      "bytes": 173201,
+      "records": 2263
+    },
+    "v2026-12-22/English/58.tsv": {
+      "sha256": "53449251572a27366392c156b71b3df930486577703c840a1c77b60f47a24656",
+      "bytes": 165945,
+      "records": 2169
+    },
+    "v2026-12-22/English/59.tsv": {
+      "sha256": "b7f644b775a0c1f4cf213a0b0e9d3e90fa50219859569381bb324245e5f5dde7",
+      "bytes": 171650,
+      "records": 2242
+    },
+    "v2026-12-22/English/5a.tsv": {
+      "sha256": "1871515ac6103758611a0d2e260b377b1ebf9eba155fcfaea173bc9a3b898b8d",
+      "bytes": 174028,
+      "records": 2268
+    },
+    "v2026-12-22/English/5b.tsv": {
+      "sha256": "87b83240aa47ab1876cbcf975cd2db5c3f179a64e94be52d97e25bc76301a39d",
+      "bytes": 174544,
+      "records": 2265
+    },
+    "v2026-12-22/English/5c.tsv": {
+      "sha256": "9980d0cc192b238727186b02cb086f841b68ab6143a2ca13fb9a5b4c69335531",
+      "bytes": 159382,
+      "records": 2091
+    },
+    "v2026-12-22/English/5d.tsv": {
+      "sha256": "2f0d62e8d86c0493f19ef40db7c162f66a8a177dbbc1bd46a9a2268ede839601",
+      "bytes": 172689,
+      "records": 2267
+    },
+    "v2026-12-22/English/5e.tsv": {
+      "sha256": "8e5aed75bedb8133987482f90f80145a13c7cab00ccee9cb7b6bfce340a7019d",
+      "bytes": 170304,
+      "records": 2238
+    },
+    "v2026-12-22/English/5f.tsv": {
+      "sha256": "71f6071f0751a716d38138a4b9f4c0b8d5813f9c40aa5ed0119994fd88b09bcf",
+      "bytes": 163521,
+      "records": 2143
+    },
+    "v2026-12-22/English/60.tsv": {
+      "sha256": "0de2cd4aa8ed97c0d0f8e53a00df4093962a2e8de2488ed0a566bedaacb2eabf",
+      "bytes": 172647,
+      "records": 2253
+    },
+    "v2026-12-22/English/61.tsv": {
+      "sha256": "399daf49ffbd61f32e7ef98796850e2a7e997cd50fd28d55cfe66335ebfe8d9e",
+      "bytes": 172904,
+      "records": 2266
+    },
+    "v2026-12-22/English/62.tsv": {
+      "sha256": "f48bdd74f8f407026fe7224f00a58abfe4c9ddab692cf19ddbb104da164b9873",
+      "bytes": 175312,
+      "records": 2285
+    },
+    "v2026-12-22/English/63.tsv": {
+      "sha256": "7818898688dba8960b38d3ca1776b32da9c0602195975168768178675a955061",
+      "bytes": 176859,
+      "records": 2322
+    },
+    "v2026-12-22/English/64.tsv": {
+      "sha256": "5125d27ec28bc3e4272dacea737d3c92b60f71aa7ec85eb0f46d07053e1a5da5",
+      "bytes": 162736,
+      "records": 2134
+    },
+    "v2026-12-22/English/65.tsv": {
+      "sha256": "919569dfab7667f79e55fbc6b4dbd301d5b9605184be582fed429dd075a8524f",
+      "bytes": 166247,
+      "records": 2165
+    },
+    "v2026-12-22/English/66.tsv": {
+      "sha256": "f763000edb3b89550613306b2459f0954eecb127db2e0bf32974cc96be0630b6",
+      "bytes": 171786,
+      "records": 2251
+    },
+    "v2026-12-22/English/67.tsv": {
+      "sha256": "9d487ff0b76c16fce244852e1575d5531b7af48ada0f6bb374af4b13b498297c",
+      "bytes": 176493,
+      "records": 2312
+    },
+    "v2026-12-22/English/68.tsv": {
+      "sha256": "4ca2515b80ed3e1ccc84f1916ab83935716d7c4f3d2bea8ddda6916fb88addd0",
+      "bytes": 175205,
+      "records": 2279
+    },
+    "v2026-12-22/English/69.tsv": {
+      "sha256": "4e6c1903be55b50378282015ae3f46b773791eb7b26f09aec4daede7dee83d98",
+      "bytes": 166896,
+      "records": 2200
+    },
+    "v2026-12-22/English/6a.tsv": {
+      "sha256": "6136dbf263c842c19a099d69b1421c22f157d6eb3299762d54db6a75e89ef6b5",
+      "bytes": 175287,
+      "records": 2290
+    },
+    "v2026-12-22/English/6b.tsv": {
+      "sha256": "13bd5ac7bea5c55d19fe22c6f1ab849aa8880c9379ff3f0b9659614c5d296581",
+      "bytes": 165214,
+      "records": 2165
+    },
+    "v2026-12-22/English/6c.tsv": {
+      "sha256": "ab7008e068540202915f83de8ae7663bd97c1b2cc9d975d65391fb0f69d24bf0",
+      "bytes": 173169,
+      "records": 2264
+    },
+    "v2026-12-22/English/6d.tsv": {
+      "sha256": "f0359f02a32e96f09dda8cabc98daa8fca6acddd4e8338694bc0448e9e74db56",
+      "bytes": 170089,
+      "records": 2228
+    },
+    "v2026-12-22/English/6e.tsv": {
+      "sha256": "d8a46dfa56d549a7e492ff1bbe6ebd9d38d497fdd04c94d3fb7dad9b94bb1886",
+      "bytes": 172558,
+      "records": 2260
+    },
+    "v2026-12-22/English/6f.tsv": {
+      "sha256": "bf443b8a563ebbcb22b304e08ffb0734cceaba5d775f65ed8694d317e4311dd0",
+      "bytes": 177837,
+      "records": 2312
+    },
+    "v2026-12-22/English/70.tsv": {
+      "sha256": "cd5cce5cc0fa37bc174a9b6d9115590f104c6fe84ac814e755c40428eac2e9ad",
+      "bytes": 177741,
+      "records": 2333
+    },
+    "v2026-12-22/English/71.tsv": {
+      "sha256": "11a309693250fa00ca51c52598d66ac1877e469db300b5786c8498a20a1e26a1",
+      "bytes": 176101,
+      "records": 2297
+    },
+    "v2026-12-22/English/72.tsv": {
+      "sha256": "9ea8f19d3cb5c86cf0eca520caa9742c5f783ca29723cd7b18f8b86a97f00ea3",
+      "bytes": 169132,
+      "records": 2214
+    },
+    "v2026-12-22/English/73.tsv": {
+      "sha256": "efaa4750870ca58611fa48a5cce48978e038c4050722aae5ae983bc99db91821",
+      "bytes": 166421,
+      "records": 2171
+    },
+    "v2026-12-22/English/74.tsv": {
+      "sha256": "5e7ba1509008d6955687e6cc32d1e329b8dac8cbfad8811df001bb71533f3020",
+      "bytes": 177330,
+      "records": 2333
+    },
+    "v2026-12-22/English/75.tsv": {
+      "sha256": "c6c98a583d8c7a648a3c176ad303b2123ca5927ca2b45b2edf4b45c0d4f33935",
+      "bytes": 171508,
+      "records": 2252
+    },
+    "v2026-12-22/English/76.tsv": {
+      "sha256": "2d2bf14962b48c0ed6632f86bf33c083023bcffa1a7ad1142035ac4ed2989a4c",
+      "bytes": 167339,
+      "records": 2187
+    },
+    "v2026-12-22/English/77.tsv": {
+      "sha256": "e979184f6efab61ed958155987077c9db974263a6a3fb363a35a48eb5661e05b",
+      "bytes": 166665,
+      "records": 2190
+    },
+    "v2026-12-22/English/78.tsv": {
+      "sha256": "841a224454104ce69eb407798bf569df2e45afdf79aa531e17de25b018d01ff0",
+      "bytes": 172384,
+      "records": 2253
+    },
+    "v2026-12-22/English/79.tsv": {
+      "sha256": "c36d40a00bece62b36071206fde94f726bee9b4c406c6b5eb60ee3095689352f",
+      "bytes": 167781,
+      "records": 2196
+    },
+    "v2026-12-22/English/7a.tsv": {
+      "sha256": "1b0307c2221d07ad756a4c54614b3e9495255b497eee2641bc4d763994d15eeb",
+      "bytes": 173808,
+      "records": 2258
+    },
+    "v2026-12-22/English/7b.tsv": {
+      "sha256": "f0771de262029cd552e2c262f2bf1f11266708020269098ccfe9299e85cbb165",
+      "bytes": 166692,
+      "records": 2187
+    },
+    "v2026-12-22/English/7c.tsv": {
+      "sha256": "fae4034d33f1c26283e6833cbc845d46f2d154a30c4ec88d80a7e5a9d6a1cdd1",
+      "bytes": 180717,
+      "records": 2363
+    },
+    "v2026-12-22/English/7d.tsv": {
+      "sha256": "6fd2804a3b58ad7429ca2efa7e31d86743030112b5af7313bfe530c449020967",
+      "bytes": 175245,
+      "records": 2302
+    },
+    "v2026-12-22/English/7e.tsv": {
+      "sha256": "f317ff4d046fb3ffb54ef75960c2381971d36f8d4da0ed155f34654763a3769e",
+      "bytes": 168927,
+      "records": 2205
+    },
+    "v2026-12-22/English/7f.tsv": {
+      "sha256": "fafb603e7fcde5f407ea3cd09ddababde42f859b85a9f8214a1cd53f1c167176",
+      "bytes": 163313,
+      "records": 2145
+    },
+    "v2026-12-22/English/80.tsv": {
+      "sha256": "daaaf58945f4efd35f47294baf2c89bdeed86d5668e706d52b8d3cd8e2198b69",
+      "bytes": 180973,
+      "records": 2362
+    },
+    "v2026-12-22/English/81.tsv": {
+      "sha256": "f165014ace260adc0bde73e2b352d806139e26456c8f9e1203b3582643559b83",
+      "bytes": 175631,
+      "records": 2308
+    },
+    "v2026-12-22/English/82.tsv": {
+      "sha256": "65aa32c2c87c27fbba5183f2f6f4fe792a9b25725cff902b260327d8ac21e38a",
+      "bytes": 176295,
+      "records": 2314
+    },
+    "v2026-12-22/English/83.tsv": {
+      "sha256": "b51d8de11148c06bd3d4752d7857baac5602a15e89a68377420abfdc1f6dbbce",
+      "bytes": 175897,
+      "records": 2297
+    },
+    "v2026-12-22/English/84.tsv": {
+      "sha256": "d9bc7cd9b5eaa7272d1515942e45447ba436be87ff1215af7f902327d5054e04",
+      "bytes": 161533,
+      "records": 2116
+    },
+    "v2026-12-22/English/85.tsv": {
+      "sha256": "970d501e67cff4c27d7a8ff29ab6c4735c4c4ce1a9cb32e900bab33b0df76084",
+      "bytes": 177761,
+      "records": 2324
+    },
+    "v2026-12-22/English/86.tsv": {
+      "sha256": "64df2ffc9c10250a76ad2d46122fc2beaf483aa959f22acf6cd36f8bfbb8474f",
+      "bytes": 169452,
+      "records": 2217
+    },
+    "v2026-12-22/English/87.tsv": {
+      "sha256": "5411250ec7223dbc91b3b70c3940ac88dbd0674bb471b813bc0f0c0b9aec1a8f",
+      "bytes": 171991,
+      "records": 2254
+    },
+    "v2026-12-22/English/88.tsv": {
+      "sha256": "bd4e0d1f3876ea90ae3b9354ab0945837d02605572e9ddaacc0706ca12ed58b3",
+      "bytes": 163392,
+      "records": 2133
+    },
+    "v2026-12-22/English/89.tsv": {
+      "sha256": "25d51f735a599bbe992250eacde6dc4a3d84ef3e3f4c54df96131294351ec59b",
+      "bytes": 166762,
+      "records": 2182
+    },
+    "v2026-12-22/English/8a.tsv": {
+      "sha256": "836e0f19373b9b017a8678e160ac7275e88d6570bde96bfe164a41800bf7e688",
+      "bytes": 177230,
+      "records": 2328
+    },
+    "v2026-12-22/English/8b.tsv": {
+      "sha256": "b32837be0596e9b79b0a1dc118c57f69b988c875639eef53965f739e9f2a347e",
+      "bytes": 175071,
+      "records": 2287
+    },
+    "v2026-12-22/English/8c.tsv": {
+      "sha256": "019282fa1c7f065f0203838ff5c350cc08c8b4d634a75924cc94d698d3c98d97",
+      "bytes": 172961,
+      "records": 2262
+    },
+    "v2026-12-22/English/8d.tsv": {
+      "sha256": "83e495120c400710adb03fc1395b742bc86a85eda3deff3840e3c45d290f711a",
+      "bytes": 172319,
+      "records": 2245
+    },
+    "v2026-12-22/English/8e.tsv": {
+      "sha256": "d2e1685fb5d38b975982f5a56028f6bebf4424f8eeb87e26921b87252f31b17b",
+      "bytes": 169210,
+      "records": 2211
+    },
+    "v2026-12-22/English/8f.tsv": {
+      "sha256": "1380078696b4b455a2040367e94e6dd1c86375cb57a25da2b0f342523e18bdc1",
+      "bytes": 163495,
+      "records": 2149
+    },
+    "v2026-12-22/English/90.tsv": {
+      "sha256": "a980db39d9bb2eaf92bfeb500b9b1217b9a2a9f1d2bdabe0f40288853f7e4319",
+      "bytes": 169735,
+      "records": 2227
+    },
+    "v2026-12-22/English/91.tsv": {
+      "sha256": "9c8ec3bfce9032ad08766d6c2599694e9b1b22a04db022ceefa0e7ed74114449",
+      "bytes": 165280,
+      "records": 2159
+    },
+    "v2026-12-22/English/92.tsv": {
+      "sha256": "957e895e84ae99faa72f89eacade8ab51179fa1996427ec85142e32914299b58",
+      "bytes": 176056,
+      "records": 2301
+    },
+    "v2026-12-22/English/93.tsv": {
+      "sha256": "90214c31ca7449f8a31615fa9448c842d45df144f79c2f2071027807ce4249eb",
+      "bytes": 174846,
+      "records": 2287
+    },
+    "v2026-12-22/English/94.tsv": {
+      "sha256": "4290e93f44ad37c5630cb0ec99da8473f89d7fc665ab00d0f2c520501849dab1",
+      "bytes": 170125,
+      "records": 2216
+    },
+    "v2026-12-22/English/95.tsv": {
+      "sha256": "ea02344572917cb7d729462dbe57b4b1a55d2f50dc06d3b0db8d6fd9d7d5fae8",
+      "bytes": 172740,
+      "records": 2262
+    },
+    "v2026-12-22/English/96.tsv": {
+      "sha256": "1245ce9a2ded487570b1e994875bf7689e1bf92f95dbda85871b9e952fc7d041",
+      "bytes": 171221,
+      "records": 2237
+    },
+    "v2026-12-22/English/97.tsv": {
+      "sha256": "8d3eb8f7a0305a84fb18ad589ff371d598da831ae1713dd8d81e2e561b26233a",
+      "bytes": 170147,
+      "records": 2231
+    },
+    "v2026-12-22/English/98.tsv": {
+      "sha256": "cab03cbdf96a74c6cfb05bec432d0caf440849398180d7ba645f624433c55472",
+      "bytes": 170060,
+      "records": 2230
+    },
+    "v2026-12-22/English/99.tsv": {
+      "sha256": "2f84cc5aae5c9ad6f5c8f5aab46a63e0104b151125fea8e878b25cc98fbe4f8e",
+      "bytes": 159878,
+      "records": 2099
+    },
+    "v2026-12-22/English/9a.tsv": {
+      "sha256": "af153d38870574354cc9dfc5e288e6bf24383333f7a10cd05ecd66df3b2ff36a",
+      "bytes": 165264,
+      "records": 2179
+    },
+    "v2026-12-22/English/9b.tsv": {
+      "sha256": "4d84b10907e180b6c7739e8590f7fc44b6ef3a081be78265e2bf7c68df9da459",
+      "bytes": 172846,
+      "records": 2262
+    },
+    "v2026-12-22/English/9c.tsv": {
+      "sha256": "38a0da79111e78f472b428c48fd1f834c1ce7aeb078fb7ef609c7a6d7aa6d103",
+      "bytes": 169451,
+      "records": 2205
+    },
+    "v2026-12-22/English/9d.tsv": {
+      "sha256": "bf65adc2192ac235d27bad6590f003fcd4caf78c3241912e57a1be0e2aca57d8",
+      "bytes": 157472,
+      "records": 2067
+    },
+    "v2026-12-22/English/9e.tsv": {
+      "sha256": "efb5c72a5015bcc4174bdd3cb741d3fa365b4f52b92bece0ba23d9ad1a292b9d",
+      "bytes": 173320,
+      "records": 2265
+    },
+    "v2026-12-22/English/9f.tsv": {
+      "sha256": "8fbbb9e8328395b24e409aa1d5dbf707e60ccb9a1de25052d48e7685a5dac912",
+      "bytes": 161545,
+      "records": 2115
+    },
+    "v2026-12-22/English/a0.tsv": {
+      "sha256": "9b57b371aa55e0ec59db5daf0bfa94d289a7b7ffa8c69b1af656fef9118e1572",
+      "bytes": 172117,
+      "records": 2242
+    },
+    "v2026-12-22/English/a1.tsv": {
+      "sha256": "245fc463c899d4075de8a1797ad70e260763acca9bcb744e5a03444e09142661",
+      "bytes": 173104,
+      "records": 2269
+    },
+    "v2026-12-22/English/a2.tsv": {
+      "sha256": "e317d09db08ab2afaf108e986b175319c86310d510095eaee98a25060b1556ea",
+      "bytes": 177206,
+      "records": 2320
+    },
+    "v2026-12-22/English/a3.tsv": {
+      "sha256": "3d4657c56de2d34143df5088b3b2b70038ecd0a9e99fcb12f6e8842e6c90214f",
+      "bytes": 168655,
+      "records": 2202
+    },
+    "v2026-12-22/English/a4.tsv": {
+      "sha256": "3ed581b537db4236626c26ead294a175c05eb8d27ca17e620bbf98c3dcb0f285",
+      "bytes": 170745,
+      "records": 2239
+    },
+    "v2026-12-22/English/a5.tsv": {
+      "sha256": "a9c2d66a5dd0ade952846b40f7d5529f799e79ae295cc90c0d401b641a210775",
+      "bytes": 178523,
+      "records": 2348
+    },
+    "v2026-12-22/English/a6.tsv": {
+      "sha256": "aabcf9233ea9e02ce41fda8a7cc05a1c1edb9effac033af80f92c3f5ba647067",
+      "bytes": 175450,
+      "records": 2304
+    },
+    "v2026-12-22/English/a7.tsv": {
+      "sha256": "c6df69befbfae05541af8d2caf915bb3e375f5f9a82609b268ce7063d18145d2",
+      "bytes": 171611,
+      "records": 2241
+    },
+    "v2026-12-22/English/a8.tsv": {
+      "sha256": "c9c950e523ea66c10101083a94ef838b067b60509b4e42e70033a02126b01e02",
+      "bytes": 178358,
+      "records": 2328
+    },
+    "v2026-12-22/English/a9.tsv": {
+      "sha256": "458a4eb7d1d13a0ae68ea29e3b970d6344a85391d37e32cad1d593f57968b6e8",
+      "bytes": 175018,
+      "records": 2282
+    },
+    "v2026-12-22/English/aa.tsv": {
+      "sha256": "7e9c712f6a00d2a52f5ee8343642082be5a1a749197968086ea60709c352b3e5",
+      "bytes": 173245,
+      "records": 2272
+    },
+    "v2026-12-22/English/ab.tsv": {
+      "sha256": "25654f852b521ec095e901f44de7ab75b95e8914a2dd2b956fa8e589c02d6b60",
+      "bytes": 173701,
+      "records": 2269
+    },
+    "v2026-12-22/English/ac.tsv": {
+      "sha256": "11b2548f181590938df0ca5600474d49e182185c121e6cf733b456c2770b0a3c",
+      "bytes": 176720,
+      "records": 2297
+    },
+    "v2026-12-22/English/ad.tsv": {
+      "sha256": "c81b5efb9ba2cc13befbc8602ba1ccf4fc8c20f9504cc7798757df5c4ce66be2",
+      "bytes": 174925,
+      "records": 2286
+    },
+    "v2026-12-22/English/ae.tsv": {
+      "sha256": "e3b0517cde849c99d7d29257af7dc82714e265a0f574e8483cfebf54c342fe61",
+      "bytes": 172527,
+      "records": 2262
+    },
+    "v2026-12-22/English/af.tsv": {
+      "sha256": "836ef19bef8a138be7f0b6b8df00f18b42061f568a20257e067fc34bac723969",
+      "bytes": 163495,
+      "records": 2156
+    },
+    "v2026-12-22/English/b0.tsv": {
+      "sha256": "0b6578e52986421c16d86e68422abae4ef3f1730052caea3d544210f972c3029",
+      "bytes": 165561,
+      "records": 2178
+    },
+    "v2026-12-22/English/b1.tsv": {
+      "sha256": "9fa5454416e650041ee3091e97c5a5db7f55b0111717bfa0ac9130493c5ca47d",
+      "bytes": 178466,
+      "records": 2333
+    },
+    "v2026-12-22/English/b2.tsv": {
+      "sha256": "385f7c6c021f2c1a116a0c7f2b14589687dbb1c9f3d6a4a703fa5d9686428dee",
+      "bytes": 173899,
+      "records": 2269
+    },
+    "v2026-12-22/English/b3.tsv": {
+      "sha256": "77b506428f9533236f28af86d65872067d7b6bec044d8bb825c2c6b9212e37ac",
+      "bytes": 174696,
+      "records": 2279
+    },
+    "v2026-12-22/English/b4.tsv": {
+      "sha256": "98b302edc697ecca28fef10245b09a843dccd78c69b873f8440b83778680b725",
+      "bytes": 168512,
+      "records": 2205
+    },
+    "v2026-12-22/English/b5.tsv": {
+      "sha256": "ad0539374a5d27a39ca52665f72771714879f4d6d2576dce4740749f02804f82",
+      "bytes": 166774,
+      "records": 2188
+    },
+    "v2026-12-22/English/b6.tsv": {
+      "sha256": "a45790ab39da280f75798ca2e43879adc60e7ce985ca65adb6e52bd7a2933ef7",
+      "bytes": 167149,
+      "records": 2185
+    },
+    "v2026-12-22/English/b7.tsv": {
+      "sha256": "9cbfe7212cc3472434a8b2009ade8dc21f30c094a1d82167a4cfc984bc5d710c",
+      "bytes": 163052,
+      "records": 2128
+    },
+    "v2026-12-22/English/b8.tsv": {
+      "sha256": "ab0dbe49689e45332de718c5d383d59a1a6e73d1cf6443bba5ce95688d27f61b",
+      "bytes": 163697,
+      "records": 2153
+    },
+    "v2026-12-22/English/b9.tsv": {
+      "sha256": "257a2cef48f0e3966125edbb1ee1e9fd24a024c17add792e92bc5fdabfc27293",
+      "bytes": 178626,
+      "records": 2333
+    },
+    "v2026-12-22/English/ba.tsv": {
+      "sha256": "c44edc35cc5028463259d1ca6b64435bb971fb1c67633d8374249d6c17371909",
+      "bytes": 164211,
+      "records": 2143
+    },
+    "v2026-12-22/English/bb.tsv": {
+      "sha256": "d883bb912a9de13cbe202165f3ac74f30f3c76735a65f126546e078241a27d94",
+      "bytes": 170663,
+      "records": 2241
+    },
+    "v2026-12-22/English/bc.tsv": {
+      "sha256": "ea603a35d389736ae5c02e400e3a8cd291b7fd72c54d414e339987dbbe04d6d6",
+      "bytes": 170061,
+      "records": 2219
+    },
+    "v2026-12-22/English/bd.tsv": {
+      "sha256": "72d78dbdcd1bb17ca97dcfe839358ceff7d91c912eae7984533a844f2cba1ba5",
+      "bytes": 172606,
+      "records": 2254
+    },
+    "v2026-12-22/English/be.tsv": {
+      "sha256": "7e47d7cc0bb60647b3172ba07a7c233441053c55f2790fae7c1a7a68c6182f86",
+      "bytes": 170787,
+      "records": 2236
+    },
+    "v2026-12-22/English/bf.tsv": {
+      "sha256": "c8ad974d215f01851fdf37b1e933812ebefb2f4ff6e1a77374c6a46ad160af48",
+      "bytes": 170802,
+      "records": 2238
+    },
+    "v2026-12-22/English/c0.tsv": {
+      "sha256": "fb9c2ad54556642be5120d884b17e27c3d2929b8cda201129dc8c41efc958214",
+      "bytes": 175811,
+      "records": 2298
+    },
+    "v2026-12-22/English/c1.tsv": {
+      "sha256": "a92dd504f2993355eab21f7034c71261fc08123dafc4de79d611084478be06f3",
+      "bytes": 169020,
+      "records": 2213
+    },
+    "v2026-12-22/English/c2.tsv": {
+      "sha256": "46c0734faac6762101662212345f1115d034f6d4b23010e08c1bdde80aa34cbb",
+      "bytes": 171878,
+      "records": 2248
+    },
+    "v2026-12-22/English/c3.tsv": {
+      "sha256": "867285d2618fe76b6c9926753d849a6a433a5e63a25ba4a96b0c8aff64f119f3",
+      "bytes": 172624,
+      "records": 2264
+    },
+    "v2026-12-22/English/c4.tsv": {
+      "sha256": "4b36ccb0a2ad1bf854d22226dda513e1600452455cfb4bf42271a4d9519f79cb",
+      "bytes": 174449,
+      "records": 2282
+    },
+    "v2026-12-22/English/c5.tsv": {
+      "sha256": "bc9f13149372c5cf1f07cc35e4d2276d428060030ca6a84e8d70775e37a14308",
+      "bytes": 170443,
+      "records": 2233
+    },
+    "v2026-12-22/English/c6.tsv": {
+      "sha256": "db27a35bf773d2d41f857253225f1bf2b69fa9c26c80379c64ffad93adfbc9e2",
+      "bytes": 164632,
+      "records": 2149
+    },
+    "v2026-12-22/English/c7.tsv": {
+      "sha256": "faf570868c9ad0233e76e956cde04ff31e8179b1655e18cca237810887d438ef",
+      "bytes": 172843,
+      "records": 2251
+    },
+    "v2026-12-22/English/c8.tsv": {
+      "sha256": "c848ed15c23df8a3d211d269fcfb48d02677a8f8ad09b2a959aad825824d85f2",
+      "bytes": 171604,
+      "records": 2251
+    },
+    "v2026-12-22/English/c9.tsv": {
+      "sha256": "51c2bab5d8126cf505e65b9b4656b3c89f5b1d5a9145d8ba747c934fea6e31ca",
+      "bytes": 173390,
+      "records": 2264
+    },
+    "v2026-12-22/English/ca.tsv": {
+      "sha256": "7f862df4dcb4d318f39c202ec3621b155077e3c23d90da0d8249e803aedd0c4f",
+      "bytes": 173272,
+      "records": 2266
+    },
+    "v2026-12-22/English/cb.tsv": {
+      "sha256": "91e9bbedb1bc711b842f086e3eef9853bab771e19cab2db8b4d549e7208f90f9",
+      "bytes": 166712,
+      "records": 2184
+    },
+    "v2026-12-22/English/cc.tsv": {
+      "sha256": "ef88e01ed16f388cdc5ca42574ca73b19cf2de99a2f52adfb452a926865b87ba",
+      "bytes": 171171,
+      "records": 2223
+    },
+    "v2026-12-22/English/cd.tsv": {
+      "sha256": "37967ae7edfc615ec787326eee677baff0c148c3e4e54ab5cf0f6bed3ced7184",
+      "bytes": 168780,
+      "records": 2211
+    },
+    "v2026-12-22/English/ce.tsv": {
+      "sha256": "b199c3974bc265a1aa678bdc52478cc254e680835603a48719c60ee19afce8b6",
+      "bytes": 173148,
+      "records": 2262
+    },
+    "v2026-12-22/English/cf.tsv": {
+      "sha256": "e84cb38c2afaaa874328c41b6973efb11c28169995e3ae62e16a553b4f3981a5",
+      "bytes": 162536,
+      "records": 2134
+    },
+    "v2026-12-22/English/d0.tsv": {
+      "sha256": "06d6e335e5ffcc5ae67f8aab81c37b1c71aecdf4ca3cf8d9f7959bb27f0605b6",
+      "bytes": 172199,
+      "records": 2258
+    },
+    "v2026-12-22/English/d1.tsv": {
+      "sha256": "683393003e381159ac94c2fc8c56295daf77b2acf8534854372f1072b9b5b52b",
+      "bytes": 167040,
+      "records": 2178
+    },
+    "v2026-12-22/English/d2.tsv": {
+      "sha256": "13d8214a4b49b5a31ced98ff52fed0dc20b3daf5f0da12bbeccd236df8207e16",
+      "bytes": 175306,
+      "records": 2298
+    },
+    "v2026-12-22/English/d3.tsv": {
+      "sha256": "7183731909d0bff27d10ec0c1782f712ba35567ddebcacdbc3a1802c94c4a768",
+      "bytes": 169208,
+      "records": 2223
+    },
+    "v2026-12-22/English/d4.tsv": {
+      "sha256": "b16da68ad3c3329e2f6731833aa5806bec7bc31706cb3a5e9ac1014e78ad9b2d",
+      "bytes": 173704,
+      "records": 2271
+    },
+    "v2026-12-22/English/d5.tsv": {
+      "sha256": "5ffdd4ab3bed6b1958e2c89e59f1851935228353eac7f91d5d663902ef2459a2",
+      "bytes": 164958,
+      "records": 2153
+    },
+    "v2026-12-22/English/d6.tsv": {
+      "sha256": "659e7965000d43a0ee3040e9dc20584769425999f089196eaceff8e9f7ca09fd",
+      "bytes": 172103,
+      "records": 2257
+    },
+    "v2026-12-22/English/d7.tsv": {
+      "sha256": "9018744e2e9ee573aad0accc6a93931b88988bd2240c5746f7e92a7e2146a338",
+      "bytes": 176225,
+      "records": 2305
+    },
+    "v2026-12-22/English/d8.tsv": {
+      "sha256": "0b7cf85679ffd0d8305ee8b83024b405d6cd63ff3c9f3c315596135351fb00df",
+      "bytes": 172276,
+      "records": 2245
+    },
+    "v2026-12-22/English/d9.tsv": {
+      "sha256": "b2c136947834aed41f08fc260b1616fab447f8be2cb2b20b76a00ae6ebf6b46e",
+      "bytes": 184392,
+      "records": 2417
+    },
+    "v2026-12-22/English/da.tsv": {
+      "sha256": "da0d244b292eb009f3700ffcd01a578eabfa18da2b9b7dc063cfa0e6e979ffe7",
+      "bytes": 173431,
+      "records": 2266
+    },
+    "v2026-12-22/English/db.tsv": {
+      "sha256": "5ae0c996b4482a953e3c7d370bc438f7da4f7f0337fb1de433baadaafa20069e",
+      "bytes": 168385,
+      "records": 2209
+    },
+    "v2026-12-22/English/dc.tsv": {
+      "sha256": "735b6b7b34036f18f8aed008ec107a81e04c1e6883123180cb677450a38b0909",
+      "bytes": 176146,
+      "records": 2316
+    },
+    "v2026-12-22/English/dd.tsv": {
+      "sha256": "5b4e83909fe037b93aa1349206debb2e3156528949de7d14d4202a4921eb6f22",
+      "bytes": 171410,
+      "records": 2240
+    },
+    "v2026-12-22/English/de.tsv": {
+      "sha256": "0dd819a64cc8f232d4eb7b72658e05681bea5e05d618e5d804d17c9d7b0d2c53",
+      "bytes": 168492,
+      "records": 2194
+    },
+    "v2026-12-22/English/df.tsv": {
+      "sha256": "4110d4656323565bd9603616a0a41e9413f42be51918862ce9153a68c78a1c17",
+      "bytes": 163693,
+      "records": 2145
+    },
+    "v2026-12-22/English/e0.tsv": {
+      "sha256": "0b12f7f3279352cdfb708ddf8503bfb7f3526b001cdffb33d248a3e34b3b154f",
+      "bytes": 180335,
+      "records": 2364
+    },
+    "v2026-12-22/English/e1.tsv": {
+      "sha256": "3b226dddd22601f69e9d27b47f00699f536b02eb2e732fff3d8a4456187fd251",
+      "bytes": 163007,
+      "records": 2144
+    },
+    "v2026-12-22/English/e2.tsv": {
+      "sha256": "3bb96ec2511fb0ec49ca310ff63e0d90d13409669416171eff9acce9c1c0f2bf",
+      "bytes": 175667,
+      "records": 2295
+    },
+    "v2026-12-22/English/e3.tsv": {
+      "sha256": "3bcc2f50fa59e3258ec9ba1e6c94525de372de792b8d3b4f08205202dfcb7c4d",
+      "bytes": 169705,
+      "records": 2228
+    },
+    "v2026-12-22/English/e4.tsv": {
+      "sha256": "938e49cca3cf5df256bd1e9e0589c485e9a35136a84b36da46e2197beb5cd7d8",
+      "bytes": 173710,
+      "records": 2262
+    },
+    "v2026-12-22/English/e5.tsv": {
+      "sha256": "fdce67bf359193a1c9658b0d51cd7d4194e6b219f835f89f7df8d5072d244b56",
+      "bytes": 167909,
+      "records": 2197
+    },
+    "v2026-12-22/English/e6.tsv": {
+      "sha256": "b75d0bf0a50280ec334c33f980ecb510dd498c634e9fc5b11c7abf45343ee4be",
+      "bytes": 172889,
+      "records": 2261
+    },
+    "v2026-12-22/English/e7.tsv": {
+      "sha256": "b1655bde24e0f6683846d01a33abde236e0ced19a3d63c9cad334dd84b9f2e69",
+      "bytes": 170340,
+      "records": 2234
+    },
+    "v2026-12-22/English/e8.tsv": {
+      "sha256": "c3bceb20a408cce3fde5381c3c326c15c22ee6174e8daecc0501838cf6ba8de2",
+      "bytes": 173761,
+      "records": 2261
+    },
+    "v2026-12-22/English/e9.tsv": {
+      "sha256": "4a99003e2d1430b6ab6bc2d05e0a371fce263f86e3b919d726be31ce94043599",
+      "bytes": 177541,
+      "records": 2313
+    },
+    "v2026-12-22/English/ea.tsv": {
+      "sha256": "c72594dfda10669961c07c2cbbd0abb0e3a95f5bba3b1bbf4f20a5eaf40b1772",
+      "bytes": 168122,
+      "records": 2199
+    },
+    "v2026-12-22/English/eb.tsv": {
+      "sha256": "ec8c770724c67d2b271f778c7dc5a5fb831da763bc5762fedebc89212fd38a45",
+      "bytes": 170454,
+      "records": 2231
+    },
+    "v2026-12-22/English/ec.tsv": {
+      "sha256": "3e0e4e7be20dcc06fd759f364f37dacca66ab8d5382f43784b487feb25b8a457",
+      "bytes": 165487,
+      "records": 2167
+    },
+    "v2026-12-22/English/ed.tsv": {
+      "sha256": "36e79cf8f193833dcfef7aa5758eabfb48322b82a87bca94d128db353b7c3e5f",
+      "bytes": 168174,
+      "records": 2197
+    },
+    "v2026-12-22/English/ee.tsv": {
+      "sha256": "28359f4312f821e33184524631390613286c1c2fe2c470505050575801142180",
+      "bytes": 175626,
+      "records": 2301
+    },
+    "v2026-12-22/English/ef.tsv": {
+      "sha256": "da8f90f2d50e3ed97c949e8a3aa5cc2a6120ae5b609840ababba04325c8dc95f",
+      "bytes": 163685,
+      "records": 2136
+    },
+    "v2026-12-22/English/f0.tsv": {
+      "sha256": "ce7b70b67762cfcb64b84c1ba03679d255ff46e70bab880f1c9fddd973dd45d1",
+      "bytes": 167886,
+      "records": 2185
+    },
+    "v2026-12-22/English/f1.tsv": {
+      "sha256": "bc8efaeb2f21bac896d91ab1c63d0526555cca73e878af1d8a10c66ce8f955a8",
+      "bytes": 172548,
+      "records": 2271
+    },
+    "v2026-12-22/English/f2.tsv": {
+      "sha256": "4a43dc511d6e3b2e839c28afe9f0012762e65ecc5581b0e48aba56705174f862",
+      "bytes": 171348,
+      "records": 2227
+    },
+    "v2026-12-22/English/f3.tsv": {
+      "sha256": "c220f0bfdfc6798c745aeab47881ff973c78b77c4a176cba6c84046a9bf1439f",
+      "bytes": 171253,
+      "records": 2229
+    },
+    "v2026-12-22/English/f4.tsv": {
+      "sha256": "8e684043058af5e95dd97623de28f6d056880213d224d2693c3773304b1d8f4b",
+      "bytes": 169542,
+      "records": 2233
+    },
+    "v2026-12-22/English/f5.tsv": {
+      "sha256": "39e9f78ef1b6118b4e1ea110e5945032916df5344076b391115c32349d65ccf4",
+      "bytes": 169584,
+      "records": 2237
+    },
+    "v2026-12-22/English/f6.tsv": {
+      "sha256": "62745a9ac09563ea479188b7125f7d013fa0c986263f1da11f76c6862425716f",
+      "bytes": 173563,
+      "records": 2266
+    },
+    "v2026-12-22/English/f7.tsv": {
+      "sha256": "5d93535fa8d2cc48f92959bc2a1588b419834641f91a42773a28a7035dafc655",
+      "bytes": 183843,
+      "records": 2384
+    },
+    "v2026-12-22/English/f8.tsv": {
+      "sha256": "ce3fc0648da729966401204601a41df11277844ff33cd678bb7f90dc07b7f833",
+      "bytes": 171893,
+      "records": 2251
+    },
+    "v2026-12-22/English/f9.tsv": {
+      "sha256": "e18cfb4b21350f636bd2897576225d69b215a86e067d9ac3a5bbc6422f5345a9",
+      "bytes": 176683,
+      "records": 2304
+    },
+    "v2026-12-22/English/fa.tsv": {
+      "sha256": "42d52851fd3eca3e71bf93d9a6da0915deb42679a332e03cbdce650dbd00b524",
+      "bytes": 178148,
+      "records": 2331
+    },
+    "v2026-12-22/English/fb.tsv": {
+      "sha256": "e3b206bd14e2c273b3d53e9336a9eed2a762d583e442d92e8ba397c8950563c1",
+      "bytes": 174054,
+      "records": 2279
+    },
+    "v2026-12-22/English/fc.tsv": {
+      "sha256": "4bb13c78130a138b1c2c7487c84f1a910a3d5c1eb2f5551de2526c63d0ddfca8",
+      "bytes": 173517,
+      "records": 2278
+    },
+    "v2026-12-22/English/fd.tsv": {
+      "sha256": "50017bab35be54bc7594e36de59c6f1487c57276c6ec879a7450efefe7d1aebb",
+      "bytes": 166147,
+      "records": 2169
+    },
+    "v2026-12-22/English/fe.tsv": {
+      "sha256": "964bf0d21ee397c5b6eed0c76e03af7b214accbb10548513c47756fdd4287a76",
+      "bytes": 173206,
+      "records": 2256
+    },
+    "v2026-12-22/English/ff.tsv": {
+      "sha256": "6fee95e21b71e80337b6a0918d51f664742e085a4f4dc53af6b8a9a0a37d4dc7",
+      "bytes": 181659,
+      "records": 2370
+    },
+    "v2026-12-22/Hindi/00.tsv": {
+      "sha256": "61d4197c1bc32d690790a212fa84ad4331b08618bb6a9cd8805c6602a8d7c176",
+      "bytes": 12535,
+      "records": 141
+    },
+    "v2026-12-22/Hindi/01.tsv": {
+      "sha256": "4effc8a5cba80a9fd08260ec48c34704edb47d30ff889e870c9554eb67543d2f",
+      "bytes": 11389,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/02.tsv": {
+      "sha256": "3f408cb5b8ded612cc533f3ee8835687ddda1b1160c672cafdc923ffe19e9229",
+      "bytes": 11261,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/03.tsv": {
+      "sha256": "23ac9be77ed307817b7d88dd80ba7422433edefbd667027ce47ce299b8e01de5",
+      "bytes": 11766,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/04.tsv": {
+      "sha256": "24b1e2c679643cab6ba91f70f445031f54da6ecdd4abe6327cf093106c3cae25",
+      "bytes": 12484,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/05.tsv": {
+      "sha256": "bba8c6b1e5682e2f9e15eaaa3bff415899fbbfef4b27a85f266ea27efb516fb2",
+      "bytes": 12735,
+      "records": 143
+    },
+    "v2026-12-22/Hindi/06.tsv": {
+      "sha256": "efe3fdb93be93b18dabe86ee03be5e21e7da8b2f6adea467d0e5812678f4870d",
+      "bytes": 11420,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/07.tsv": {
+      "sha256": "572ec55f8014932488dcf71ea6473259f3d42d63a02d57160933ce830f8328da",
+      "bytes": 10820,
+      "records": 122
+    },
+    "v2026-12-22/Hindi/08.tsv": {
+      "sha256": "2223f6c7d1caf00100f63789d4b61e3e3d294f4e84c44ffe14c1794b7308b1ab",
+      "bytes": 12217,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/09.tsv": {
+      "sha256": "cac54468ac0d42c26e7da02bcd1faf09e728f43d1fb6cf652f841a1ad7a8990f",
+      "bytes": 11378,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/0a.tsv": {
+      "sha256": "d04f09f7339b11d3ddb5821a7d085a74e865c3ccc6ea7d9eb2ee87294e7d70d8",
+      "bytes": 13199,
+      "records": 149
+    },
+    "v2026-12-22/Hindi/0b.tsv": {
+      "sha256": "3b3583d4d7eb84198b973df5e3ac955a7b33bc5b9e256b7cc3cb34eb24b08357",
+      "bytes": 11287,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/0c.tsv": {
+      "sha256": "0d945219bfe78ad25516ffe6ba56fb92a9b2bd2dac7c52571694fba4c5cfd679",
+      "bytes": 11387,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/0d.tsv": {
+      "sha256": "7e6b49b40bf20526ac4f66ba3460ebffca506ab52b8da35640fd5c846bea8e48",
+      "bytes": 12090,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/0e.tsv": {
+      "sha256": "b421a0351b30be36076be5f345dfd1e4c6f756c686a7aeb6ad9122b72a1c2f78",
+      "bytes": 11071,
+      "records": 124
+    },
+    "v2026-12-22/Hindi/0f.tsv": {
+      "sha256": "e3e3d93f6b18451a6c08b78a80bc15e61d5d2256edf180745e16d6f49128495f",
+      "bytes": 12189,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/10.tsv": {
+      "sha256": "f91e51b8459df211a95c1b58f9686fc3f131f5602a05edc3e336cebe8741491c",
+      "bytes": 8713,
+      "records": 97
+    },
+    "v2026-12-22/Hindi/11.tsv": {
+      "sha256": "832a9aab0d9258639986395a6e95a083205f50799f2a79fb6d2eb9892eaa3564",
+      "bytes": 11947,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/12.tsv": {
+      "sha256": "ba8921801258d80ac8fef00e018a4bf8125f66c506b51df34cec4d98bf924ac6",
+      "bytes": 11250,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/13.tsv": {
+      "sha256": "bc8aa1e2e4f42b3c2df3bdf9e212cad35654a30d6e3afd031f05ad26ebbeb32f",
+      "bytes": 10669,
+      "records": 119
+    },
+    "v2026-12-22/Hindi/14.tsv": {
+      "sha256": "f01c4f12aa8974eb64f4585409ebd70e5b1dc542e7d3739d0da16786c5bef7ec",
+      "bytes": 11852,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/15.tsv": {
+      "sha256": "2127373de977c453a62d0a61bbfbf869cf523917b952f76fc0f63656782426f9",
+      "bytes": 11358,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/16.tsv": {
+      "sha256": "3246d4899506e33c501327a71c715a6e96f0be7207c78777fe242d97768df410",
+      "bytes": 10983,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/17.tsv": {
+      "sha256": "e05fd99cede922cd9ed224210e29fdc68d524ca02b26cdbf75db590c7c7993d5",
+      "bytes": 10317,
+      "records": 114
+    },
+    "v2026-12-22/Hindi/18.tsv": {
+      "sha256": "c3c726e407b1ab8541fa188b96351658cb434fbcc98c486fef3df29177d80f74",
+      "bytes": 12668,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/19.tsv": {
+      "sha256": "12ad411db90999819dbf4c2f452d20e0b5bc392c086f3cf096beb71976917cd6",
+      "bytes": 10900,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/1a.tsv": {
+      "sha256": "38e46d714230904d4362cc8e4327dc63121df703409cdbbf90c409bc59a7c5bb",
+      "bytes": 13385,
+      "records": 152
+    },
+    "v2026-12-22/Hindi/1b.tsv": {
+      "sha256": "1bfa91e01d21d5281af2549546d727752f7d0c8012c708905333584f6e84bd93",
+      "bytes": 12300,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/1c.tsv": {
+      "sha256": "92a9e0bb6fc1b3e9d766a11eaf4149d6a99f0871873020616353e614553436d4",
+      "bytes": 12893,
+      "records": 145
+    },
+    "v2026-12-22/Hindi/1d.tsv": {
+      "sha256": "c18b75f1e048a90cb9b1585d0faea3db58c3456b5e948aca954504945fc73b2f",
+      "bytes": 13237,
+      "records": 150
+    },
+    "v2026-12-22/Hindi/1e.tsv": {
+      "sha256": "aa6768a82f9943d7cab2ed027687f8b4871330e41610ef2599e80a94deb12ffe",
+      "bytes": 11543,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/1f.tsv": {
+      "sha256": "fe5470bb09ccb44dc9417a58945cc312c64539b24e1baa9b1c44bb287743ed77",
+      "bytes": 13808,
+      "records": 154
+    },
+    "v2026-12-22/Hindi/20.tsv": {
+      "sha256": "63237f53e92291e5284c019a5611139057f06c506511e2c114a7a73e73ec3762",
+      "bytes": 12461,
+      "records": 145
+    },
+    "v2026-12-22/Hindi/21.tsv": {
+      "sha256": "c91211c1e16a74ed687e7ff7da7286eecc923aee7d8c8ccbcc32dc03a1693325",
+      "bytes": 10989,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/22.tsv": {
+      "sha256": "2762d7c77090947d617484cdbbf677ccd159dd0922c918a1250a87370116bda8",
+      "bytes": 11108,
+      "records": 125
+    },
+    "v2026-12-22/Hindi/23.tsv": {
+      "sha256": "4f06589a98975c3afb38c94f77ff643bdf45e3eecee09dde2278d1328073f8ca",
+      "bytes": 12380,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/24.tsv": {
+      "sha256": "d1dfb3e64ab0b833b616a359a0e3352e94dc6a9583042f21fb1d9ad8212e24ff",
+      "bytes": 10869,
+      "records": 124
+    },
+    "v2026-12-22/Hindi/25.tsv": {
+      "sha256": "4758e59262721a740d87cf6396317d34c6adcce41f12be70bc9c998fcf8de784",
+      "bytes": 12450,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/26.tsv": {
+      "sha256": "5e5ec90fe290a59956447a52fe7c519e75e0f5298e942dfbbb65e7b790fe9bf3",
+      "bytes": 10425,
+      "records": 117
+    },
+    "v2026-12-22/Hindi/27.tsv": {
+      "sha256": "0039504dc99d08cd0a7e162ccfe29c07d612b3719d96df2911a5d357619a1e55",
+      "bytes": 13116,
+      "records": 150
+    },
+    "v2026-12-22/Hindi/28.tsv": {
+      "sha256": "e8574ede30f7f5e442f2763d295804fa434d814ce13ad2f29ecbce14701da34a",
+      "bytes": 11887,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/29.tsv": {
+      "sha256": "58ae0bbeae44e4db533831015d88e29fc99e13e52b8052cde8e226d4bf073de9",
+      "bytes": 12256,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/2a.tsv": {
+      "sha256": "0a68b55101f951f98c29c82b9dcb227e935b0af64da61d4bc8d31738b94590a3",
+      "bytes": 12746,
+      "records": 141
+    },
+    "v2026-12-22/Hindi/2b.tsv": {
+      "sha256": "2876f8e3d696a1247e33399f1eea3904d4701a0180da6653934c96fcee4e0d80",
+      "bytes": 11989,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/2c.tsv": {
+      "sha256": "0e6a83ae5aa5955bfadb4b7207175a9739ab3331e66672d7b8bba96717e6fc13",
+      "bytes": 13083,
+      "records": 148
+    },
+    "v2026-12-22/Hindi/2d.tsv": {
+      "sha256": "5df2b1bfda179736406c74f5a459c166e85523b52f29f2385a8dfe79bed2c2ab",
+      "bytes": 11687,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/2e.tsv": {
+      "sha256": "895cfc26b85535426827ae09a91ec71b448a55287900dc5379faebc966f6caa3",
+      "bytes": 10611,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/2f.tsv": {
+      "sha256": "5a56cbd6130e492405829c64e1c25d8b8647581b5050a73cabaa55711dca32ac",
+      "bytes": 12587,
+      "records": 143
+    },
+    "v2026-12-22/Hindi/30.tsv": {
+      "sha256": "fd608563c49011bb1656f024ecd1f3c148afd2eb400e4057dad167d6b67a95f8",
+      "bytes": 9587,
+      "records": 107
+    },
+    "v2026-12-22/Hindi/31.tsv": {
+      "sha256": "5ef2484bec907bb8d8c94701415dca8cacd2aba6ae429eb1dd4ecda542c320c5",
+      "bytes": 10680,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/32.tsv": {
+      "sha256": "944b95072fee462f92cb3e7f72626ede0fac41720e9f4ce40a8f48ef4a4b69de",
+      "bytes": 10793,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/33.tsv": {
+      "sha256": "71a674425be6b6fde336433a2c122880c72bd98fba17fba5af11d36ab8ebd3a8",
+      "bytes": 11541,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/34.tsv": {
+      "sha256": "4fd60908164743f396de2042f5bf182846aa19886aeb52b153242455a79b3fb2",
+      "bytes": 12446,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/35.tsv": {
+      "sha256": "c7dd2e50edc844966f950f27be7d02f42816114b32b96a41e1cd527c104edae8",
+      "bytes": 10906,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/36.tsv": {
+      "sha256": "40f8b144aa6b2582dd669db79c8c4d623a8c46643c2abae5b3dcac82c63b4969",
+      "bytes": 11673,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/37.tsv": {
+      "sha256": "abf6763afc3ec434aad02a5bebe87fd84b0ce9c2168723858888af9e680226e1",
+      "bytes": 9649,
+      "records": 108
+    },
+    "v2026-12-22/Hindi/38.tsv": {
+      "sha256": "e6f4a3fc5ea52b59aeca3c998866e19053958038ce6bd13ac6a9d10a639f7b2f",
+      "bytes": 11504,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/39.tsv": {
+      "sha256": "32788ccdc0c6e643da0142774d8e46b638e74669325e914eca118704b12fef45",
+      "bytes": 12080,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/3a.tsv": {
+      "sha256": "c5fc014e11de9f8ba881404a5fd70ad6e23a45bb3fb417342f798e22c922cd0e",
+      "bytes": 12895,
+      "records": 143
+    },
+    "v2026-12-22/Hindi/3b.tsv": {
+      "sha256": "0061e9fa7b2e512308d02360d86cd2bd2afe09ec1ecfb2b05c8519bba6d68f4b",
+      "bytes": 12856,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/3c.tsv": {
+      "sha256": "d42b5ceb4071225e88ef01371db60adbe02438849fc0c19b9d921c401aa04f71",
+      "bytes": 10488,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/3d.tsv": {
+      "sha256": "804ff16602205fe754b49394768a254d08380828d3966a5054f3d65d910efd65",
+      "bytes": 13604,
+      "records": 153
+    },
+    "v2026-12-22/Hindi/3e.tsv": {
+      "sha256": "00a84f5a8630f65600db5813429726fa69e00c4041769df133dddf08ac8b3879",
+      "bytes": 12186,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/3f.tsv": {
+      "sha256": "59a05598313ebb853a976ece3b4cdf681fd741a71511e9d18ac57f42502d30c1",
+      "bytes": 11154,
+      "records": 125
+    },
+    "v2026-12-22/Hindi/40.tsv": {
+      "sha256": "0b4aa48821dd543b7ecddd26a1d6691cac6f8b7bd005ce7f9431b89aea14c99e",
+      "bytes": 12232,
+      "records": 139
+    },
+    "v2026-12-22/Hindi/41.tsv": {
+      "sha256": "dc5e211739f8b4353022df5d4fe8a2570fc47bbedfd3ff1372bc1604b5ccbc75",
+      "bytes": 10327,
+      "records": 116
+    },
+    "v2026-12-22/Hindi/42.tsv": {
+      "sha256": "366b916cc591b479ee7eda1186114421acdb0952feb7ef641f0e8c3b0c837d38",
+      "bytes": 11655,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/43.tsv": {
+      "sha256": "8005ce90b3612cb9cc018ab939ab26799505a573a115f396b10c84266e6fbe92",
+      "bytes": 11758,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/44.tsv": {
+      "sha256": "99f58d4515f6fc147157ec0d0be1476ff09e6ab059076e4fa4d6e89d0e63f380",
+      "bytes": 11712,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/45.tsv": {
+      "sha256": "91677d56b5440edcff90ff8fa89c2d4c99772b5672086577a78d1eda1240dd6e",
+      "bytes": 13425,
+      "records": 149
+    },
+    "v2026-12-22/Hindi/46.tsv": {
+      "sha256": "b6da259d6b9251e809fd07cd111addd782ce0d13da3583ec339eacf4b5c602b0",
+      "bytes": 10526,
+      "records": 117
+    },
+    "v2026-12-22/Hindi/47.tsv": {
+      "sha256": "6af8b554712dea207715305bb43aa3789122cb4dacd8960b9d53934ce95c862d",
+      "bytes": 12535,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/48.tsv": {
+      "sha256": "804cc74e95779f2cf4de7298f6d0785fa833d7a1daeadabd308c0e7dd8b892b0",
+      "bytes": 13078,
+      "records": 150
+    },
+    "v2026-12-22/Hindi/49.tsv": {
+      "sha256": "d49d1768e395cbce7670d6f942a20b7df93ad68bc8172d5a3b03514d7a203252",
+      "bytes": 13779,
+      "records": 156
+    },
+    "v2026-12-22/Hindi/4a.tsv": {
+      "sha256": "70e5c7eb563e6998da3891fcdfbb811c0fd13e6a075b5191b867e27da7c3a1e2",
+      "bytes": 13725,
+      "records": 154
+    },
+    "v2026-12-22/Hindi/4b.tsv": {
+      "sha256": "6935fa46f9e5bb5f9f8005795694f510a08d35da6629804993272c3913487e72",
+      "bytes": 11696,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/4c.tsv": {
+      "sha256": "8506f44aa6120ff8db104a281d3e6d4e6179bc77d1b484baa9c9a7aa6138cc40",
+      "bytes": 10546,
+      "records": 116
+    },
+    "v2026-12-22/Hindi/4d.tsv": {
+      "sha256": "26fd7a38530ce30b10f0a1a84ac77674bcdc4f2f3154b6bee3e7a319e1a88df0",
+      "bytes": 9663,
+      "records": 109
+    },
+    "v2026-12-22/Hindi/4e.tsv": {
+      "sha256": "08b9289b8dc256006e40a245e5c4ec5af8de3dcdf02ac40e98e5271e57f5532c",
+      "bytes": 12842,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/4f.tsv": {
+      "sha256": "d7e9541f7a2a0c735339dd6dc6aa93672eff50ffee36c668071a70c701994baa",
+      "bytes": 12082,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/50.tsv": {
+      "sha256": "7b4072d949f01537b4abfaa60f13178d174ff9c8211c9966047cb90219c39098",
+      "bytes": 12862,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/51.tsv": {
+      "sha256": "77113edf76d2cb6c77131d486b2ff6377655ca3251c6f09c3e663761fb07c587",
+      "bytes": 9260,
+      "records": 105
+    },
+    "v2026-12-22/Hindi/52.tsv": {
+      "sha256": "8ecab61c4472c45376165d433e69e85daf6fd8cb8279827ef1b39b3aa2566aa9",
+      "bytes": 11593,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/53.tsv": {
+      "sha256": "d3e4a72289b4f8bdc643df5c5b58a4dc769db96b9e272bfbbe76e0198d76fb46",
+      "bytes": 11974,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/54.tsv": {
+      "sha256": "5a3a37b061d4bfcb5d1abb81050ec332af92556eef732e32dfba282df176a4c5",
+      "bytes": 12047,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/55.tsv": {
+      "sha256": "aaf0982cc4259859aec3dfd8f8dd3a01c458e44a576888a65149ed5b25f379f5",
+      "bytes": 11718,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/56.tsv": {
+      "sha256": "2f1fb1d2904352ac42c5ead72c2f5501cf3c4257e1136600bb660a59e359e59e",
+      "bytes": 12299,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/57.tsv": {
+      "sha256": "087352ce741c1a874628696ecbf6239a97756fcebc15bfe1c7c911bf9993ccc7",
+      "bytes": 14067,
+      "records": 156
+    },
+    "v2026-12-22/Hindi/58.tsv": {
+      "sha256": "cc809ca8ae5ab4137209e6e5d15b1b3b47272ff0fa640538f39f7dc99edc0ce9",
+      "bytes": 14185,
+      "records": 157
+    },
+    "v2026-12-22/Hindi/59.tsv": {
+      "sha256": "d846a00bede55973236d363001b18b22073e2cdecd0f91837b7c9988b646f7bd",
+      "bytes": 11493,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/5a.tsv": {
+      "sha256": "f2f6ef8e78008ca61557394a4a77ae4486ca7d73122f308c759631be094e70c8",
+      "bytes": 10058,
+      "records": 113
+    },
+    "v2026-12-22/Hindi/5b.tsv": {
+      "sha256": "a1d892f69a941a222f19e5ce0e17cc18f9dc57c03288bdb6e16e45bbdda1664e",
+      "bytes": 10817,
+      "records": 122
+    },
+    "v2026-12-22/Hindi/5c.tsv": {
+      "sha256": "62eb0cc86ee13787c68623396713fd3c6f6adf0d931ab3118eca36480b066095",
+      "bytes": 13435,
+      "records": 152
+    },
+    "v2026-12-22/Hindi/5d.tsv": {
+      "sha256": "a2b63107b0ad077428e34bc17baed56c52fb539fe6f7be1e7a26bf972062ba95",
+      "bytes": 12536,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/5e.tsv": {
+      "sha256": "37824bae0427831227d27affce3a4b992562ba49867550c18a7550a824c627bc",
+      "bytes": 11720,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/5f.tsv": {
+      "sha256": "f4fff2f19ef865eaf9a5ec974039fa48c39263b345de4e55f9408b1f648fd546",
+      "bytes": 12288,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/60.tsv": {
+      "sha256": "a4a867e8b6f2aa82438803c18428554469a9345da340e0f60a221b4137c73d41",
+      "bytes": 13049,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/61.tsv": {
+      "sha256": "02deda46c053d4a27ebfb4227cf641577ae7fdbad383b14ff48271f4e0f32ee2",
+      "bytes": 12954,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/62.tsv": {
+      "sha256": "b928c1f0471500da76cd9bc4f6775fc943948ad60fbb0f43cc03e414d122dfb8",
+      "bytes": 12461,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/63.tsv": {
+      "sha256": "b3a14f49b82fe65a702a93bac930dc08a7a3815a7506d6d694be153d89a63e20",
+      "bytes": 12608,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/64.tsv": {
+      "sha256": "ea090c6ecfa4eaeb14d1fb1ea5dc44c8f7db0202634e124b1176d75b9e16d17a",
+      "bytes": 12391,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/65.tsv": {
+      "sha256": "f03f0c082bd4f607f3ca0df84170ce251b649167aa47b43f6630d113d5037b57",
+      "bytes": 11919,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/66.tsv": {
+      "sha256": "e710f79d37ffac97d6fd224ce2417c913f0f8d5af32873db7207358e0236aacd",
+      "bytes": 13557,
+      "records": 156
+    },
+    "v2026-12-22/Hindi/67.tsv": {
+      "sha256": "09a4e483f83c9eb01d3607ca6ccffb31ec925f9c49447c101ad136d5af0f5790",
+      "bytes": 12118,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/68.tsv": {
+      "sha256": "cad30ccf8342470ddd30e6d12122975fc830d86dada64f08252766b6a6ab0211",
+      "bytes": 12141,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/69.tsv": {
+      "sha256": "e6fb4758471bb43db18297686eedf63e89265d5e69a266cb8f7c2aeb4dafe496",
+      "bytes": 12389,
+      "records": 141
+    },
+    "v2026-12-22/Hindi/6a.tsv": {
+      "sha256": "2d4a4de84ab40da54380dfcc395931eba64866385609e996f7abc339449f9da1",
+      "bytes": 12450,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/6b.tsv": {
+      "sha256": "f083f17c9d26f7070a46c36fe305a1ee2261e75bbf130d25ba17d00cd4aa22d4",
+      "bytes": 12330,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/6c.tsv": {
+      "sha256": "18d31f4e8ccfb49592d21ed5556b587ad1c19538f28e9758bd30dbf70012014f",
+      "bytes": 11764,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/6d.tsv": {
+      "sha256": "ccc6db8ace1ec62955ee375d99890c3dcf88b231adb07cb04529988d5b17eb7a",
+      "bytes": 12365,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/6e.tsv": {
+      "sha256": "e211bdf1d722d7c69143f6a3de85aa15380cefe21796fcdbf1eb71794a3834bc",
+      "bytes": 11850,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/6f.tsv": {
+      "sha256": "68e0e59fe3531a5495896b4fdfb0fecd6d75ba1a7bce85c353c527d33156e5d1",
+      "bytes": 12130,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/70.tsv": {
+      "sha256": "93823c5f5607cb38a68f9984e5a5e2258b6590d4608e652b6f4ca59490a301fb",
+      "bytes": 12552,
+      "records": 139
+    },
+    "v2026-12-22/Hindi/71.tsv": {
+      "sha256": "3dfb106994140fd36e7fd3cac0a158e37912ccd7f8610c50e1c6a422ed3f64a4",
+      "bytes": 11936,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/72.tsv": {
+      "sha256": "77002d9deb2108d7740d634c3c697d3ce3ff1e508d8ce6ede4d78aa7d22abf49",
+      "bytes": 9107,
+      "records": 103
+    },
+    "v2026-12-22/Hindi/73.tsv": {
+      "sha256": "8f7199dad116d120b082e0cc0d0e6dc1b431690b45baeaabf1677556f150cbe8",
+      "bytes": 10651,
+      "records": 120
+    },
+    "v2026-12-22/Hindi/74.tsv": {
+      "sha256": "e9683d5bd483fced90af7c59bba187417cd7d69f0f1298a2339ffc090260d956",
+      "bytes": 11001,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/75.tsv": {
+      "sha256": "f07c19834bac916854ba730ba3d70dfc78d05b86141c85f564cb28bf3c951327",
+      "bytes": 12067,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/76.tsv": {
+      "sha256": "69467b4758208c3090ee3aaf2b0a2192fdd6a32acb2e0cd3fcb08cff877b08dc",
+      "bytes": 12446,
+      "records": 139
+    },
+    "v2026-12-22/Hindi/77.tsv": {
+      "sha256": "bade259940e2f0c17be906572975fd97f4a6b79e7d5477818971fcf0b91bce74",
+      "bytes": 12342,
+      "records": 139
+    },
+    "v2026-12-22/Hindi/78.tsv": {
+      "sha256": "0a0c88b62cc6546c229071f8b44566d2da151a0f4b1cab4d74a5f8470135762a",
+      "bytes": 10044,
+      "records": 112
+    },
+    "v2026-12-22/Hindi/79.tsv": {
+      "sha256": "8f2abf870b1b1909afb8ba0b07b946cff55947d801efaf668500d2851a95a96e",
+      "bytes": 13200,
+      "records": 150
+    },
+    "v2026-12-22/Hindi/7a.tsv": {
+      "sha256": "3829ebf5c961fa0578882efe7f180a5574e4672db108806ba2b51dc3ec23f6ff",
+      "bytes": 11790,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/7b.tsv": {
+      "sha256": "61e4519cbb497ad3eedd97a88a9118fe32d27fcd6ae68c7e1259bd924de62452",
+      "bytes": 11063,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/7c.tsv": {
+      "sha256": "d17d5309d3b898b5c3510ed7b1f26e2d60d6f76b9fa5e14ea13c7ab8c9852dc6",
+      "bytes": 11342,
+      "records": 128
+    },
+    "v2026-12-22/Hindi/7d.tsv": {
+      "sha256": "fe66311d47ae132ec79ace6b9f11e9a6f5d354b379d76f2e600f57469a5ea9ce",
+      "bytes": 11531,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/7e.tsv": {
+      "sha256": "daa698fcba8c1432d83bb6b11b00128c776b869728f12771917762545b79cf66",
+      "bytes": 11907,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/7f.tsv": {
+      "sha256": "3086a2b03f5b60c8de5731e60c3c6f2db4779cb29941cbb00a65b0772989b6cb",
+      "bytes": 11640,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/80.tsv": {
+      "sha256": "b8f54e37ef6ce57df872bd348360c3a001e3290734d18fd41fde1b8a08ee1b5a",
+      "bytes": 12865,
+      "records": 145
+    },
+    "v2026-12-22/Hindi/81.tsv": {
+      "sha256": "9383acf2cada2ec9d07f6c719b6a7165058090f397498a746a35de8af8914c5b",
+      "bytes": 11680,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/82.tsv": {
+      "sha256": "6ab300e56f17efd845dfc887f2917020cd20ba6d107881d0a48fd286c8f18d95",
+      "bytes": 11964,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/83.tsv": {
+      "sha256": "fa9cbf67a80723ec9757a6e9dabf1389d8991d5457a6517a7ad569dd3402512f",
+      "bytes": 10392,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/84.tsv": {
+      "sha256": "a89558870a72357ba5e8afa6349489ee6a2528bd11d6f54a25eecc5ba30e266e",
+      "bytes": 11534,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/85.tsv": {
+      "sha256": "8a8af9b46473a555d67d604d5b31a5ffac8758eb059aea95e12b3557dd113762",
+      "bytes": 11541,
+      "records": 128
+    },
+    "v2026-12-22/Hindi/86.tsv": {
+      "sha256": "73635383f381ae77724e4ee0cffba6644d949f21a02953a46970e98ad14f8440",
+      "bytes": 11379,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/87.tsv": {
+      "sha256": "a36ec14e2cfe6e47e173cb9a232486b7263fa6a32b87359c8afce26fcd879047",
+      "bytes": 13025,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/88.tsv": {
+      "sha256": "c58e1602df39fc987ab98c18320c1bc739679ae24141af9597aad9b7db7809df",
+      "bytes": 13826,
+      "records": 153
+    },
+    "v2026-12-22/Hindi/89.tsv": {
+      "sha256": "c4cb951e189a30ed50c708e0addb5b5b48a7380a33539499bb93b02ce0172d9f",
+      "bytes": 13143,
+      "records": 148
+    },
+    "v2026-12-22/Hindi/8a.tsv": {
+      "sha256": "5a685649b0c08b65306af8b96d316ab1df253eafb9d8bcc8dfdbb0f36b08c37e",
+      "bytes": 12482,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/8b.tsv": {
+      "sha256": "f29d235805a38619837f1fe4526c15fdcb68d0a45047a8313ee005b3a8bed9c4",
+      "bytes": 10686,
+      "records": 120
+    },
+    "v2026-12-22/Hindi/8c.tsv": {
+      "sha256": "41ccc5a5e4f9cffdf8454557705493e14984b48b23df9794b32b23821a5bcad9",
+      "bytes": 13004,
+      "records": 145
+    },
+    "v2026-12-22/Hindi/8d.tsv": {
+      "sha256": "db08bcf1877c2296f11cb221722ece7c93dc4a3b082350a2c78ed8387dc90e9c",
+      "bytes": 12058,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/8e.tsv": {
+      "sha256": "5c1bf29b9c30020f232e496fef183782d80fc158b1caa91d33870a57b339f3b9",
+      "bytes": 12279,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/8f.tsv": {
+      "sha256": "fec78bde69c9fe918797f1aeafec5862e58eabb187f68421bf8f957ceb953c2d",
+      "bytes": 12777,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/90.tsv": {
+      "sha256": "e2054e573020c3a9e001c8a6c3a91ee516d0700a5ee30b17d2acf48797e6213a",
+      "bytes": 12762,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/91.tsv": {
+      "sha256": "0ace17b90bcbd67e90390dd3a3dd224fe2e826f59c4b6896da17ea4e80c1e08d",
+      "bytes": 11830,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/92.tsv": {
+      "sha256": "cc630aea85771f3f2b30a97d363467eb2c13e10c9d56f456ec2a471db3724ffe",
+      "bytes": 10625,
+      "records": 119
+    },
+    "v2026-12-22/Hindi/93.tsv": {
+      "sha256": "bed8e90dc0e096be28abfccc848342c555b54eae487ce89c87e3a75741de4ff6",
+      "bytes": 12017,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/94.tsv": {
+      "sha256": "9b5fce9951700bd76a9f8479d0d8a8b3909804248d8aa0dbd84ce41ef0ccc04e",
+      "bytes": 11322,
+      "records": 129
+    },
+    "v2026-12-22/Hindi/95.tsv": {
+      "sha256": "d6bf11b917deef61c480e4cbe801a8e67990a5fc0139030b09fbd9c7978edf12",
+      "bytes": 10919,
+      "records": 125
+    },
+    "v2026-12-22/Hindi/96.tsv": {
+      "sha256": "da8e7bbfe5c1cb353efe9454a5b9cc80ec36c75e7cc35c018dd36d53255356ea",
+      "bytes": 11879,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/97.tsv": {
+      "sha256": "6fd94213a13c80df2f67009e06576266849a4f72b89bf0cdfb9a67b0202b4d71",
+      "bytes": 10440,
+      "records": 117
+    },
+    "v2026-12-22/Hindi/98.tsv": {
+      "sha256": "3941656b2218d6bab047d330fd864f4f7ede6bccb15e861cca35dd0db9639ae6",
+      "bytes": 9800,
+      "records": 109
+    },
+    "v2026-12-22/Hindi/99.tsv": {
+      "sha256": "c7883a718906c89cb9e7e6dea1367bdb81a9b2788f117fa521d273e31e40ca9e",
+      "bytes": 11627,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/9a.tsv": {
+      "sha256": "6471f776e3b56a17ca9bef51f64b808cc2954639f4931fed4f3d51ce3f18946e",
+      "bytes": 12124,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/9b.tsv": {
+      "sha256": "77c8a21bf59dc4c20f4692e18d45eee6469a8e725edc4fc3669673a8a0f8188f",
+      "bytes": 11728,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/9c.tsv": {
+      "sha256": "9da7227312668c8370692a507f6f7669fc54f4645c4131fe3d7f7118dcd92c12",
+      "bytes": 14066,
+      "records": 157
+    },
+    "v2026-12-22/Hindi/9d.tsv": {
+      "sha256": "1d3e6f69cef213ed570cef5eb67aad4dbcf631120e277ee92d0c993f40fac89d",
+      "bytes": 10471,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/9e.tsv": {
+      "sha256": "c34ca280f21fc16941a72b5eb9947afb96e1707b1319158b810cf6e64862482e",
+      "bytes": 10375,
+      "records": 116
+    },
+    "v2026-12-22/Hindi/9f.tsv": {
+      "sha256": "350266074f742ee26230868fe9c9cdfdd81fa07f079fcd72bcead6fcb3061ed7",
+      "bytes": 13033,
+      "records": 145
+    },
+    "v2026-12-22/Hindi/a0.tsv": {
+      "sha256": "25a8185c6c1dfa0b40cf2f5d3ae2faa3e985984ea3eaf7ce5cd97c1720ed9f66",
+      "bytes": 10957,
+      "records": 124
+    },
+    "v2026-12-22/Hindi/a1.tsv": {
+      "sha256": "c35befe3e9f03e54d73636f0c127b5c2cc8f740702744bb957a6055cdf6aa3d2",
+      "bytes": 10297,
+      "records": 116
+    },
+    "v2026-12-22/Hindi/a2.tsv": {
+      "sha256": "7e430ed00be788b39b90231fc40950d705b9c6eb0c3df9024b66354bc11f9755",
+      "bytes": 10906,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/a3.tsv": {
+      "sha256": "b8ae99a0f95d3b7c7312f1fc65d208a333f64c516d3d46eaec9011c4b9e28008",
+      "bytes": 11241,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/a4.tsv": {
+      "sha256": "1b647655f649b2268e3d8483beacfee965b15865a35e750981ef83e7356f663b",
+      "bytes": 11662,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/a5.tsv": {
+      "sha256": "86024ff31a2fb2ef000922f68af69fef4da18f8752c178eb3437bbc780080933",
+      "bytes": 10330,
+      "records": 115
+    },
+    "v2026-12-22/Hindi/a6.tsv": {
+      "sha256": "040cd74ecfa8427de4537d46da3f993ba21a3baf1f429c5fa35b07da8ea0a248",
+      "bytes": 12943,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/a7.tsv": {
+      "sha256": "d196552d9defcbc29087a2b576a1bf2ffe83b6eb8980938852dc750122db5a69",
+      "bytes": 11248,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/a8.tsv": {
+      "sha256": "461aea114a6016d98ec11bb6274373b78f1ada360ed78c6a2e2af67ed967308c",
+      "bytes": 12672,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/a9.tsv": {
+      "sha256": "920c1947f27c33eaefb8cf072d33c8241afa04b262cf391028665fb6190fd3ee",
+      "bytes": 12238,
+      "records": 136
+    },
+    "v2026-12-22/Hindi/aa.tsv": {
+      "sha256": "4058440b84248f6a0f7fe5c49f0156bb9ecc5d1c99f2418959a6b2e7d7f4981f",
+      "bytes": 11853,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/ab.tsv": {
+      "sha256": "9a697b78e75f4ffe0aefd17740799f4f3f9b2d3e80a4530dfe1492147b04a709",
+      "bytes": 10356,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/ac.tsv": {
+      "sha256": "d165bd6314dcf60dc22fc2773d237832bd06b7b327ea37ea73a7f01184272d4f",
+      "bytes": 12262,
+      "records": 143
+    },
+    "v2026-12-22/Hindi/ad.tsv": {
+      "sha256": "3da0b1d570644d27a6832f249f2e6775303d20ff8bdbd612acccdf3416e97dfb",
+      "bytes": 10813,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/ae.tsv": {
+      "sha256": "c9f435125e98eab68db93fe2dd0967433a5c372a15c7ea9093278b9d8a584883",
+      "bytes": 14402,
+      "records": 162
+    },
+    "v2026-12-22/Hindi/af.tsv": {
+      "sha256": "2549db89e2525fbf60a93afe50e0fe08a1e1c5fda17ce4ff8b7017dc6d820e27",
+      "bytes": 11531,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/b0.tsv": {
+      "sha256": "bac23c5660f7c00d2570199494bf61300692b230355148162843d0544cc088cc",
+      "bytes": 10753,
+      "records": 122
+    },
+    "v2026-12-22/Hindi/b1.tsv": {
+      "sha256": "8f0a40ba49b694081d35e92cf67b000be143227f86fe2f61bf62c0f65f8ca5bd",
+      "bytes": 11890,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/b2.tsv": {
+      "sha256": "16aa5a3d202af2d75281766b75d0010f2f5c5303cb661ef3988acb51055cee70",
+      "bytes": 12669,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/b3.tsv": {
+      "sha256": "6ca25c8315979ac30986d102967ff1ff102731b709c8a40d12c7ad75082c5fb5",
+      "bytes": 15308,
+      "records": 169
+    },
+    "v2026-12-22/Hindi/b4.tsv": {
+      "sha256": "0b3f6fe3f14fb928724118e4d30c646971940984956979b6143b6d4017b1c0ca",
+      "bytes": 10430,
+      "records": 115
+    },
+    "v2026-12-22/Hindi/b5.tsv": {
+      "sha256": "88920814466e6044d4b107220d2fc2674de613e9994e3b083fa4ac5c7b44b533",
+      "bytes": 12149,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/b6.tsv": {
+      "sha256": "6b79f8abdc2472cfc1af07a67330e11fb5ac27851bd385dce7ba3cda9ff8ac40",
+      "bytes": 12587,
+      "records": 141
+    },
+    "v2026-12-22/Hindi/b7.tsv": {
+      "sha256": "ab4d672e8eefb4efca4fe0e500835b5e84fe166b4c4ee72153d7604d71321142",
+      "bytes": 11330,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/b8.tsv": {
+      "sha256": "785a21b16468f5ec780a73c40c3c2456968dcf4d2016e8bc7e4a17c1cb03f469",
+      "bytes": 11873,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/b9.tsv": {
+      "sha256": "32802bcd5f97b5e66e7ec60d39a2c6aab826c9e8e3d210b0c3a6a202c2b7636d",
+      "bytes": 13511,
+      "records": 151
+    },
+    "v2026-12-22/Hindi/ba.tsv": {
+      "sha256": "78a9f5318ec2f7fdb37a32ba4b3e75cec5f0eeef7e414a699bbca90e288b22dc",
+      "bytes": 13333,
+      "records": 150
+    },
+    "v2026-12-22/Hindi/bb.tsv": {
+      "sha256": "1131b07f12e462f7b001526165303e3b854fbb73562feb9a045054864e702751",
+      "bytes": 14724,
+      "records": 167
+    },
+    "v2026-12-22/Hindi/bc.tsv": {
+      "sha256": "e1e2a1432a590fed876803ea584fbdffb2b4a0c9e5629737d00fc5a8096e6abd",
+      "bytes": 13027,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/bd.tsv": {
+      "sha256": "3b331ccb00a827e4e5ce557b73538c38310d411ec37999d60b90b00e3869c903",
+      "bytes": 10915,
+      "records": 122
+    },
+    "v2026-12-22/Hindi/be.tsv": {
+      "sha256": "c6c987208cf51a9d9beedf980341fbf9d6c4e083f278ebcfea50309abcdb078f",
+      "bytes": 13351,
+      "records": 149
+    },
+    "v2026-12-22/Hindi/bf.tsv": {
+      "sha256": "03198164ba8d9a672bd6fabbc6132742009dfb6a4b44304c8e27daaa1b2ef112",
+      "bytes": 8971,
+      "records": 98
+    },
+    "v2026-12-22/Hindi/c0.tsv": {
+      "sha256": "8c27129c951d7cbdc5951f48686ac1ea8725d7041cf15c84a964fd3c89aea248",
+      "bytes": 12001,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/c1.tsv": {
+      "sha256": "6cf140e8fd594c10c1d7e5a750c23890b88b0997cf7fa2efc4066529f8e04456",
+      "bytes": 11839,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/c2.tsv": {
+      "sha256": "3a5c9b10b58d06da03c97ff9320b1b091668788245aa746a6aff156b6fc9346d",
+      "bytes": 10955,
+      "records": 120
+    },
+    "v2026-12-22/Hindi/c3.tsv": {
+      "sha256": "c2023f6fecae3384693f4f478bcc5e7a1a0eab5940651392ae2d1b6fb2f7b221",
+      "bytes": 11831,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/c4.tsv": {
+      "sha256": "1d08899e6aadc91ea127354f1c013326643d33b23579866b649281eec97294fb",
+      "bytes": 12822,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/c5.tsv": {
+      "sha256": "ec1929b28a57bdd87fe6270cdc52ad2c580d83e79bdd28dca8170c8ef6648bac",
+      "bytes": 12541,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/c6.tsv": {
+      "sha256": "ec7b30ccfd39147c4e5523bca785add9bc642c574470139f8eb9198ba4b21241",
+      "bytes": 11942,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/c7.tsv": {
+      "sha256": "eb39f2a7ab84e7ee7f31f5f5dac84359ed7571dfe9348c4492bcb8ae7d7b3469",
+      "bytes": 10237,
+      "records": 115
+    },
+    "v2026-12-22/Hindi/c8.tsv": {
+      "sha256": "671f2cb3b6a9537b474a43197761f5714f4f3b9810638f89f5a2c31a07f9ed44",
+      "bytes": 12219,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/c9.tsv": {
+      "sha256": "64495712d0036a8d3f1ab9df91777d43e633a5f4db2dea40ca6285710167662e",
+      "bytes": 12461,
+      "records": 141
+    },
+    "v2026-12-22/Hindi/ca.tsv": {
+      "sha256": "9bb9150062d5944a1bcdedbf298894804cec050e358d885b243ac591c5902a9e",
+      "bytes": 11601,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/cb.tsv": {
+      "sha256": "14d67d999bb6067229a22eed846b9a38174a32e7645192873d5b11f9fd096ab3",
+      "bytes": 9976,
+      "records": 112
+    },
+    "v2026-12-22/Hindi/cc.tsv": {
+      "sha256": "cf5533142d2f66a3375ec7a8c009b576aa6f07aff1ae66ad28a70e65b2bdd19c",
+      "bytes": 10718,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/cd.tsv": {
+      "sha256": "2a931cab04d5e11c441a7338d93fbac24c014d2c8aabd4e355677910f50130a4",
+      "bytes": 10794,
+      "records": 119
+    },
+    "v2026-12-22/Hindi/ce.tsv": {
+      "sha256": "022c583be95195fab9ca4497c48db7294b03bd933361ad117c60871a295546f6",
+      "bytes": 11308,
+      "records": 128
+    },
+    "v2026-12-22/Hindi/cf.tsv": {
+      "sha256": "5d13a28685c06dc14f808c2fd91283585e693a63d60170937504aeaef3a4c4f7",
+      "bytes": 12244,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/d0.tsv": {
+      "sha256": "fcb5dc71ee9d8bcd4ddf99ec9e773101602c264893eb37ba3b39fbbc40d0f0eb",
+      "bytes": 13875,
+      "records": 155
+    },
+    "v2026-12-22/Hindi/d1.tsv": {
+      "sha256": "632819576a2d4835aa5a5e7222bf86fd95c9865a5325518619da2a1627905798",
+      "bytes": 11466,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/d2.tsv": {
+      "sha256": "ab7d110edbfa4b29079e27bc8d6a755d7553da99b4b13a78da2ed7c8e5b9eee9",
+      "bytes": 11949,
+      "records": 131
+    },
+    "v2026-12-22/Hindi/d3.tsv": {
+      "sha256": "102e58ba1b13dd88299d41f31720c24969666191d6c95d5435175e169058a7d9",
+      "bytes": 11184,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/d4.tsv": {
+      "sha256": "0592bb1fc774854d90815cbfe54fc8ad422d441e6914b93b1857eb3453a6d441",
+      "bytes": 10905,
+      "records": 120
+    },
+    "v2026-12-22/Hindi/d5.tsv": {
+      "sha256": "cf1f327ffb1242ffd31d9c2b00fc18e050400d3b4a0adfaab301f9d82754b39e",
+      "bytes": 12251,
+      "records": 137
+    },
+    "v2026-12-22/Hindi/d6.tsv": {
+      "sha256": "d884199a68fa7b23e1979a9f2aaa7ace0d4e62a860130d7f7b74fefb742651c7",
+      "bytes": 11833,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/d7.tsv": {
+      "sha256": "c2f0a0677b0bab9a36495e686db12e6664ba3aadad5c43b43073774ba1522de4",
+      "bytes": 11226,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/d8.tsv": {
+      "sha256": "e03ee83fcd51a73133f13f45e74911feb4f5e44a0d1cce76a8a912e9a05cd980",
+      "bytes": 11032,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/d9.tsv": {
+      "sha256": "346d4a7cfb66b43700784f0731aa7669198cc360bce25056a6aa6936c9af2b00",
+      "bytes": 11676,
+      "records": 130
+    },
+    "v2026-12-22/Hindi/da.tsv": {
+      "sha256": "24e50d4c83d2a3ff19a05326aa078feb3bf4ddd8fb3a6c42f1710906e370cec9",
+      "bytes": 11207,
+      "records": 124
+    },
+    "v2026-12-22/Hindi/db.tsv": {
+      "sha256": "ba10f7b739d8a19afb8ceb55fb1608e8ca6a53e35e15ee5235f4c35507f8c198",
+      "bytes": 11917,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/dc.tsv": {
+      "sha256": "f1fb35b32a672247b1a54c2d10fbfb4955cd3de8ba88b582f77747d22ffbe881",
+      "bytes": 13483,
+      "records": 155
+    },
+    "v2026-12-22/Hindi/dd.tsv": {
+      "sha256": "b807b8f6b50e8adb3795c681572bfa7d9d10a27f08100f723cf3e0580eb9828b",
+      "bytes": 12853,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/de.tsv": {
+      "sha256": "0c42d972d95038f6f1d604165152d73593ac5406f559a4372d2ddd92530856fe",
+      "bytes": 12420,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/df.tsv": {
+      "sha256": "b730f04abd3688fb8eb309bf3956a64d248da1b43a0e3551977f47130b865e21",
+      "bytes": 9871,
+      "records": 113
+    },
+    "v2026-12-22/Hindi/e0.tsv": {
+      "sha256": "ea98ec206b8e9707c293bdd730679a73b9ec3ba75a1d90f7520a480722ebb11c",
+      "bytes": 9976,
+      "records": 112
+    },
+    "v2026-12-22/Hindi/e1.tsv": {
+      "sha256": "34bc1cdb1449230b7f76121d273a4ef00c852fae872a523a7df6388995473534",
+      "bytes": 10889,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/e2.tsv": {
+      "sha256": "93c1868f5d9901bbaa2461080fd76721a79c36f5f7117239f6e1112627e54d92",
+      "bytes": 12734,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/e3.tsv": {
+      "sha256": "19b7ee825b83459089364bc6df4564a6ce434871bf053c3045ca8b1383a3a585",
+      "bytes": 12949,
+      "records": 146
+    },
+    "v2026-12-22/Hindi/e4.tsv": {
+      "sha256": "24cd10398f2f73aa5ff99b00d7ad9ca2baa837b41f62f86e016731cd4cd65c2d",
+      "bytes": 12139,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/e5.tsv": {
+      "sha256": "643c4b34ea7b4ef13aa92ef1f30966b5e081b22271ab340362dd69d634783675",
+      "bytes": 10748,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/e6.tsv": {
+      "sha256": "4ea6d10ecce43dd6211c3b83e2e3db7b9c71b7a0e15b22fb8eff88e80985f695",
+      "bytes": 10885,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/e7.tsv": {
+      "sha256": "e3500ac1147e87b759e9203d9245df2d298d87beec88c5c6205b79e0a18bcf91",
+      "bytes": 11660,
+      "records": 127
+    },
+    "v2026-12-22/Hindi/e8.tsv": {
+      "sha256": "c19e85e640f9c020c61a8544c23348dbc734dac05d6076ccc90f42ee1160e47c",
+      "bytes": 11211,
+      "records": 128
+    },
+    "v2026-12-22/Hindi/e9.tsv": {
+      "sha256": "e7c00fbb71d21786abf758c5b68cbc577bc56ba15c5933e5ab01e11f6d815167",
+      "bytes": 12050,
+      "records": 135
+    },
+    "v2026-12-22/Hindi/ea.tsv": {
+      "sha256": "11f67ad0da0729ec96ebd2dc995a8f2806860ce429ee9c10e7bf03f783b453de",
+      "bytes": 12481,
+      "records": 142
+    },
+    "v2026-12-22/Hindi/eb.tsv": {
+      "sha256": "13df59232a3a3417b983b38f1d6c0a3dc2415e0b3c3e0947c62f65cfeea005e7",
+      "bytes": 11150,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/ec.tsv": {
+      "sha256": "ce403264af67fb4c0e72c657480c9e847d28564f239a5386b44d21b14364e760",
+      "bytes": 12114,
+      "records": 138
+    },
+    "v2026-12-22/Hindi/ed.tsv": {
+      "sha256": "a49295947ed8644672f3b5da32aeb5a674ca8b27ca7111faadf286f20e6e3224",
+      "bytes": 12034,
+      "records": 134
+    },
+    "v2026-12-22/Hindi/ee.tsv": {
+      "sha256": "105dd9200252080321b4b134b62055260f087e1ee041be07b3a3768c2aa2de75",
+      "bytes": 10484,
+      "records": 119
+    },
+    "v2026-12-22/Hindi/ef.tsv": {
+      "sha256": "4d98770caaeca440e305550742e99e4d088e32bcca311ce8828e3f2ee6cdc821",
+      "bytes": 12786,
+      "records": 144
+    },
+    "v2026-12-22/Hindi/f0.tsv": {
+      "sha256": "198df8d193d20827a393d66b7d4ce1d1ad522994d73eeaad1b65758f22f16bb9",
+      "bytes": 10789,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/f1.tsv": {
+      "sha256": "39815f4b821f27452d7681ef70ae602a6409f15dc9ed9ffc7c22f78d37dc8ad5",
+      "bytes": 11049,
+      "records": 122
+    },
+    "v2026-12-22/Hindi/f2.tsv": {
+      "sha256": "ed4f4a2fca37b896fb221d037fdb9b20b804ae997394a16f7f6376befe62d707",
+      "bytes": 10397,
+      "records": 118
+    },
+    "v2026-12-22/Hindi/f3.tsv": {
+      "sha256": "9680d40bb86cada704ce7ce479858b6c9c2eb29856930fcfd84d976e1ff57141",
+      "bytes": 10664,
+      "records": 123
+    },
+    "v2026-12-22/Hindi/f4.tsv": {
+      "sha256": "ef3a634e833ea41e38a02fe4f10c8c644b659e16d41846757d916ba62953b4fc",
+      "bytes": 11351,
+      "records": 126
+    },
+    "v2026-12-22/Hindi/f5.tsv": {
+      "sha256": "c23d2032baa7f913dd65361ffb9751ccacf10d8ef75f0eff71431c0634d15689",
+      "bytes": 11992,
+      "records": 133
+    },
+    "v2026-12-22/Hindi/f6.tsv": {
+      "sha256": "6f858b34934eab17cc77643cd8536a037988e21238cda5006b1a1fac12091c64",
+      "bytes": 10770,
+      "records": 121
+    },
+    "v2026-12-22/Hindi/f7.tsv": {
+      "sha256": "e75ad89a0697fcde9e9a717a0cb0ccf00c051bd0fdf5c7ac7e0d8f822bee16da",
+      "bytes": 9814,
+      "records": 113
+    },
+    "v2026-12-22/Hindi/f8.tsv": {
+      "sha256": "f2694b9f35b39ef7a4e0f9e88017304c27434a1a8b62af025eab57f3d2f3bcee",
+      "bytes": 12509,
+      "records": 140
+    },
+    "v2026-12-22/Hindi/f9.tsv": {
+      "sha256": "29e38fb83088b2487873263d3ba83ae205d133a58fd97cd5fe629e0e81cb0a7e",
+      "bytes": 11547,
+      "records": 132
+    },
+    "v2026-12-22/Hindi/fa.tsv": {
+      "sha256": "7ae4e1071bcbea5facf7ee49c54b7fd3ccfc336d2d834032ae98527ff1197ac0",
+      "bytes": 12319,
+      "records": 139
+    },
+    "v2026-12-22/Hindi/fb.tsv": {
+      "sha256": "29bc760fc7327577ebc1b3ada0db12598556efa7e9bb2b5d31c810b4b2cc3ec9",
+      "bytes": 10706,
+      "records": 119
+    },
+    "v2026-12-22/Hindi/fc.tsv": {
+      "sha256": "b3d6c9b823c9cfccb9f86bf9d0a3ce3bc1b50cbc92cd82337e5fd291b169f987",
+      "bytes": 8308,
+      "records": 94
+    },
+    "v2026-12-22/Hindi/fd.tsv": {
+      "sha256": "585f94b855f4e518dec3a0060ea3e1baf88e64c26fbfcc385696ff5dbd1614b2",
+      "bytes": 14332,
+      "records": 159
+    },
+    "v2026-12-22/Hindi/fe.tsv": {
+      "sha256": "8369dac541efb023a203f79346abcf03a41fb53bad0474b558575f123e9ec428",
+      "bytes": 11103,
+      "records": 124
+    },
+    "v2026-12-22/Hindi/ff.tsv": {
+      "sha256": "5effd8b10a721a7d40fe6f132da04b05b12cad15b69b1961f717d4a800c9683f",
+      "bytes": 10518,
+      "records": 119
+    },
+    "v2026-12-22/Punjabi/00.tsv": {
+      "sha256": "9537ea692f7a3a33a980901be926a1857fc830fcf2704b0ae929f1e553725f26",
+      "bytes": 1265,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/01.tsv": {
+      "sha256": "5edbd1755f61e972d2f76c23cb9a66bf52f84fdf77e7dfdbea6813eae5e3486d",
+      "bytes": 1042,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/02.tsv": {
+      "sha256": "130ba1993f17eba19a8e4696744f3bb298b8a3eaa0318eddb73c92a13134dfcb",
+      "bytes": 970,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/03.tsv": {
+      "sha256": "e30158a59aa0259083fe99a48ff8718c6985fa41e92413f65b4e72026ed73871",
+      "bytes": 722,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/04.tsv": {
+      "sha256": "02992f1c819fd0a603a94d42a54f01540ffa3b781f6f920a0732ebcf1dff0e67",
+      "bytes": 912,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/05.tsv": {
+      "sha256": "b87ceda5b1f3eea63a9c7dfcee7a416bba444e95f32b4e03d5beaf85e728302b",
+      "bytes": 1332,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/06.tsv": {
+      "sha256": "78e5b2da8bcd3a09ec1700e0045d0e75defd8dfbf3a07634129893bae7eeaabe",
+      "bytes": 353,
+      "records": 4
+    },
+    "v2026-12-22/Punjabi/07.tsv": {
+      "sha256": "1bdf64414b8fdf781e1a8145159ca4f507aaeabb50307de3810a2428d48bd49c",
+      "bytes": 1045,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/08.tsv": {
+      "sha256": "84cd1d76b20b6cec4a79f998261b681e364538db28f78dde288fd712c962e174",
+      "bytes": 1448,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/09.tsv": {
+      "sha256": "4ad8413cff9572e54200189d3fa9e7958fc54c0f9aed881ba1d3597e40b4b992",
+      "bytes": 1303,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/0a.tsv": {
+      "sha256": "36d0701aff1c7d3a844813a775850ea446ee4687d423822e0407be9db94a4b14",
+      "bytes": 971,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/0b.tsv": {
+      "sha256": "859b8c2c39460ebac95174780e205a12e839a16ad8b71b550df4a49b3e34441a",
+      "bytes": 921,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/0c.tsv": {
+      "sha256": "7eeda28b8aeba1f379059d5ceef99711e5ec092def4ca7f6b5195f37039464bd",
+      "bytes": 919,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/0d.tsv": {
+      "sha256": "fef08961699bc02669af63c37afbe7a256e980dcad6b90549ea062a8ab6bae52",
+      "bytes": 942,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/0e.tsv": {
+      "sha256": "7548c696d9a96b5e9a292fa77d8e7a8ae9d1b7310f11eaff54c5469c5d3127eb",
+      "bytes": 828,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/0f.tsv": {
+      "sha256": "f5f75e1d48c3ac0b8850c73eccccc077380da4d8f8f6e4d56e1800c92cc75207",
+      "bytes": 1527,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/10.tsv": {
+      "sha256": "b11749d5ae1b5d8052c88f8e44e9576c535b308f5a97feed4b51353c2574f60c",
+      "bytes": 1388,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/11.tsv": {
+      "sha256": "a3d4da2f4eaf0779b6d99329dcd05207f53a4d9e0c65d9f01577c385da8ad8f0",
+      "bytes": 1671,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/12.tsv": {
+      "sha256": "fa7bf97965c4cc056c17f7c6d032fb23cb710ded21bf770ed6b00d2607aee988",
+      "bytes": 839,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/13.tsv": {
+      "sha256": "c2caedea1b548ccf6f446b4412a98d12b88e923d7caf50b6a3efc36fac0937d1",
+      "bytes": 1432,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/14.tsv": {
+      "sha256": "bdf6f532f414738e0bb0b70c1f7ff7814221b84d7728f0a7bdcbe00ae9b70fe2",
+      "bytes": 860,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/15.tsv": {
+      "sha256": "db8c7895097be5679296457bf69c9fc8ead83b9bb268ce59f48b90314a752ede",
+      "bytes": 698,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/16.tsv": {
+      "sha256": "09d4e7651dce841b088862927b95e2e65152744780859bdf21dbe3338cc9dc2c",
+      "bytes": 1372,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/17.tsv": {
+      "sha256": "a452b1f228672ee2e9a4f5b6527bc8f096f18f6fa14d9ffb5d20f25b801c4c12",
+      "bytes": 1055,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/18.tsv": {
+      "sha256": "fbef296959c8fffdab6aac59ae763d181dcb415aa5884d43cd71717cb29006cd",
+      "bytes": 1293,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/19.tsv": {
+      "sha256": "f33fd0e3f4681d39b8e63839e0362fb9aef0741f68623a04f4b305650dfa5321",
+      "bytes": 1208,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/1a.tsv": {
+      "sha256": "ccbafb2758208a81ae235ba2b67b3e81b03d98904b758c2f8ac4e61bd4249b84",
+      "bytes": 1475,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/1b.tsv": {
+      "sha256": "0f5b39f341818fbbdfa0e3fff6057ffce35de6fdc6aa3c5c48ad7008570786cc",
+      "bytes": 1674,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/1c.tsv": {
+      "sha256": "746cadfaadd7961bef4098d259fc4967add48b4744b9919f72dff7c774b585cc",
+      "bytes": 1538,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/1d.tsv": {
+      "sha256": "cd27e38728caa43d5a3d4723254e978b76f4005abafa3104a0e20af419e9bd35",
+      "bytes": 1053,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/1e.tsv": {
+      "sha256": "8612b7b7a7b94c88a58b490d9ebd727f44a1cbf5885ed13b84221cef1076122f",
+      "bytes": 1452,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/1f.tsv": {
+      "sha256": "e67cfe99f351e9666b3e8187b3188a2a40c0c979cbcf06acf2f34e6240e20127",
+      "bytes": 1088,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/20.tsv": {
+      "sha256": "35441c69607dbb06b10a33e6a8244ca38808157c9aec508239d681a153bc80bc",
+      "bytes": 1684,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/21.tsv": {
+      "sha256": "8bacdd7f2c0d8e93309aff770345bd694cfdb098f82e8b3d4040e073021952f3",
+      "bytes": 994,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/22.tsv": {
+      "sha256": "86e36e5de677a26bd3037a03a7d5b933df800fe806f5c1ca0e179e679beb5771",
+      "bytes": 816,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/23.tsv": {
+      "sha256": "a1e9d378d7fbb124eb61c0460070459bbe74383bb4bfcc02461323dede55f21b",
+      "bytes": 981,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/24.tsv": {
+      "sha256": "04f29e22015943dd935a16375662fd03696b376eeba88b976ce1bb9319d6affa",
+      "bytes": 1736,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/25.tsv": {
+      "sha256": "64970548ce58c55b8067bd3ad9c421be54c486e940c5eb822a7083569867542f",
+      "bytes": 1095,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/26.tsv": {
+      "sha256": "b62455cdacd7a29ee3f44c88e06b9c156cf743e72a12ef366fb1eba55a386131",
+      "bytes": 1019,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/27.tsv": {
+      "sha256": "77d1305933a1f81c07e29218c5cc6b0d5a554e95296d903c177fbe82ddedf168",
+      "bytes": 911,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/28.tsv": {
+      "sha256": "a98b0ba3833298acc91092ffdb58ecdf9f6a295c0c4ae6b2291a4f523aff871f",
+      "bytes": 879,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/29.tsv": {
+      "sha256": "bc00cd1ac5ad7298c64a42709325933def7d9dfe085c3fe30fb00d57177eb704",
+      "bytes": 1346,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/2a.tsv": {
+      "sha256": "af12950f449f4dc8a86352069d1ea4e2447b88ebb962fb6450f52496fe91e4aa",
+      "bytes": 906,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/2b.tsv": {
+      "sha256": "2da59ed62bd6262d734546a2069e9145c2b220e24734b9bb9b95e44e4f532587",
+      "bytes": 537,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/2c.tsv": {
+      "sha256": "b34172979b001eabf03f0a375472ac7538e9c946285516d2fd36aa3a5f1ba9a8",
+      "bytes": 1028,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/2d.tsv": {
+      "sha256": "922cff3a3dc468fc91032d31d5167da3cbf1336c30b390eae2a97de10a89c334",
+      "bytes": 1333,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/2e.tsv": {
+      "sha256": "0bb5c7ca3c2fb4817df65b069b42012b0c6e874760465b3a6fa212450297af8c",
+      "bytes": 546,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/2f.tsv": {
+      "sha256": "0f92d39700df03d75357ab22455527ecc839c801088aed81628ede0dc2ab9740",
+      "bytes": 1464,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/30.tsv": {
+      "sha256": "2b7b2b2c5b63efb5ad08ca8f4b2319ea3955656e599a65e8dff051a7f56ffcff",
+      "bytes": 1359,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/31.tsv": {
+      "sha256": "3634c55b8d879ea8ce99b49f5f6c61ac011c92b7bd08face83446ff359ea1023",
+      "bytes": 963,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/32.tsv": {
+      "sha256": "7829179a7dc6ae702219a106a7f00a8f7eea6477594c2ff7f1925be53ad72822",
+      "bytes": 988,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/33.tsv": {
+      "sha256": "ef83cb194462da0579731043e07653265e2a1df510fa7ce939534cd289446a08",
+      "bytes": 1428,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/34.tsv": {
+      "sha256": "5c3b728a59afeda60ea7dbe68ea23ae9bb871a153f233b8956cf9568728bebdf",
+      "bytes": 775,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/35.tsv": {
+      "sha256": "cff5997180d51343404af2e00d59bc7a8ebf34c9b20d0d4ba2ea10fcd9522b27",
+      "bytes": 998,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/36.tsv": {
+      "sha256": "99b61a808ad4894f14ab2ba9b36227cc4fb0d3e2de384fc3441f58120d5b7911",
+      "bytes": 1105,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/37.tsv": {
+      "sha256": "510c7889516681e13db3a6911857272f0a7d877a7626d56bcc4e3fe4b4e6761d",
+      "bytes": 934,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/38.tsv": {
+      "sha256": "1af565e00654597a67a1b011fef78a90631eeb07bb793b095202c7a3709f1346",
+      "bytes": 1081,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/39.tsv": {
+      "sha256": "fa0ee88dc4a3838dd2d185ff2ca20c6e6cd80653ba0389fe7c53602984b6509a",
+      "bytes": 1189,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/3a.tsv": {
+      "sha256": "0a4f4cfed20d2d1cde671b0410ee1f1597f886c43c9f5b9bcf4ccaf3b31e100b",
+      "bytes": 695,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/3b.tsv": {
+      "sha256": "b15b818085a86fae10ab3b57faf3a1e3885a6104488009a8dd3782e1eb2aa11c",
+      "bytes": 1179,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/3c.tsv": {
+      "sha256": "2f7d0ec6c5fef78dffcffa6b7e4ade962fe971c5d6793eadb192b41c88869ea9",
+      "bytes": 1382,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/3d.tsv": {
+      "sha256": "5f8c481a57c76e3c0f89a5a3523be08db627038ba5adec94c412d7c6a9f4c99e",
+      "bytes": 706,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/3e.tsv": {
+      "sha256": "388033c55755275171fb5e956c938c6b6bc721f617d0f8744b068adab9e94756",
+      "bytes": 523,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/3f.tsv": {
+      "sha256": "57575b86e48d2fec83adf7bf7bbfe6a63c33ca292df5f0580cad2eda658f9ae1",
+      "bytes": 1175,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/40.tsv": {
+      "sha256": "90e32b24b5c4ddd3b2b5c594a7dca442a166d2777c69d6e171e12cc86a0f1d3b",
+      "bytes": 808,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/41.tsv": {
+      "sha256": "d1726f90c2e78abd354f6ed858c7dc5e031ecc33e26b662ca8e8fac73cff6010",
+      "bytes": 1066,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/42.tsv": {
+      "sha256": "0e1d8353279b717100dad0672ef4c8402720d56d9de3073e908f93a2767cf296",
+      "bytes": 563,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/43.tsv": {
+      "sha256": "3742dead9f0aac9261812de7b6f3f0f234f0bd3eba1ead6ffd24dd05d3d1d785",
+      "bytes": 1044,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/44.tsv": {
+      "sha256": "cd7ffec2b267d10576e769ce3d9da7066449cf504dd8312663447a14898f8794",
+      "bytes": 1012,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/45.tsv": {
+      "sha256": "5687778f430484a74328c12365a7c71aed2ef8fe9be5dccf3fea38517ed18f23",
+      "bytes": 1399,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/46.tsv": {
+      "sha256": "bacca0e6b025e880b6cf5bcc687dca24759523648da517f8866f99295912cc4d",
+      "bytes": 1002,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/47.tsv": {
+      "sha256": "8eb0bbfa4cdce79945183066181d5909a6f3dbd343666d0ffaf9ae8e63aac22b",
+      "bytes": 415,
+      "records": 5
+    },
+    "v2026-12-22/Punjabi/48.tsv": {
+      "sha256": "8ae75f1b3d368b858071f4ddb47cd49d6a5f4fc2b05cd98cb2cbd82264053f07",
+      "bytes": 1304,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/49.tsv": {
+      "sha256": "ebff533af23cbe3a4e0fda955ab24d261cf4ccfb03f409f4d1bb9e8b21f8edfa",
+      "bytes": 1928,
+      "records": 21
+    },
+    "v2026-12-22/Punjabi/4a.tsv": {
+      "sha256": "893f3ead56983bbee8d7acd3aa61388d344beea073d9b34aa13328fbc2e4890d",
+      "bytes": 1255,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/4b.tsv": {
+      "sha256": "a21d8a44eddb835203a008b06fb26419612fb0644136c14b73edd37fabcdf959",
+      "bytes": 1127,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/4c.tsv": {
+      "sha256": "9bdf3b5ff0321de9fa5d2788aef225b433ac533034e8f4e1224af8dc70075082",
+      "bytes": 1577,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/4d.tsv": {
+      "sha256": "37942eaf070c03d537c0e5149cbe7e836c437f76d93c632d3d5abb9de4388a0f",
+      "bytes": 951,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/4e.tsv": {
+      "sha256": "b119d4787a636c38e0e9a3a561b03d2ac1145ce285d9ef68c73e1542e1722307",
+      "bytes": 843,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/4f.tsv": {
+      "sha256": "be44944a3c2863786b0010376ef4ba1ba7e7b70650cc1534bed243d7b11ba305",
+      "bytes": 758,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/50.tsv": {
+      "sha256": "94d4212a9bb507cb1054eb9fce1dbaf0781076e3c1725e846d50f4760d1daf14",
+      "bytes": 1438,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/51.tsv": {
+      "sha256": "ebaa7b4ceb21795f819ef05e18f008f2f7269fa60e29cdd3b7ee916f82f98e69",
+      "bytes": 2038,
+      "records": 24
+    },
+    "v2026-12-22/Punjabi/52.tsv": {
+      "sha256": "83545fbf0a5a1183c4b17c40b0b3f52a1d5657516ad11badfe64855b07147b65",
+      "bytes": 1210,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/53.tsv": {
+      "sha256": "51e3eaa4898a747c9da695faeef5e60bd3b4168e3ebc8de09c7ac8df5af257a6",
+      "bytes": 1025,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/54.tsv": {
+      "sha256": "fceb8c281a54df14d69dfcc0f89d36af186837d2a8a1818e16c22ff8b67f3c28",
+      "bytes": 1450,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/55.tsv": {
+      "sha256": "ae8cdf07f7e9a5c0baebb43dcfa59caf953f18c663164fa02b906a358bbe499b",
+      "bytes": 1150,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/56.tsv": {
+      "sha256": "1263cb0c219afccbf60de4d7a76b2cd76931ad0b4a657c6c3e2b6880d76d4754",
+      "bytes": 1570,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/57.tsv": {
+      "sha256": "1a7b9fe9e0c9006dcdde954074346d69c61d6cf9fdbb1517d39ee649b253119e",
+      "bytes": 1299,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/58.tsv": {
+      "sha256": "a91c9987bd0e5b834dab7bae41ce2fc239f27309d9c06b118c878b58d7006918",
+      "bytes": 1133,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/59.tsv": {
+      "sha256": "30c841fe38061bfc7210c6cb3a993a094b809aca2cbb39ee38f8abe9684b0ab5",
+      "bytes": 1224,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/5a.tsv": {
+      "sha256": "c7c1894755e82b64044a9774464f029df0b6bf86e89c6c1c8918135ef880699b",
+      "bytes": 767,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/5b.tsv": {
+      "sha256": "da792308f7bcaa16123292c58c76855605bce6dd1501a6ba49d87e8362ca55ac",
+      "bytes": 1054,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/5c.tsv": {
+      "sha256": "a92a3cc645b72476bbe4753ab4d87ec5df994ddb6630439cba1d7bad26b0eed1",
+      "bytes": 1038,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/5d.tsv": {
+      "sha256": "1bcc9b58da9e72bbbeaf6a7ad88fa5cfc80efc773536c489bc768bfb0cdd1e1b",
+      "bytes": 1167,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/5e.tsv": {
+      "sha256": "5a01e3e5d65771a1853aeb10f21255906dd1235ca171c0e396375c706a88a195",
+      "bytes": 634,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/5f.tsv": {
+      "sha256": "c66d18555bd1768a657bca91f8471c037fd99b623d83099684a397ce10d68d12",
+      "bytes": 909,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/60.tsv": {
+      "sha256": "d9e6df39b1557fcb05c06f9975d2596f664fd639e34a666768df4cfa40d108ca",
+      "bytes": 1410,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/61.tsv": {
+      "sha256": "ced9cd876fd8f5d76c14d7f9e6daeaf78a8e8d6b1ed8fc9e7bd7781995bad68a",
+      "bytes": 954,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/62.tsv": {
+      "sha256": "ea4b170469bc9bc753bde8128da55bc25edde29621a6575be42a663b6cc468bf",
+      "bytes": 881,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/63.tsv": {
+      "sha256": "4cb046ae033ad9c8f2c56abb5af03a0fb5d57a1af20670164d14b9d62a16e057",
+      "bytes": 639,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/64.tsv": {
+      "sha256": "8cc9d889456bd29faf75d0432ffe3fda7938ce4cba9f5f0bd2831eca0dc0d111",
+      "bytes": 1771,
+      "records": 20
+    },
+    "v2026-12-22/Punjabi/65.tsv": {
+      "sha256": "65412c33d78643f81eb8ea7148cd772839dff8ae5aa8632d24ec8786d8a64798",
+      "bytes": 688,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/66.tsv": {
+      "sha256": "81a4330f1a596c00cf1da00338ad755ecfc4b2154d13bd1dba3a98be358a754f",
+      "bytes": 1290,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/67.tsv": {
+      "sha256": "24b69af9bec8bdb669b0eb542532d48782d0f605003c557c5b049d56749d57a7",
+      "bytes": 1665,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/68.tsv": {
+      "sha256": "0181d6d3da123e11d8ba3a7f05264df9f84d6271a6bada49d431e1f64cdf3650",
+      "bytes": 966,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/69.tsv": {
+      "sha256": "179614ad3cdc100082d72bf3d386288ccdcd867cb80dc9182ee71cf2951e999c",
+      "bytes": 897,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/6a.tsv": {
+      "sha256": "02061d3f31b89204749628566bfd9c9a3e156f4ea3909493c77fa3d0e3d3dc98",
+      "bytes": 1170,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/6b.tsv": {
+      "sha256": "09ab429ef1c2c36a5e0d6276508cf96face08102793f9b8caa5b690321504d9f",
+      "bytes": 1516,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/6c.tsv": {
+      "sha256": "f1af430410c7da09ae0d6973b88f707e519e7a281f6fda6ac24c36ae68a9f8c8",
+      "bytes": 1375,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/6d.tsv": {
+      "sha256": "17a870df0fc06f1a310b2344bc63c8e74d778f1c88c51ea97d0a1685c45369bb",
+      "bytes": 882,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/6e.tsv": {
+      "sha256": "0936b36cc7d99ddad663a4d627080823484c9ebaca2b118aea6eb702c677e08d",
+      "bytes": 1528,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/6f.tsv": {
+      "sha256": "b2d795b8b5e55f590488085ff6efd8d058d8b85dfa3477e804a812e1808500b4",
+      "bytes": 1040,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/70.tsv": {
+      "sha256": "910a62a0bb2b5a9f36c286b88b3f1085dd1ee3bb2b1ce430b8f4b5527872b575",
+      "bytes": 1375,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/71.tsv": {
+      "sha256": "f8012be0fce4618915cc09ebd13af0d744008c983bfc467be2f3ea0ddcba8c11",
+      "bytes": 1073,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/72.tsv": {
+      "sha256": "df6f74d2853b3cd98cd3039c065109d92477ad5ba7a97188814dfbf5da1f289c",
+      "bytes": 949,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/73.tsv": {
+      "sha256": "ff5550e5fbe52e884e6ac464973f8cc85ac2f46d552dd4a5fe2db75a0082cb6b",
+      "bytes": 1016,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/74.tsv": {
+      "sha256": "eb30a9d45955399c01571d4c789b5a5a6f5876e58f3524a5b21dd6e6f349ce1e",
+      "bytes": 1576,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/75.tsv": {
+      "sha256": "0c747a0d138dfbef8a100f408b0069d788052140c74ab47fe0bb9dd2e5c512ff",
+      "bytes": 1009,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/76.tsv": {
+      "sha256": "ea2772e5bc42359305d129a08e2ba1b7ac3538e5c2c166772301777d6d9ef27c",
+      "bytes": 717,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/77.tsv": {
+      "sha256": "cc391cc745bded544066fba7dc2168b7826148a32ace1d5904a873c614c11463",
+      "bytes": 986,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/78.tsv": {
+      "sha256": "f28c9020ecc0a6a62daedffcea70300f8ff39321e535db2ab678658292a0e350",
+      "bytes": 983,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/79.tsv": {
+      "sha256": "5d279f37a84dc3e125c45a50592d5496df3d4fa0396557bbd418c36da831b109",
+      "bytes": 1636,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/7a.tsv": {
+      "sha256": "01c5dbbee3aacede420cce1d235d8be8439dbd634ff6451f4f54a2ac367331e3",
+      "bytes": 1422,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/7b.tsv": {
+      "sha256": "25d1e194c23dec86a9bfa949327f34c864c8b614a950eebd81e223d73cf615b2",
+      "bytes": 1083,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/7c.tsv": {
+      "sha256": "50417017a37372e7762031c44d8829f853281e37f3fde80c84c8bed43bbe375d",
+      "bytes": 715,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/7d.tsv": {
+      "sha256": "c932c9bf1ba93d0960d5bb5c3da10756807a997857744e2ee4d787ebee4d762e",
+      "bytes": 992,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/7e.tsv": {
+      "sha256": "fa66d77a395dc52b2a2eaef4add4e51f45a86ba162ec97d41f263a8c66e3a771",
+      "bytes": 1077,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/7f.tsv": {
+      "sha256": "175f90eba8d48709e55ee87557731afbca7feea7f1d102172a500d8f8f49ef20",
+      "bytes": 964,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/80.tsv": {
+      "sha256": "c93dcf414c97fc1d38259516347eda37b8b0edc472e3b9822559cc9f33b34c0a",
+      "bytes": 895,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/81.tsv": {
+      "sha256": "8a5646861c69b108f4dabae2ce8bdf4342cc44aa820c77181d6ba8c4fbceb93d",
+      "bytes": 1449,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/82.tsv": {
+      "sha256": "d7190c4bbef6bf053cf005cab1fa65cf64d7bfc9cf3c445b24ba8a0c1bf041ea",
+      "bytes": 445,
+      "records": 5
+    },
+    "v2026-12-22/Punjabi/83.tsv": {
+      "sha256": "644c6e484b0e7e27a7df651801ae79380c81afbb1a5ec21a6835a9a27b631819",
+      "bytes": 1454,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/84.tsv": {
+      "sha256": "2fad8d3df27baaf7ceb6e6d965ce21e18fd0953d583709e96c7a6f5c04344341",
+      "bytes": 1254,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/85.tsv": {
+      "sha256": "9328a281a14ea61b671971a54b0de1c30332454b954262f0e4f6705938d37ca0",
+      "bytes": 1085,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/86.tsv": {
+      "sha256": "a366615894331d649b337e0bf72490db8044649cbe0ad046991d0e8bd1e29332",
+      "bytes": 1368,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/87.tsv": {
+      "sha256": "aaf20e96f65a0e80c4a3f724d70b3c835ee52b5b9f5744af13f36eec97830eeb",
+      "bytes": 877,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/88.tsv": {
+      "sha256": "4a6aa48d1704724c06d05c5a17c357cca22b4c647bbff36b04d9e0abab66e039",
+      "bytes": 1142,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/89.tsv": {
+      "sha256": "164d56d225273f7c434f8f2334bdc853783f6f64e05a15befc3afef65f6e0140",
+      "bytes": 1335,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/8a.tsv": {
+      "sha256": "ac62d6127620544b39e64999913943d06cb5d218b3372aa4df5d458297a399d3",
+      "bytes": 1398,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/8b.tsv": {
+      "sha256": "99d529f93dfa1ea0715ffba6d64d6d00c45fd2d1148a2ff8e7fb2748c2cb8212",
+      "bytes": 1180,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/8c.tsv": {
+      "sha256": "6b09bdab5f94ae0c47f76e4bfb3bb1c4bbd4fe6cecc131fa63976594bc1ab144",
+      "bytes": 1390,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/8d.tsv": {
+      "sha256": "e275454719561bcce8840069f9b52daf66f7af0de3fe74886767679de136ee90",
+      "bytes": 1015,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/8e.tsv": {
+      "sha256": "cd5dc9779b6e32daa90640b19d8645714c0b1ded6799a9be36e6afba37b21851",
+      "bytes": 1682,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/8f.tsv": {
+      "sha256": "0c71ad3d479f4aa5d136238ac49294766575a2300b6e4ee33d8942ef90812cd7",
+      "bytes": 653,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/90.tsv": {
+      "sha256": "5c67cd6d29cc7813fbb662bd308138a8766cd6372209010ef8cbaf97b19dd4ba",
+      "bytes": 1299,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/91.tsv": {
+      "sha256": "4757acde4b6e713aa981af1bbbf2391e3950769373aa2bf7b12525526d194da7",
+      "bytes": 781,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/92.tsv": {
+      "sha256": "f62e9eb6953e0783ce01906346c9aa5b7dad5b257b068e419531dd32db0970b5",
+      "bytes": 802,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/93.tsv": {
+      "sha256": "fc00c8bea4fb8719aa2a080730b7c6ab783d37a3f15aadd2142398ebd86ad912",
+      "bytes": 1015,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/94.tsv": {
+      "sha256": "d6a56b1216dfd51cf3e273e4bafde9c5600e2429727d39a3eefa665274ffcb05",
+      "bytes": 1205,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/95.tsv": {
+      "sha256": "fa0c719e48c34f99feb587428734e34080395e66b3dce9e926e3dd7394d1c9ce",
+      "bytes": 993,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/96.tsv": {
+      "sha256": "fb7c860c51addddf4f99b997a2864de4cd880ab73171454ef5ad625324e1b35c",
+      "bytes": 769,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/97.tsv": {
+      "sha256": "ea6841999372a6cd9a66ff572cd4e9c39d1771ef74d08c1d040b4d9394519981",
+      "bytes": 726,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/98.tsv": {
+      "sha256": "d9a2c8abfb6954a35067bd22afca4d9b36eec232a051d4214d5af3750f7efe7c",
+      "bytes": 945,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/99.tsv": {
+      "sha256": "1ed0d65e8d5f3b1f9b31236e4e694a20579e08227fc50cf7ca5d33e4bf355323",
+      "bytes": 1312,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/9a.tsv": {
+      "sha256": "d0839e675e657392ebb14c13a1600f75b98cc959bce048414f267268c3dbfa08",
+      "bytes": 748,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/9b.tsv": {
+      "sha256": "073118474d8fe51edf812387aa88f3eb2be1979e96dcd604f588c45b608e3dff",
+      "bytes": 1565,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/9c.tsv": {
+      "sha256": "d36b601cac44435b40ed3071bb37c5683f4ba08f6be05405c350974c10b091af",
+      "bytes": 821,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/9d.tsv": {
+      "sha256": "150ac2f222da9551d2933e32d0dec5ae42c40c7f554578c5a69763f89cc9dd83",
+      "bytes": 1197,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/9e.tsv": {
+      "sha256": "a6f939903b8a0009880a8b1382dc79dde0733f31daac4c5e4c78374c035dadf2",
+      "bytes": 949,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/9f.tsv": {
+      "sha256": "d83f7b793bafa6e6cc456b734ac72b20d04f5911a263e2a342184e239757b4e1",
+      "bytes": 1868,
+      "records": 21
+    },
+    "v2026-12-22/Punjabi/a0.tsv": {
+      "sha256": "0e311e82e5d7d50d5bf0e6c53dc80b7d524dd3bfc40c5a61265bff8d6617d881",
+      "bytes": 965,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/a1.tsv": {
+      "sha256": "bed74a4db84715bcd01ca8315da06917405bbd619133fb83ca562510cc0b0d59",
+      "bytes": 763,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/a2.tsv": {
+      "sha256": "136af2385b0391b06d335f165560594fa13cbc94c3fac6487d7c59d1c861cd8c",
+      "bytes": 853,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/a3.tsv": {
+      "sha256": "28f91581062570a681104a33a4e7669722fbe4b8f1fed7de338474aee9866c62",
+      "bytes": 1136,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/a4.tsv": {
+      "sha256": "7d3277b070ae563c84e506cf5bf2bed7cbc3dd0e39c24e508a332bde770070be",
+      "bytes": 1436,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/a5.tsv": {
+      "sha256": "a42203268ecd7745b374fcd2b014a7cae4a88d187e6dcc2ffff67fd8ab944c32",
+      "bytes": 1059,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/a6.tsv": {
+      "sha256": "0a3673589745a5a35d675a978b0a162bc001aeb5945a1296cca46ff1f1588eb3",
+      "bytes": 1233,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/a7.tsv": {
+      "sha256": "e1b490e99134112cc84195bae510f4cc6c0fbc287821dabc5e899f259ab42e17",
+      "bytes": 607,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/a8.tsv": {
+      "sha256": "ffb3cfb815c9987e94e6d79feefce20e5855a9e9fa466cdb2fd3bbd55a461213",
+      "bytes": 601,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/a9.tsv": {
+      "sha256": "c0ef747b4a2ee4cb4a1e75baa9f182118817c556111ab2684a8dcc6e3cde0895",
+      "bytes": 874,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/aa.tsv": {
+      "sha256": "c288d887782d63f35b0328397e09ee424965096654539262fd231769ad696c34",
+      "bytes": 963,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/ab.tsv": {
+      "sha256": "f4a38ad8bc16ed64e07dfe13e156f805907f1ff5de2425b1d02154776a2e05d0",
+      "bytes": 1295,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/ac.tsv": {
+      "sha256": "5880060b74ab571b614dbbbe0a3692d07d38a677d5b10f59e3024c2de1d6ffa8",
+      "bytes": 1140,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/ad.tsv": {
+      "sha256": "1b0c4d33361d02157260b12479e1a50b06e4b2b92d54f6d7707d0f34182a9ef6",
+      "bytes": 1226,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/ae.tsv": {
+      "sha256": "624482e9a958a9dfa566b55327e44b527ad7b54eb2b72ddce00369ffe3a7b39b",
+      "bytes": 1105,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/af.tsv": {
+      "sha256": "da451c3e334df0cf7042921241adbc71db7918c55085b8125b63c54e34d8843a",
+      "bytes": 1173,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/b0.tsv": {
+      "sha256": "12e1a3c0c84e1919fca5fe4581e5c7849b9fdc161aace4431d13e7fd54badb02",
+      "bytes": 1392,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/b1.tsv": {
+      "sha256": "2b52089b549f78905930d5c9be68eefb46e74f5b5dedd5c6af331c81493027ed",
+      "bytes": 1391,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/b2.tsv": {
+      "sha256": "437ec29504ba81f8349f21f8387aa79425739738456bb232de52767db91a0918",
+      "bytes": 1231,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/b3.tsv": {
+      "sha256": "64e98e62431b9a72f6357144c4fb405f43381f71cb0f3610aee28300acb272ff",
+      "bytes": 777,
+      "records": 9
+    },
+    "v2026-12-22/Punjabi/b4.tsv": {
+      "sha256": "c64c2bef7f1f064ec40b5f1ebbd7bdcea4bcf080d285bf57595589bf4069b2f3",
+      "bytes": 712,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/b5.tsv": {
+      "sha256": "4beef1755a04ed29ecb96711f98efa75bd277d78cdde39675523e53bb146e133",
+      "bytes": 1329,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/b6.tsv": {
+      "sha256": "8e6a218417a733bc1ef5e495a5f5dbf6c16ab2c2d90f7dfa0a440af23d78dd6d",
+      "bytes": 1033,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/b7.tsv": {
+      "sha256": "8f3f2fa6a293f8db134758ad5d02da82783bc00882e8a3c69a86c82fe7e22e02",
+      "bytes": 933,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/b8.tsv": {
+      "sha256": "3dcd3c37da000806daae24c192f99aed60d1aee1b812b3d6d4d15836acc6ed9b",
+      "bytes": 726,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/b9.tsv": {
+      "sha256": "692dd07ce47cee961db45aa441ccebd3db15b3a916f888f045ea462952d90176",
+      "bytes": 1692,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/ba.tsv": {
+      "sha256": "58506a34dba3b9f4d648fad1d5593086d87c38633a4d9fd6d5181d727bec8da2",
+      "bytes": 984,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/bb.tsv": {
+      "sha256": "2a5945df74078f694337ee04422c8482837c411d8140150119d5d5722fbba8a9",
+      "bytes": 1671,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/bc.tsv": {
+      "sha256": "cee8d5fe2f47a65fc0513776717f3accaf156dc334a099e06c92b279a6b0ddeb",
+      "bytes": 1322,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/bd.tsv": {
+      "sha256": "29251a0115a4571c19764f48c2c7c88f1c15448066fc5d14c9a414802b037fae",
+      "bytes": 962,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/be.tsv": {
+      "sha256": "4c3c7ab8a5eaea8f33051e0eca06c388ed056c16cc9c689ba087b57e479a055b",
+      "bytes": 1032,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/bf.tsv": {
+      "sha256": "896f20fac896799480eac43be54fe754370e28dfbea9a9c34670c32167d454e0",
+      "bytes": 633,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/c0.tsv": {
+      "sha256": "ef429c0781f702fbb09365502b0082ea9487bcc719fd021cd83564f25debf6c5",
+      "bytes": 1629,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/c1.tsv": {
+      "sha256": "e1c8c84949812dc37561f5d7be21b34448b503a7c085e3777f64a95ce548d9a3",
+      "bytes": 1407,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/c2.tsv": {
+      "sha256": "8f898561df03efddf69616e0dfb27e4290c46389df3a9eea588e15ccc3bf5816",
+      "bytes": 1035,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/c3.tsv": {
+      "sha256": "e7303abdc9fb31af2603bb90d23d3b35293ae9af8775a33551e6cbea6a4e930d",
+      "bytes": 1335,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/c4.tsv": {
+      "sha256": "aa0039090de7c48c1a4bec8ebbdd43e4785e63ee86a8bd8733215e93af33dc93",
+      "bytes": 1552,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/c5.tsv": {
+      "sha256": "d2dfe9520b1b3646679c50799213d2c60931b7319bb6b75311a52ea290d32770",
+      "bytes": 1476,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/c6.tsv": {
+      "sha256": "513e9f32e4d81a91a10924f0265be379cc7231ad7db977d530e3ce2b573ae7df",
+      "bytes": 1642,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/c7.tsv": {
+      "sha256": "105368cefa0ff195011f90749d15a6f1d701ebca4c81bb668cc2dc7b2a825316",
+      "bytes": 934,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/c8.tsv": {
+      "sha256": "9a192bd4315570428f3e97c0c90c9ad33dfe272a28ac249a37a2af4237694d15",
+      "bytes": 538,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/c9.tsv": {
+      "sha256": "cb059d5966975a7d7949f6fa5d514653d50469872e383007d68ee89929924081",
+      "bytes": 1139,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/ca.tsv": {
+      "sha256": "0355bdfd3065a94b1191d650646f775f73954b57723edb0bf32bec96561ffcf6",
+      "bytes": 883,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/cb.tsv": {
+      "sha256": "440fe76216aacb0320d2b4ad420fa243ca1445b1b6a44204baf4f329ca18ba5a",
+      "bytes": 843,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/cc.tsv": {
+      "sha256": "15d52fadf4523284d3cc75935dba8c98be72cf56cdd30b3eda8ac43c10b47e3e",
+      "bytes": 1483,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/cd.tsv": {
+      "sha256": "4e4d76c4a2546d4ac8decf9d73c94fa87ffa6cf37dc7513ae45a56d782125e94",
+      "bytes": 1064,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/ce.tsv": {
+      "sha256": "35ce80e41211a3439c9a20486f4904ffff74a3f49fc2bf9baf7ac80b9e73b7f9",
+      "bytes": 1382,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/cf.tsv": {
+      "sha256": "f255e97fe97f70850596b1dd0facbeeb3b8c270c605481902f24426296a8805f",
+      "bytes": 904,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/d0.tsv": {
+      "sha256": "cecedd10508497d28e0a0f1de347b9ac3314ce973a84ee7ec02839a5372507cd",
+      "bytes": 1103,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/d1.tsv": {
+      "sha256": "fa1a59f1c97dfe346c7b0f2264712f467767ed48d2141316f87d99ff55f2cf4a",
+      "bytes": 993,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/d2.tsv": {
+      "sha256": "7dcfbb89ab2a7b38a526018abe29a4700a9970bea44971532b2cb11336f5101a",
+      "bytes": 1174,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/d3.tsv": {
+      "sha256": "828640eb536935457af12af8ed958afdff62891ce3f99863954e807c084b1ae0",
+      "bytes": 1219,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/d4.tsv": {
+      "sha256": "d6f5a60678026c83b9de1cb0c448f5cde23bdf89de6784d1768cf91f7d2b5ee4",
+      "bytes": 467,
+      "records": 5
+    },
+    "v2026-12-22/Punjabi/d5.tsv": {
+      "sha256": "42ad6bdb8e96ae652804080d42523c0cf63aa2d8b1c407a0d465768198d26e72",
+      "bytes": 1277,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/d6.tsv": {
+      "sha256": "89d8f799a2e7ab1159e6856922d6ba4e3d469c79c070a080b5b8f4f5a9561f29",
+      "bytes": 910,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/d7.tsv": {
+      "sha256": "ad14eb05ac1c597904223825a6ba4914bed21fb7a4539e5841a2a97a96ff1a8c",
+      "bytes": 1074,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/d8.tsv": {
+      "sha256": "f693f3891405b6f901a421031dbbdc3eabb461e5fda887e9a89bef60cff8d307",
+      "bytes": 1576,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/d9.tsv": {
+      "sha256": "17c928389446a4acd2a666697a449936cfcc1ed15097f23ea28defe41adfdfb8",
+      "bytes": 1430,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/da.tsv": {
+      "sha256": "aba53b59561ff5cd99b08b533650ee84134724451ca21db0e96bb89e011cbae8",
+      "bytes": 1427,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/db.tsv": {
+      "sha256": "6728c4c861a95a8e3c60e38a3407066f9e6d8eda061cc8cd4ce4a598fc84c7e0",
+      "bytes": 1030,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/dc.tsv": {
+      "sha256": "b8dd4527c225aaa5c9f9693121f52d2efa09949c10fe21683a5f9dd5459aabb0",
+      "bytes": 1440,
+      "records": 16
+    },
+    "v2026-12-22/Punjabi/dd.tsv": {
+      "sha256": "347a829bfa37a8eb8364ff424975625cbd20b1376500b3d9a499f1745a716c45",
+      "bytes": 635,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/de.tsv": {
+      "sha256": "a71dc71c8a397d861e2c55d85b53175ea5234104e3f0d541edeb1d03ed4f9c66",
+      "bytes": 1516,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/df.tsv": {
+      "sha256": "646e4fad704593a679a9b12e22f663f720b8237a5727cd1bbcfbc70634663b49",
+      "bytes": 1462,
+      "records": 17
+    },
+    "v2026-12-22/Punjabi/e0.tsv": {
+      "sha256": "690dcffe94c40ffecf9b3fff6825a67e4f6f6ccc0e8bf0c219cb544e3b2593be",
+      "bytes": 837,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/e1.tsv": {
+      "sha256": "0f2e41562ea7cbab4cd3132d0589d07ec54fd5ae0bb57c0bcbbb988fb49a4ee9",
+      "bytes": 1351,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/e2.tsv": {
+      "sha256": "73c11709ee2e0b219eedadfb8da883bb381fc25e8448c55ed09902fee12e2c96",
+      "bytes": 2036,
+      "records": 24
+    },
+    "v2026-12-22/Punjabi/e3.tsv": {
+      "sha256": "e575ca4a799fa100ff8edc124d77a4217e32ab5b9b9e125b98b93f2525a3f940",
+      "bytes": 1623,
+      "records": 18
+    },
+    "v2026-12-22/Punjabi/e4.tsv": {
+      "sha256": "2a735bc82114d8b44cac5e149f33c5eefe097651d75accd6268d1e24a5fcadf5",
+      "bytes": 1810,
+      "records": 21
+    },
+    "v2026-12-22/Punjabi/e5.tsv": {
+      "sha256": "a54b8bc87615058b542aa0b2e1ccb6e3a07ba9c1ca6bafd421720f3ea01286e9",
+      "bytes": 1217,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/e6.tsv": {
+      "sha256": "db2e5bc16ff864d383ab076be5ad07097e0956fc897d3943834c7370e143b1ad",
+      "bytes": 1678,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/e7.tsv": {
+      "sha256": "83b319126a5ed8426f934166f367d34060ab54c525508c8646124afce2d28022",
+      "bytes": 977,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/e8.tsv": {
+      "sha256": "f97fca8481f779df71ebd50b25db828ab1b9c9cdd7ff31956d3a22d80f6d7847",
+      "bytes": 887,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/e9.tsv": {
+      "sha256": "e9eae10e92e9a86a2503f10362112f5600ec81149813ad0de98e02723ad92b7f",
+      "bytes": 928,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/ea.tsv": {
+      "sha256": "fd505a631c2d405cf2d96c924573fe2b47d3d510af1d7753f0377c4ed671ec0a",
+      "bytes": 1248,
+      "records": 14
+    },
+    "v2026-12-22/Punjabi/eb.tsv": {
+      "sha256": "cb8f38329d18599e3524a1020310f1334115ba6708cc04756cfb600d3f0476f4",
+      "bytes": 720,
+      "records": 8
+    },
+    "v2026-12-22/Punjabi/ec.tsv": {
+      "sha256": "eee9d9593dd88f7be6235293040ea9ab091785a2daaf8712acf1d478d1e953fe",
+      "bytes": 862,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/ed.tsv": {
+      "sha256": "a8102b3c4dee310b7d9b39ff7187766052e7e0e5d737e6dc48c2f18098288bbe",
+      "bytes": 1400,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/ee.tsv": {
+      "sha256": "faedc9759a5059085e2bda433ac5dcd726d3e9f47b95a67b61509a4b084823ca",
+      "bytes": 2148,
+      "records": 24
+    },
+    "v2026-12-22/Punjabi/ef.tsv": {
+      "sha256": "2b326776c518154a067f187739885c5e81a42b48196f1f73075e437f554f0581",
+      "bytes": 991,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/f0.tsv": {
+      "sha256": "9c4949c83bb80658997a90c46e7d2cc7579b1f047f885da43ed165d22d4a52bc",
+      "bytes": 1109,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/f1.tsv": {
+      "sha256": "151ee79717df25cc7b7351e79f962234a5af3126afcd19caa969c61a9daa2074",
+      "bytes": 1148,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/f2.tsv": {
+      "sha256": "aa770246036d9181dfd6278a82c519ca07ce84bdaee47b2f0547b9e72abd3d4d",
+      "bytes": 1305,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/f3.tsv": {
+      "sha256": "d811d4d1368bad3aaad3a6a16166e3199b0923789eb62e733ea0686a6a344e1e",
+      "bytes": 950,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/f4.tsv": {
+      "sha256": "02a07e9d18b3e5c1aa6fa8699e9d9a3ec48636809a76f53f6b365eba4e05f970",
+      "bytes": 1308,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/f5.tsv": {
+      "sha256": "66e83a2652385fd186386ad8b3a38e0583a65e30eca140f7f77aa7ff211bf9e9",
+      "bytes": 992,
+      "records": 11
+    },
+    "v2026-12-22/Punjabi/f6.tsv": {
+      "sha256": "c25c5d6660c4f848d76dd485c73e626e2084f4549461e7d620adb447ff1a2250",
+      "bytes": 904,
+      "records": 10
+    },
+    "v2026-12-22/Punjabi/f7.tsv": {
+      "sha256": "0fccaf854f06fd3a469d0fc74ecfbaa0dabe3dc300cb6b88463379b8a7b34493",
+      "bytes": 1058,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/f8.tsv": {
+      "sha256": "f051f9d3ec9304c28362bfcbe8ee02649ab5c6057e1178a30550dfc1c75983a2",
+      "bytes": 1084,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/f9.tsv": {
+      "sha256": "1fb0d3e9deaa6c1e40c8a7985e7da34235a7cee8762798aa10ebab355a1ada86",
+      "bytes": 1669,
+      "records": 19
+    },
+    "v2026-12-22/Punjabi/fa.tsv": {
+      "sha256": "2a4b85bdac82ff1d5a192b475ad26380f236b0b5f56557bb1b266f340cc726b5",
+      "bytes": 1413,
+      "records": 15
+    },
+    "v2026-12-22/Punjabi/fb.tsv": {
+      "sha256": "2368cf3eda05ca17816956974a08a146d5fe8458b02502cd116b04519e816dd1",
+      "bytes": 615,
+      "records": 7
+    },
+    "v2026-12-22/Punjabi/fc.tsv": {
+      "sha256": "56e7f0518422586d9659020c8076cbf36cbf6e7e353d4b084c4c3c13efb41378",
+      "bytes": 1047,
+      "records": 12
+    },
+    "v2026-12-22/Punjabi/fd.tsv": {
+      "sha256": "5127fa89af8d4d9ac844be39a2f338b770b3cb2f2cc49fa8285fec4414400968",
+      "bytes": 573,
+      "records": 6
+    },
+    "v2026-12-22/Punjabi/fe.tsv": {
+      "sha256": "7c6a20907347c905ca95482a6c037fcf9c3e74a92037cce126965656a53dfceb",
+      "bytes": 1202,
+      "records": 13
+    },
+    "v2026-12-22/Punjabi/ff.tsv": {
+      "sha256": "cd7c363072de3d736a58a8c676e9f3e9b6ee3ae730cdc435fef9cda3af1baf5b",
+      "bytes": 910,
+      "records": 10
+    },
+    "v2026-12-22/Urdu/00.tsv": {
+      "sha256": "71386aa1bf8465911ec1707bf787e06067bd478a71e72d9b0180a8735d98a7cb",
+      "bytes": 6809,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/01.tsv": {
+      "sha256": "3d29515cd7d2c7da018bf284733487b4169d139794146557b505f26af5fa8efc",
+      "bytes": 6822,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/02.tsv": {
+      "sha256": "322a36db1c68b2e882f10a17f143185825bdb06d1ae69186a9d2d27122a4ae3b",
+      "bytes": 6575,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/03.tsv": {
+      "sha256": "e546a9d421ad716384c0ebf85151009a683e20aff4999e6eaa123c16d2996b93",
+      "bytes": 6590,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/04.tsv": {
+      "sha256": "482a7ddaa2e512295f08d6acd4e033a699172c40304beb02567b7d81ff4bf2de",
+      "bytes": 5791,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/05.tsv": {
+      "sha256": "4890f688eb6bb42f1fb3d62d8ba114cd63418183806a21e12e11ae2f36e24ae0",
+      "bytes": 6610,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/06.tsv": {
+      "sha256": "88bd11e385adc7c67223496a810c0cf9ee1114412b3b016f32a9c27a3e0e2f34",
+      "bytes": 8397,
+      "records": 118
+    },
+    "v2026-12-22/Urdu/07.tsv": {
+      "sha256": "41d56a05d6d1502cc2c903e3fa50f74f92382e9df286015d7f4e3e196dbf19be",
+      "bytes": 5559,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/08.tsv": {
+      "sha256": "c867d08c8d1ad0121f89087bca25b0b06c4bad9b323aa2e144516e1473e75592",
+      "bytes": 6171,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/09.tsv": {
+      "sha256": "cf18c227e6dbf45049602656e811b9bc3654cfa0eaba20a97e70c2a7eb2f6b3c",
+      "bytes": 6287,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/0a.tsv": {
+      "sha256": "9137bf7e8f7e8eed72f7151b708d274d54e0ecef8b5122f7ad5291b57c7246dd",
+      "bytes": 6656,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/0b.tsv": {
+      "sha256": "9f2d210fb10e51483e5643b9981337cc604accc91b19b8745f3d0fde9a57629f",
+      "bytes": 6156,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/0c.tsv": {
+      "sha256": "eab250a3b620de8b5c5518a7a4d7f292e652711fcdfd488926cf0a4e549f4375",
+      "bytes": 6930,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/0d.tsv": {
+      "sha256": "9fc79d658f507fb2d06c73fd3922960c6002a917a633467a30861e94ce4e0fed",
+      "bytes": 7052,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/0e.tsv": {
+      "sha256": "36cf3d0cf66a8bfab603cb45d55c83f2a11e6909214ec3c733f29d23d47a9044",
+      "bytes": 7586,
+      "records": 104
+    },
+    "v2026-12-22/Urdu/0f.tsv": {
+      "sha256": "57555837d9948c3a69389ad4b1a5c7e4d7413ae9143793bf3fdb73423f3bfdf7",
+      "bytes": 5729,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/10.tsv": {
+      "sha256": "ab1c9eb9d16f48c9613c1c78fd1055fceea8dde3a25bfe730c074e0786f33314",
+      "bytes": 6581,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/11.tsv": {
+      "sha256": "419011d9af1bd8c410d562152cebf1f08a53be6f733f4cca12aa18254e4803cf",
+      "bytes": 5443,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/12.tsv": {
+      "sha256": "da49000f4779c6fe58099ae417cadfdf272063613361c87ecf96b9d883161e57",
+      "bytes": 5240,
+      "records": 73
+    },
+    "v2026-12-22/Urdu/13.tsv": {
+      "sha256": "1b88b4758a9ac09d2cc59037d2f22abc1e69854632c9f9bb3b083336a0543153",
+      "bytes": 6517,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/14.tsv": {
+      "sha256": "e8e8d619ac39c239c72f4d66dd34b9e24b3f3d2b80272655b26045b5e4407de4",
+      "bytes": 5523,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/15.tsv": {
+      "sha256": "469bc8cb37cc66e5a5e8761f9c36b731a1c196909502229fe7690595a04866fb",
+      "bytes": 6748,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/16.tsv": {
+      "sha256": "a7c7b0445407f4639ddcf1442b734759f19cc8c2e593beb059be635d453868aa",
+      "bytes": 6741,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/17.tsv": {
+      "sha256": "a66833246c468cb230c5dc22c5352d8b9efee42ef788d10a1e24018b57bfebd8",
+      "bytes": 6628,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/18.tsv": {
+      "sha256": "d1071651fa93bef1b233bd3930dd2d4aab844a8127f5466bf572e45d030eed21",
+      "bytes": 5299,
+      "records": 73
+    },
+    "v2026-12-22/Urdu/19.tsv": {
+      "sha256": "3f75bbedd89ca462f41f7f2086289e81407a78a978c5d96565f26948997f5fc9",
+      "bytes": 6560,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/1a.tsv": {
+      "sha256": "f4038909b450ae3b7284d2e9428cd1b4952f7d1fbbc010d2278b020c0288f04a",
+      "bytes": 7041,
+      "records": 98
+    },
+    "v2026-12-22/Urdu/1b.tsv": {
+      "sha256": "639f9e99f87c0b722b26d6330fe1de7fddea8732253ee5fe03c4f77070b618eb",
+      "bytes": 5570,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/1c.tsv": {
+      "sha256": "e445ce7e94bf5d4c97c44c52a440204a68fcbfec7dfbb42de57a649dfe582441",
+      "bytes": 4681,
+      "records": 65
+    },
+    "v2026-12-22/Urdu/1d.tsv": {
+      "sha256": "e589ee71fafd30fa14d446ae8913a1f31965762fd0f875bd5c488a31b823ed24",
+      "bytes": 5586,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/1e.tsv": {
+      "sha256": "98ea2f824521d653581b1df3afe3521bdfeb0570cca2960d5eb44654eaa7d673",
+      "bytes": 5241,
+      "records": 73
+    },
+    "v2026-12-22/Urdu/1f.tsv": {
+      "sha256": "5d49f6932e5cdcefe3e1debbb4978ec0b3a9f0bd19f1be4e6849e704d7c38f79",
+      "bytes": 6219,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/20.tsv": {
+      "sha256": "82969c4c138d896e951bc1795eed3000b8e84df7564548198f7d914f0fd965c2",
+      "bytes": 5864,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/21.tsv": {
+      "sha256": "e491247fd6e938a10b0fb52b58e5d211160aac67912589e68bd66bd33911138b",
+      "bytes": 7661,
+      "records": 106
+    },
+    "v2026-12-22/Urdu/22.tsv": {
+      "sha256": "fa3df8851abb6c5477cf94ee875094a1c9800cfbb8d1457ff0367be88a55bf14",
+      "bytes": 6701,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/23.tsv": {
+      "sha256": "f0ffa905c0cae5a503814a51ec69108e0eacea3ef76b7f34f12949c5d330550e",
+      "bytes": 6350,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/24.tsv": {
+      "sha256": "ea86f5800e4ec9d868024fdd9af21f30263fc177db71333667f6892040263c70",
+      "bytes": 7222,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/25.tsv": {
+      "sha256": "9e36cecde43ee388009cf85bc965a3c70b0d1150d8273de9d3893690e1ed4927",
+      "bytes": 6499,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/26.tsv": {
+      "sha256": "ba856bdb749b37b6ec8b090e6361174cbc5ac6baf1acd744b446920a8e6bbd21",
+      "bytes": 5357,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/27.tsv": {
+      "sha256": "4dccfd2d1b4828450bf49d0f23933d84bdd1cdaa21c8334a139df585d7a70bbc",
+      "bytes": 6393,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/28.tsv": {
+      "sha256": "a8dfed824afd60fbda589f58989344e0dedf814cca02c80f537faa3312b81de6",
+      "bytes": 6881,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/29.tsv": {
+      "sha256": "e9d009684368b34e654ba12a6ed759a7255360d9898b410d06318d7a55c4872e",
+      "bytes": 7021,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/2a.tsv": {
+      "sha256": "14ebc03a54b5249e827faf9e03abf5aa0e517a25208623459ce299b8e5978045",
+      "bytes": 6456,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/2b.tsv": {
+      "sha256": "0bd36dbc77e1227d793c538f593d6fbf9f19f986ec9f35113643433775e7484c",
+      "bytes": 5819,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/2c.tsv": {
+      "sha256": "d034ef262e694f81d909c77e8d58b1ae711171c2eae3785c58bef7856e43506a",
+      "bytes": 5844,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/2d.tsv": {
+      "sha256": "48dfb66997b6ed2c4f63d5c9dc08f871fb953f73bad9cc775b3f782629d93f79",
+      "bytes": 6283,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/2e.tsv": {
+      "sha256": "197dcf609fdff3f8eec0e40ef4b1ce6e5718809aebdc044777d50e3407cf0fb5",
+      "bytes": 6685,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/2f.tsv": {
+      "sha256": "c8443ce93e705c472dbae20bdf1f0cc8ec99a0193e4850537aa0300b8db4ed09",
+      "bytes": 7382,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/30.tsv": {
+      "sha256": "3a0b5759bdeb696b50ba7fdcaf1ebebe1a0de86a0c8b1af43adc7b4863b4e321",
+      "bytes": 5844,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/31.tsv": {
+      "sha256": "23490a8d74c8a7a5938de0caa0f9919a19191a7ae63457af338f4a930a3ac5b7",
+      "bytes": 6993,
+      "records": 98
+    },
+    "v2026-12-22/Urdu/32.tsv": {
+      "sha256": "dc57a3c05b886ca8b52589c24035e3f481e93101958e56f738b2a3fce6f52d1f",
+      "bytes": 6705,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/33.tsv": {
+      "sha256": "22bc9b590d4682f8b86adeeb17a8b3460a3c7e5f8231bb32ec95a6fe07264629",
+      "bytes": 6173,
+      "records": 85
+    },
+    "v2026-12-22/Urdu/34.tsv": {
+      "sha256": "447d4e8f5a5683405dfeca1dee1944fb867a0b770e08dbe6e4419df585711d44",
+      "bytes": 5636,
+      "records": 79
+    },
+    "v2026-12-22/Urdu/35.tsv": {
+      "sha256": "8dcac319c791060a825143a37e52f35314a914c9d140bc3d7c7db2a486f59d1c",
+      "bytes": 6490,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/36.tsv": {
+      "sha256": "b492c323a54d92675ec6b3589c9fe4fcc0d89a37b77e59b8e8cd5d8c66a99673",
+      "bytes": 5260,
+      "records": 72
+    },
+    "v2026-12-22/Urdu/37.tsv": {
+      "sha256": "154fe17efeb30a0ca894b340a9a5246ce1cb224244ec1e7986200a5b065a8a58",
+      "bytes": 8275,
+      "records": 113
+    },
+    "v2026-12-22/Urdu/38.tsv": {
+      "sha256": "83af934f11221b6d0720c6848b772e7be8f97dd8ce7451c03efc74b0dc7b9fa3",
+      "bytes": 5699,
+      "records": 78
+    },
+    "v2026-12-22/Urdu/39.tsv": {
+      "sha256": "c5c3513b67d555ee8e3dda73d1c7bb2cdad29ae929a31563dcaba5e2224272f1",
+      "bytes": 5282,
+      "records": 73
+    },
+    "v2026-12-22/Urdu/3a.tsv": {
+      "sha256": "004b3ada3babadc356cc8d669afbfea7a561465f4bc55888f9e0aae0ba5733d0",
+      "bytes": 7101,
+      "records": 98
+    },
+    "v2026-12-22/Urdu/3b.tsv": {
+      "sha256": "6e6c131404dcbb52b6cf425ffd21c1847801178dd1420b0e086aa877d801b89d",
+      "bytes": 6758,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/3c.tsv": {
+      "sha256": "7ce53aad16b3c652ef091de899bd41af1aab182d39e87e92685e38150f0bb517",
+      "bytes": 7119,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/3d.tsv": {
+      "sha256": "4bf7193fcddd6c8ec0c50d058e383d18d4c54f7b17d3d36855f367be8eb76a48",
+      "bytes": 5301,
+      "records": 73
+    },
+    "v2026-12-22/Urdu/3e.tsv": {
+      "sha256": "c0ae6eac93e5e8e0681c88dab973f562110476fa233c005c155df7513705fc13",
+      "bytes": 6128,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/3f.tsv": {
+      "sha256": "8a5c3ccd0da695d417b8e5ce1610f880c88ab87df4b0cfc31469ee811b9ee392",
+      "bytes": 5436,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/40.tsv": {
+      "sha256": "3aa442f41c1a199838070a1b7bb85e4ec698746412300beeed50188848df54b5",
+      "bytes": 6400,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/41.tsv": {
+      "sha256": "0ce0d30fc9b1dbec15c21c6101641c766aa4b55ecccd793a7b9420b419bd200a",
+      "bytes": 5336,
+      "records": 74
+    },
+    "v2026-12-22/Urdu/42.tsv": {
+      "sha256": "96a7e791fb904b16240a613b163b54c5d9b538df0f2e825d7101bad21f2013d5",
+      "bytes": 6280,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/43.tsv": {
+      "sha256": "2b9fc941062c820073debed31e789c5ec686dd6a6ee4b85ab4c024a8c54dcddb",
+      "bytes": 7684,
+      "records": 107
+    },
+    "v2026-12-22/Urdu/44.tsv": {
+      "sha256": "96508ad8da05d291cb2d6226e4e5fca84d8abdedb28c553adffa15656ebb920e",
+      "bytes": 6670,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/45.tsv": {
+      "sha256": "5413aee036c52a3a5e07d831c9c4e8df7831931ce27772c43f98119eadd780e6",
+      "bytes": 6402,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/46.tsv": {
+      "sha256": "d995bcae416f6be965ce825af971954ef47b511841968a0e75d8575938712079",
+      "bytes": 7190,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/47.tsv": {
+      "sha256": "3ab74469ea1061fd68001385eb8b3c9116ce49f349374c5de890499fd829bb06",
+      "bytes": 6962,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/48.tsv": {
+      "sha256": "f99d5fdefa8697a6f3ae77db0d13a93a1c02184b7a7f83f4d360000e2d5e1bb1",
+      "bytes": 7411,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/49.tsv": {
+      "sha256": "58a2858f8c353f912969dce6789668a3c39bae7647f74d0f1170a888f178e531",
+      "bytes": 6004,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/4a.tsv": {
+      "sha256": "f308c474ffb5ac012e8c014fa6b1004d79135b080bcde96dd15c799484abfd94",
+      "bytes": 7628,
+      "records": 106
+    },
+    "v2026-12-22/Urdu/4b.tsv": {
+      "sha256": "e685f32f1bb56988898e44c83c5e3b42711f43acc354141c408e203c17974519",
+      "bytes": 5791,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/4c.tsv": {
+      "sha256": "f15d7ea96334f74adf0baf5ed5d9d8a25458ed0ba96952dded33938e8cbb6963",
+      "bytes": 7527,
+      "records": 104
+    },
+    "v2026-12-22/Urdu/4d.tsv": {
+      "sha256": "2a9d7207aa9af9e584b41a95f7fae8d61ef20315f8b8677991ff27a45f901013",
+      "bytes": 6649,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/4e.tsv": {
+      "sha256": "0b14809efa9dfdbdf2d812973e5a79d441fb5d38c60becbfbe50ecf959544ebe",
+      "bytes": 6520,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/4f.tsv": {
+      "sha256": "99f311af92b7ed7cc2d09b73bec76ab30b45e2be43fc7dc3a346eb962f5380ab",
+      "bytes": 6715,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/50.tsv": {
+      "sha256": "c10f4007b26292676ba58b4614e2ccd726df27ba2a9788325eb1d9d9df621206",
+      "bytes": 6695,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/51.tsv": {
+      "sha256": "06692753379ff92127dd092ebc6bbec315cdab205d807a0894efaa9595652b9d",
+      "bytes": 6399,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/52.tsv": {
+      "sha256": "f3e01ecc97df3fb61ff5b1de9225c494139b9fd02504daf2861b6a8d710f5b9c",
+      "bytes": 6116,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/53.tsv": {
+      "sha256": "275764a88d3e21c6bd8f188eea7d4b35f3f317dd4d353ced38bbdefbc29f2593",
+      "bytes": 5231,
+      "records": 74
+    },
+    "v2026-12-22/Urdu/54.tsv": {
+      "sha256": "fc77898a5355eeaaf8ea0e6d5b54bbacc7223234f5933c869d1b58cef6dc7663",
+      "bytes": 6477,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/55.tsv": {
+      "sha256": "f7684bc63e64b531bd1abec75c59b2aa8185336d8c80494325faf5b42ba3b24b",
+      "bytes": 6465,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/56.tsv": {
+      "sha256": "97cd78f65f5a78e28bcb3ad3c2a93f1148c27d55cf3f3790ae6ec868998bf0f7",
+      "bytes": 7330,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/57.tsv": {
+      "sha256": "aa79181825eaeae82019e31b524e46b9d895fa42f4d6d5f53cc0b6a295d261e7",
+      "bytes": 6355,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/58.tsv": {
+      "sha256": "d4095f4259db7a906c076a78111c38bbc6b385ace13bc680a9e2e62f4e9f867a",
+      "bytes": 4893,
+      "records": 67
+    },
+    "v2026-12-22/Urdu/59.tsv": {
+      "sha256": "a63a657a1bc74bf24d39a2113a407cf8e86c51dbc9e2d7ff0fa3584af6781bfe",
+      "bytes": 8304,
+      "records": 114
+    },
+    "v2026-12-22/Urdu/5a.tsv": {
+      "sha256": "01b252584bf9262628fb6b86d215a1ed31413d8c674aee2ebe5f754c7392ad8e",
+      "bytes": 6065,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/5b.tsv": {
+      "sha256": "4bab718d936c7c51cfea5385117da9b514b86833a8d5e758b8bc6607a3fac90c",
+      "bytes": 5632,
+      "records": 78
+    },
+    "v2026-12-22/Urdu/5c.tsv": {
+      "sha256": "f0f08379fee8f8ca17748eda6521967775b1f36ff2d95e0d71971622121f3783",
+      "bytes": 4763,
+      "records": 67
+    },
+    "v2026-12-22/Urdu/5d.tsv": {
+      "sha256": "66b4429d447fede24734ffb1e70fdd5810b02cafff7de23f4c2c776aa3ab0b0b",
+      "bytes": 6825,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/5e.tsv": {
+      "sha256": "9514eda4b0f7cc15ab3c98e45e7670287cc8ce1e2532648073b788c3aea4d905",
+      "bytes": 7186,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/5f.tsv": {
+      "sha256": "d200c2b34e366d48360d87a136baa62df4d739091d90559d330b18f4c158cda5",
+      "bytes": 5859,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/60.tsv": {
+      "sha256": "fe1de9b73fd5731f92bec7eb6970ed0c9c046001936e5ac125d86534a5ee212d",
+      "bytes": 6931,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/61.tsv": {
+      "sha256": "b8272239258938c5153601f0fdb9e4ca54f78872beb9ae5e9ee9f70a35454d13",
+      "bytes": 7323,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/62.tsv": {
+      "sha256": "17769cd89a1cd3ca8fb70b902938d38e19482b26ce164bc3785b154d83ac91a9",
+      "bytes": 7399,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/63.tsv": {
+      "sha256": "4c5753ecbaa82952346f2498e8fad6ad744eb29535cb8257beafd5d43a55e0ca",
+      "bytes": 5523,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/64.tsv": {
+      "sha256": "69a323b509b04e71acfed006f4100ce321d56c59b7306c6f271f0629d7bf768b",
+      "bytes": 4612,
+      "records": 64
+    },
+    "v2026-12-22/Urdu/65.tsv": {
+      "sha256": "c5e08a60a347a2580e7de328366f2252892ad879ceda63417181bcc2627bb88a",
+      "bytes": 5242,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/66.tsv": {
+      "sha256": "ce7f6f0867fa777be90397c5b3ca6b9911d0f3253143ba42b07cd8a6586029ab",
+      "bytes": 7114,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/67.tsv": {
+      "sha256": "b8733447a3be0d6e7d5d06eb8879a0c4c73941a71a62a84c02e1bdc0627a5582",
+      "bytes": 7689,
+      "records": 107
+    },
+    "v2026-12-22/Urdu/68.tsv": {
+      "sha256": "d5ccabef5c2ce4616ffd3853f082a43f1ad43cf525d7110b8f8f5b4d8caa0112",
+      "bytes": 6865,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/69.tsv": {
+      "sha256": "66c6137418b30cc315c25c2563207ee44a6040cc5ab8848435ff56c4d03e29fd",
+      "bytes": 5825,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/6a.tsv": {
+      "sha256": "96b290e1868199bf68dfc44351b743be7b8cf2991ec212e6f8644d122179985d",
+      "bytes": 7416,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/6b.tsv": {
+      "sha256": "ea52dee1bec28fd82b79d73000aacca181c62b7b7a11689face1a22a31ac1d68",
+      "bytes": 7459,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/6c.tsv": {
+      "sha256": "2b9c7445b01a29d0a32545800fc123a40aca9756c3d3ef73d0323cf522ba5a1a",
+      "bytes": 6544,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/6d.tsv": {
+      "sha256": "927052f42cf959e943daccb51239e9c62085040fe8d7acf73a8d8e7bc6ee939a",
+      "bytes": 7364,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/6e.tsv": {
+      "sha256": "003e004e9b202d251c293de561ede094499b5b665e878e2ce998b85ed9a7900a",
+      "bytes": 5861,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/6f.tsv": {
+      "sha256": "054651d19651b88e486af8833ecdbeeff4e68704ef7602078c6165875aa488c6",
+      "bytes": 7168,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/70.tsv": {
+      "sha256": "7a09e2a5c88363fb27e985e7cfbdb761a4d6f17e1076b82fddeb4c196d2cc787",
+      "bytes": 6569,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/71.tsv": {
+      "sha256": "9475522e68fa5bab7a296e346715224274180c91b6e4bf7ef3792fad8a2453c6",
+      "bytes": 7278,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/72.tsv": {
+      "sha256": "1727808b6f8f5f8c71c8c70192ba8151dc790e1a9b3121396556a31e345f540e",
+      "bytes": 5996,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/73.tsv": {
+      "sha256": "34a52c4b0cccf9f91f051f757e51a7606a6292ff6057891108cf800cd119488c",
+      "bytes": 6686,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/74.tsv": {
+      "sha256": "b74e7bef9902620be95479672cb9d689b6fb653139222c63caf1ca0a4a7695b5",
+      "bytes": 7681,
+      "records": 105
+    },
+    "v2026-12-22/Urdu/75.tsv": {
+      "sha256": "5ef42936fd930c1dd20a404ee0bf42ba432e31f33e365db655a8510a35d29f24",
+      "bytes": 6081,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/76.tsv": {
+      "sha256": "27ab50f49782a4e917654ed1c9172097492b19cb1aa7d6e3ee8f8c559b8e7370",
+      "bytes": 6604,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/77.tsv": {
+      "sha256": "05554ef385055415a95eed39ba1ee3fd069505c7a8e313dc22b93926b1855248",
+      "bytes": 7906,
+      "records": 110
+    },
+    "v2026-12-22/Urdu/78.tsv": {
+      "sha256": "ec725c14e09ec61627bd777d82c53f2b833162e961a4b795a7c20a7004abad4b",
+      "bytes": 6091,
+      "records": 85
+    },
+    "v2026-12-22/Urdu/79.tsv": {
+      "sha256": "2466f6b19047dceabacfb358997e5800ab86127122f1556fff25220339de677a",
+      "bytes": 6823,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/7a.tsv": {
+      "sha256": "43d4bc9c47256675050725260c7513c66a55d5ef8bd8d32afb5ae630eb3cf4f9",
+      "bytes": 6915,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/7b.tsv": {
+      "sha256": "08949b6917ed6a70b37efbc869db13ed39057f00d84367057750c375910276c7",
+      "bytes": 6312,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/7c.tsv": {
+      "sha256": "4bf6cb4ae130af6ebd4c272571bf3bb665266e937d765038d3ee35ee8eec5732",
+      "bytes": 6752,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/7d.tsv": {
+      "sha256": "5e35d7702a4da18b02c35784ba798363135fc6141f7e21992f508c85aad2d120",
+      "bytes": 6284,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/7e.tsv": {
+      "sha256": "4b9229f06def2ae583445c911488a5a50034f7ad5e370336b543245bffc3785c",
+      "bytes": 6874,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/7f.tsv": {
+      "sha256": "ded869f23d0c1edba069515d9cb36cc6169eba93e68587e2e34617be74e0d3c9",
+      "bytes": 5548,
+      "records": 78
+    },
+    "v2026-12-22/Urdu/80.tsv": {
+      "sha256": "ae3f17a1a74d5e296313bd1e1466b5a7f2613a972bdec30b3ab043e3befb8762",
+      "bytes": 6478,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/81.tsv": {
+      "sha256": "0f488d4fcb6a13baa505de32f60947f7af70b37bec7b664a4e40082b58007524",
+      "bytes": 6466,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/82.tsv": {
+      "sha256": "5a2d85b87472d74e44ae5cebd4d72b74b794c59bebcb716d84d2458ec3287b0f",
+      "bytes": 6730,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/83.tsv": {
+      "sha256": "eca210628bb98f848f13dcbece3c11df6fd346d6f451156de0358ef5a3515910",
+      "bytes": 6419,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/84.tsv": {
+      "sha256": "af44fd4068b71d9c8a17963e4fe4ffb7bab2ba92a4e6bf04beaed7f474b412ba",
+      "bytes": 7758,
+      "records": 109
+    },
+    "v2026-12-22/Urdu/85.tsv": {
+      "sha256": "c9a9acf5cfbb0b21996fb165bf287d0008c2ba34d6cf75b9711efffb5d3ac822",
+      "bytes": 5492,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/86.tsv": {
+      "sha256": "ae26e95422d799fa2b78b138d7ac56d11ca2f007e4c9fe969086485723e02246",
+      "bytes": 6793,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/87.tsv": {
+      "sha256": "38ba7fe08c2119f021f3961a8b4802f2bb1deb0f0175a50d52ac7772cd84ea21",
+      "bytes": 6545,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/88.tsv": {
+      "sha256": "f1b54df2d8dceb09b014f7346e6c20db1ab996850ce93f3f78c94e95d1920bd7",
+      "bytes": 7057,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/89.tsv": {
+      "sha256": "a034581b079ddfe3c2ac28b6b719de08bbd192cc7237a24f0709aa0a8a2ba905",
+      "bytes": 5892,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/8a.tsv": {
+      "sha256": "73ee22933633f450540a94b554be555b164ad10967626e4a84920ceaefdf26b6",
+      "bytes": 6393,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/8b.tsv": {
+      "sha256": "b7d793fd12d09eb824bd4138afda7c34782241b43de09cb0129286043cff143f",
+      "bytes": 6000,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/8c.tsv": {
+      "sha256": "22dd84aebc14ee6694a8cc1cd0a0f818009518add6d7d5297fb633bef7c9f2e2",
+      "bytes": 5832,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/8d.tsv": {
+      "sha256": "a04de325e7a9187d086b3afd557a3461e0fe2ba19220e710658545c498f4d15a",
+      "bytes": 5822,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/8e.tsv": {
+      "sha256": "43849f7689d04eb103d3ff7e6961887add57978a161a67925332bad2e70f3ef9",
+      "bytes": 8635,
+      "records": 117
+    },
+    "v2026-12-22/Urdu/8f.tsv": {
+      "sha256": "08750eb58321273bb1d763da4b1bb0b83f8de7ecd8f71df093441fb75850c71e",
+      "bytes": 6538,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/90.tsv": {
+      "sha256": "975aa1e74ee153d26af0f52a4ae9e723cce9c6acb84577c56510d92c9378199c",
+      "bytes": 4841,
+      "records": 68
+    },
+    "v2026-12-22/Urdu/91.tsv": {
+      "sha256": "78b64dea359ec96422dbe37eb82e67f8de99c0b46759fda3a028d6bc6927f30a",
+      "bytes": 5997,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/92.tsv": {
+      "sha256": "51bef7f775252fc806ef5bd3542365f51130d47fa6ea9921b786b65e91cf506e",
+      "bytes": 6631,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/93.tsv": {
+      "sha256": "112df2239b65e8ca8f4175ec57a68b629f18dd3441d5a88593bbfc62b1d32a9b",
+      "bytes": 6719,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/94.tsv": {
+      "sha256": "09fb7f5e9d293ab9cdbe1478ec10784f01746573aea3cfc966f80d6adf19f82e",
+      "bytes": 7292,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/95.tsv": {
+      "sha256": "fb268a60ec9e8a773ea2285c075dff9fce8a31a13b0e73a27e8deae8f15de5a6",
+      "bytes": 4796,
+      "records": 68
+    },
+    "v2026-12-22/Urdu/96.tsv": {
+      "sha256": "4d6c37f4cb3aa5aa0ce289910aa25a64a1fc00be9c4a3cf978f605231c9f1508",
+      "bytes": 7836,
+      "records": 110
+    },
+    "v2026-12-22/Urdu/97.tsv": {
+      "sha256": "bfa31b39abdaf1bc8f1b3ef6d9bc8564fa4edc2d16541291df8c2a3dafb8e43c",
+      "bytes": 6367,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/98.tsv": {
+      "sha256": "ec914ecfb60eca90439aa763700aacc8d917b1cf9192596c644581af036de19b",
+      "bytes": 5825,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/99.tsv": {
+      "sha256": "5e9bbead5efe46d8c0eb3bfdb83fac3a3178bd84f9d35c66cc15a11015559bb4",
+      "bytes": 5412,
+      "records": 75
+    },
+    "v2026-12-22/Urdu/9a.tsv": {
+      "sha256": "f00900d315371ce1b360cc3bb28d9cac507a1c119150fa7bbd6c6bd49fe18992",
+      "bytes": 7492,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/9b.tsv": {
+      "sha256": "d3fd267c98f352edef493695e9a0c73763bf350019dc0f9bf011c4586e06e773",
+      "bytes": 7122,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/9c.tsv": {
+      "sha256": "6c75344947d83bd5e487d732e7948d576516223c559994182d8258cf65734615",
+      "bytes": 6399,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/9d.tsv": {
+      "sha256": "4c5f45fe605b1613dc41d4e0ecebdcce10375b421d326755bb528723e9c47de7",
+      "bytes": 6918,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/9e.tsv": {
+      "sha256": "53e471b40eca65aaa492eaae882f4c1246bc9f0e9c99b7e5f2af9289b1e54c78",
+      "bytes": 5374,
+      "records": 75
+    },
+    "v2026-12-22/Urdu/9f.tsv": {
+      "sha256": "83c7fa673ca1f90ca89977a8ebcfc868a991a00b3776e10e597811b633bb8744",
+      "bytes": 7310,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/a0.tsv": {
+      "sha256": "1a66a8dda98d8d4b32562465f0f9c988d5a99f4951106c5262696af0d55e8742",
+      "bytes": 7583,
+      "records": 106
+    },
+    "v2026-12-22/Urdu/a1.tsv": {
+      "sha256": "97ab300e1e0ff4c402f6e3c762031103b0ca9509d141de242002d29ed7490225",
+      "bytes": 5673,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/a2.tsv": {
+      "sha256": "7f71611d7f6f225dcd414cb3650f9414f7bba1f4d7d7719cb439e4b894ad584d",
+      "bytes": 5470,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/a3.tsv": {
+      "sha256": "f5d19a1d9c58d900aed8be616e95156b2333fd1bc606fe931be809900c137deb",
+      "bytes": 7383,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/a4.tsv": {
+      "sha256": "d880ca9c39a7f82b4d9646ee2f609894b98de9ca50c02d05915a33282a37dcb7",
+      "bytes": 7083,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/a5.tsv": {
+      "sha256": "2d29799dc2beefcf48dfa3f6f8efa7496b4a75d59624a1ec647d76804def61a9",
+      "bytes": 6752,
+      "records": 94
+    },
+    "v2026-12-22/Urdu/a6.tsv": {
+      "sha256": "222c1b112b162b2807f650a230dd9b185c5bb85f736539b7677cee37a8bd79ea",
+      "bytes": 7500,
+      "records": 105
+    },
+    "v2026-12-22/Urdu/a7.tsv": {
+      "sha256": "327aa05c0df5292d3ea5f4abcdba68fc8e9c9a0622281c9993a22435664bd295",
+      "bytes": 5480,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/a8.tsv": {
+      "sha256": "db8020ef044fa7517ad98f1e7b910b741d752ff0c6008213420c85a883b1e859",
+      "bytes": 6296,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/a9.tsv": {
+      "sha256": "4f499833b268c5adb8195552b2a639db5a3bb223dee8b80e65714478960c85a8",
+      "bytes": 5724,
+      "records": 81
+    },
+    "v2026-12-22/Urdu/aa.tsv": {
+      "sha256": "759c66ba5b9f4c1fcdba4221de220f51aa0d21b1bfac2a2780102cf9323df421",
+      "bytes": 7071,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/ab.tsv": {
+      "sha256": "474a6a8549c2b997df2ddaf8eb6b7422ab5d2d22f52f02efbed345282005a4bb",
+      "bytes": 6272,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/ac.tsv": {
+      "sha256": "ca916b0e7a22314d8c1be28c44b7d81c877bb494c96be5c163256737870d05e5",
+      "bytes": 6698,
+      "records": 93
+    },
+    "v2026-12-22/Urdu/ad.tsv": {
+      "sha256": "e3609404ea94024d15803edabc0925363497633f5faa174fff44a7f55fbdd8fa",
+      "bytes": 7980,
+      "records": 111
+    },
+    "v2026-12-22/Urdu/ae.tsv": {
+      "sha256": "55fa6bfa15d368895d8c8654cef18d204ce3e2c6325197b30f62c7a5824e09ad",
+      "bytes": 7216,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/af.tsv": {
+      "sha256": "c4575922ea4dbadd65ac33ad6352fe9a394060490d30f541d5bd987fea09702c",
+      "bytes": 5491,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/b0.tsv": {
+      "sha256": "6ea2bb32a16d782b8512dd26863189bac83cf29ff5f3d83361562a4e05d6034a",
+      "bytes": 7363,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/b1.tsv": {
+      "sha256": "c9cfc4dccb032153c5eeb772382b3d60b1d166e88c72510e71664b29b839da7b",
+      "bytes": 6125,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/b2.tsv": {
+      "sha256": "e5e67c7a1044a873a6ab0c6acc7a1f2394f80184625eb166e0ce6ac97189bb67",
+      "bytes": 6781,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/b3.tsv": {
+      "sha256": "d636ea0b71a211d376ff64c25b5628e5b39f950fbccaa4de681d0ed6cdfadb8d",
+      "bytes": 7704,
+      "records": 107
+    },
+    "v2026-12-22/Urdu/b4.tsv": {
+      "sha256": "383360c753d7fd0235a5913858576b79f6edf6217ca121c5b034ed81f789d9c4",
+      "bytes": 6370,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/b5.tsv": {
+      "sha256": "a1bd5cad7bd77d8b320f11aa3f389649dc1a925a9fa2566995f700828c0ce6f2",
+      "bytes": 6684,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/b6.tsv": {
+      "sha256": "a2fee30bf764e56c2df3ea3fcbed5cec4ecc332fc32acff7d004371d3512be0a",
+      "bytes": 7413,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/b7.tsv": {
+      "sha256": "784eb1dec622c2bcc8f137543760728a82f52ba16c94548f054b5ea5b3f9f47b",
+      "bytes": 7777,
+      "records": 106
+    },
+    "v2026-12-22/Urdu/b8.tsv": {
+      "sha256": "7b34786c932c59833fb16d3ff3c539f5ae97612e35fd6f63c14b719504e95bd3",
+      "bytes": 5238,
+      "records": 74
+    },
+    "v2026-12-22/Urdu/b9.tsv": {
+      "sha256": "043b29759f4c0695015bef651606003d637d2cffe5c5b7d822785a400474991d",
+      "bytes": 7239,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/ba.tsv": {
+      "sha256": "1ac47f5e5211fdbff2ba66cff9920b647d7da346cb2ebc66270617453d40c312",
+      "bytes": 7119,
+      "records": 97
+    },
+    "v2026-12-22/Urdu/bb.tsv": {
+      "sha256": "a070bc92d036a28c407e9671d8aa21dedebd8f9fae45cdfcf6f3e2e3563a6b18",
+      "bytes": 6807,
+      "records": 95
+    },
+    "v2026-12-22/Urdu/bc.tsv": {
+      "sha256": "b21cb08c81846a197e9243c14a8a26908e2320ed74e87a4fca03291c2f6d2110",
+      "bytes": 6217,
+      "records": 86
+    },
+    "v2026-12-22/Urdu/bd.tsv": {
+      "sha256": "73e6b73699113e1c42f4953f3c5f6b066374c7993563d67f33009364ca04087d",
+      "bytes": 5855,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/be.tsv": {
+      "sha256": "1689dac58643f6f00b30b0ca6462488e05b4f77f7e98536d5fe0f1def8e13250",
+      "bytes": 7462,
+      "records": 104
+    },
+    "v2026-12-22/Urdu/bf.tsv": {
+      "sha256": "a03feb6d3fc4ce87aa6d5dc800b4d822f8cfa17c5e05d47e721a97f336e6cc3b",
+      "bytes": 5479,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/c0.tsv": {
+      "sha256": "f839c35a3e61396e5928e4b2d4744c0ee4b020d520eb8f2eaf910baf287b2a7c",
+      "bytes": 6132,
+      "records": 85
+    },
+    "v2026-12-22/Urdu/c1.tsv": {
+      "sha256": "ab53b6174728feaf010b03d226a8e8ae201df583ce3a01e3417a9a2b06c4223b",
+      "bytes": 5455,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/c2.tsv": {
+      "sha256": "69868883fcf0350e07b910e08e3d2e0884efed9c88c6486a45d27a61f0dfb8a2",
+      "bytes": 7501,
+      "records": 106
+    },
+    "v2026-12-22/Urdu/c3.tsv": {
+      "sha256": "efda5fb7ffeb4a7828e2a0c4879c80a26db33c052dc127c1bd9ca3327f2e94f1",
+      "bytes": 5712,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/c4.tsv": {
+      "sha256": "d98db7f8020600cc1189741c494374bd368e001742e3982ed13414b5bc5c5ad3",
+      "bytes": 6085,
+      "records": 84
+    },
+    "v2026-12-22/Urdu/c5.tsv": {
+      "sha256": "4214332a16e4a4af91f4340d16d252c86591d0c423c77bb2ef93782b01304598",
+      "bytes": 7435,
+      "records": 102
+    },
+    "v2026-12-22/Urdu/c6.tsv": {
+      "sha256": "41e008e109e27e9a9db0417f5b0a4c5b5042985eb6bfb6664e48d693564cd851",
+      "bytes": 7366,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/c7.tsv": {
+      "sha256": "f66ca942a456492df9ead978fbb4de5e20f7d9f9633181442b6d6e9e00429b69",
+      "bytes": 6596,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/c8.tsv": {
+      "sha256": "e8585321f69ba239ca1595f77d8df152ad32c6976082ad9b1348e8ac09d69ace",
+      "bytes": 6269,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/c9.tsv": {
+      "sha256": "593bbab029bbf446527e5e003bfde65dbe46a7e3fd80d7ed38ec78b3d0acc0bc",
+      "bytes": 7002,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/ca.tsv": {
+      "sha256": "1089bfcd476511e25d7ccddd5e10ad6a5afe8f6370fd45e0794c3f5911ad2525",
+      "bytes": 5482,
+      "records": 77
+    },
+    "v2026-12-22/Urdu/cb.tsv": {
+      "sha256": "a6dd3090ad14472751832fae1e065564de7907a4c20e8404fec58b7e46d74961",
+      "bytes": 6243,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/cc.tsv": {
+      "sha256": "ebc87c8bcc8126926f2ac2221061c5e1a2a48b8fb7af96a9cefa3e3306a09553",
+      "bytes": 5967,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/cd.tsv": {
+      "sha256": "d00a7141355fe191309b4ab2f12dc73103ed48154727a088545095bf7712e382",
+      "bytes": 6440,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/ce.tsv": {
+      "sha256": "39db5c97bf0b5c401e3397acfae2079f30a1bcd279657d981faefca0af891e70",
+      "bytes": 5982,
+      "records": 83
+    },
+    "v2026-12-22/Urdu/cf.tsv": {
+      "sha256": "228ff4e49220d676de0e3c3461ea6a406eb5ec35e6689c44480bc2a2e435b09a",
+      "bytes": 5530,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/d0.tsv": {
+      "sha256": "d46bfb4e78ab3549a2ccb5cef9b2e979c27ae255e331f846288d87bb9df81558",
+      "bytes": 7151,
+      "records": 101
+    },
+    "v2026-12-22/Urdu/d1.tsv": {
+      "sha256": "1d78c8125609a29e9b21685fa11556e3484d62fa4d816d637a2738a7a1858d1d",
+      "bytes": 7222,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/d2.tsv": {
+      "sha256": "7d2d65dbbbf35b2744f644099808f04baf3db8dd70288f50e6428ee91e1ae2e1",
+      "bytes": 5946,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/d3.tsv": {
+      "sha256": "9edbc32d0bf18dcba4c6f679173effd89f011ccd3d8e7422f8f8aa6376fe210b",
+      "bytes": 7228,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/d4.tsv": {
+      "sha256": "eb42c648516d104d49241bdd9e5bae67803f1fb8b58c6be424672539e604e3f3",
+      "bytes": 6573,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/d5.tsv": {
+      "sha256": "feb285b6470b5c523559da7ce654067a4347cadf1002118b14c60eca58c3cbf1",
+      "bytes": 5552,
+      "records": 78
+    },
+    "v2026-12-22/Urdu/d6.tsv": {
+      "sha256": "f9b7ee6a884a89b3db824feb8fbec54dabdd5ea24eeb129294d25fa4159172bc",
+      "bytes": 7039,
+      "records": 98
+    },
+    "v2026-12-22/Urdu/d7.tsv": {
+      "sha256": "8682ece478184b79b365092d10af4edafc281bc2dff244a5d211d09ca2c13566",
+      "bytes": 6052,
+      "records": 85
+    },
+    "v2026-12-22/Urdu/d8.tsv": {
+      "sha256": "f6172d4a3043595c227eb67b0aa1a80ca4c9692bfb4749340de5bbbb23691313",
+      "bytes": 5879,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/d9.tsv": {
+      "sha256": "76d1c141e83b7aa3434985b07d6e5e09adc2bf878306bda4d9c7d2ffe6505e9c",
+      "bytes": 7070,
+      "records": 97
+    },
+    "v2026-12-22/Urdu/da.tsv": {
+      "sha256": "47dbf0264d9d348f508d7e15c48cd376e73e03eb45d4674bce0c4290fa664b08",
+      "bytes": 5621,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/db.tsv": {
+      "sha256": "98ad92aa7cd9cea1c92f6885ff307e6e6739b1b86f4e88322a59037970af326c",
+      "bytes": 6102,
+      "records": 84
+    },
+    "v2026-12-22/Urdu/dc.tsv": {
+      "sha256": "a0fe39d9811ae15335c6cc722879a042534c0456909619d8a7f1c063584faccc",
+      "bytes": 5390,
+      "records": 76
+    },
+    "v2026-12-22/Urdu/dd.tsv": {
+      "sha256": "1fd2a3f74113b646ec45c3ff684a741a1a304533714caa092328c88e606b2c83",
+      "bytes": 6121,
+      "records": 84
+    },
+    "v2026-12-22/Urdu/de.tsv": {
+      "sha256": "0ccd2866706a8038e6160d4ad11763d5b85f77143300cf49a0909a98758046fb",
+      "bytes": 5712,
+      "records": 79
+    },
+    "v2026-12-22/Urdu/df.tsv": {
+      "sha256": "415aac878ac99b08a0d8d61675e416b52118bba9f97262890df5654f6678e1d3",
+      "bytes": 5037,
+      "records": 72
+    },
+    "v2026-12-22/Urdu/e0.tsv": {
+      "sha256": "0cdb09d2bfe95038d5cebe25939826ab496462dcf2a213bb65bf7b6d0710424a",
+      "bytes": 6615,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/e1.tsv": {
+      "sha256": "a2595fe2345616522d383eacfcd03e209a75dc18d8ba53bf74302677508032d6",
+      "bytes": 7543,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/e2.tsv": {
+      "sha256": "09fc935e59853029edeb5d4102d3fe371b432feb6b0f7442aaa2fedcf5292d8f",
+      "bytes": 4659,
+      "records": 65
+    },
+    "v2026-12-22/Urdu/e3.tsv": {
+      "sha256": "44a40f23eb34905fea4039fec4968cc6ec9091e67f63b7beea708f8975f35694",
+      "bytes": 7118,
+      "records": 100
+    },
+    "v2026-12-22/Urdu/e4.tsv": {
+      "sha256": "655ca1beb26dacdaa73a7a73638f344f0d81e94688e57f32e1d65846120a3d26",
+      "bytes": 5501,
+      "records": 75
+    },
+    "v2026-12-22/Urdu/e5.tsv": {
+      "sha256": "d1f4457aca8596ca361e024184c3684d9c0bff04eca71800e311f9db2e2009d9",
+      "bytes": 7102,
+      "records": 99
+    },
+    "v2026-12-22/Urdu/e6.tsv": {
+      "sha256": "7ec8ac436ee8c06f34e1c9ae833544b2e42af4cec57c140e7ec86bdc0f11af75",
+      "bytes": 6600,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/e7.tsv": {
+      "sha256": "009ac8a1a32bff2619f2f015007b58b3ed6cf243e5afeb2f680a6130770d4cd7",
+      "bytes": 6981,
+      "records": 96
+    },
+    "v2026-12-22/Urdu/e8.tsv": {
+      "sha256": "03f2a7093c8b0e57079268d3efeb427add7245c1212e48ec051c9d16fbd4bf95",
+      "bytes": 5584,
+      "records": 78
+    },
+    "v2026-12-22/Urdu/e9.tsv": {
+      "sha256": "c8d8fcfed1c03546c505d88724b0b6a0093f945577e83c8e2fc8b2365ce0aa05",
+      "bytes": 5412,
+      "records": 75
+    },
+    "v2026-12-22/Urdu/ea.tsv": {
+      "sha256": "c98c20400c74a59b642737066611eb91ef12c44438dad5630fdfe918dfb90da8",
+      "bytes": 6485,
+      "records": 91
+    },
+    "v2026-12-22/Urdu/eb.tsv": {
+      "sha256": "b8b26b0703d600ac81682db69b24f2542600d9d50ddcb422df1f7d9f33d51fce",
+      "bytes": 7369,
+      "records": 103
+    },
+    "v2026-12-22/Urdu/ec.tsv": {
+      "sha256": "0573dbe61589193671d47dd57d347f43e0afe7fc2ffdd8689e37aeaaba573441",
+      "bytes": 5666,
+      "records": 79
+    },
+    "v2026-12-22/Urdu/ed.tsv": {
+      "sha256": "0f5653f5fc9c5a2790ee87282b43378fcd55f502d9424cf9604855a1914ce6a1",
+      "bytes": 6351,
+      "records": 89
+    },
+    "v2026-12-22/Urdu/ee.tsv": {
+      "sha256": "1a0be22508951de78d3c87f2a89afdfc65dad1d879547e7a01e8a335e0bda5de",
+      "bytes": 6606,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/ef.tsv": {
+      "sha256": "ff1cf967f6378997b899e81dfc5fa7f344f13f5cc2667428440b41035720ad91",
+      "bytes": 7005,
+      "records": 98
+    },
+    "v2026-12-22/Urdu/f0.tsv": {
+      "sha256": "878dedc329e9924b7163f8c560c8c9a7011dd8db18ba0492e864347fd424b4a2",
+      "bytes": 7844,
+      "records": 107
+    },
+    "v2026-12-22/Urdu/f1.tsv": {
+      "sha256": "fcd3a825342e392ac2bebebc40c547f59a87a488590eba14ad688f15d3fc48b5",
+      "bytes": 5696,
+      "records": 79
+    },
+    "v2026-12-22/Urdu/f2.tsv": {
+      "sha256": "69b8fd4ba1c8ba47c5f013c514cd2373c53ba774d8721885481577987ada96f2",
+      "bytes": 7611,
+      "records": 104
+    },
+    "v2026-12-22/Urdu/f3.tsv": {
+      "sha256": "d2f16d84c9204638af23205ad886b546d41cca7cf72e9538ebc47d51ed9fac12",
+      "bytes": 5851,
+      "records": 79
+    },
+    "v2026-12-22/Urdu/f4.tsv": {
+      "sha256": "0f9837d65c4de22f34cf2c07081d5462dde2bf090c7d80a8baff8a41b303c8f0",
+      "bytes": 6280,
+      "records": 88
+    },
+    "v2026-12-22/Urdu/f5.tsv": {
+      "sha256": "ac112637f3e4fa8570c4477eb9df3aacacb5363b24976a11eb5c1f62d02ed17b",
+      "bytes": 6955,
+      "records": 97
+    },
+    "v2026-12-22/Urdu/f6.tsv": {
+      "sha256": "658ee51b3a4fd02b6a37ad2073d770e1997bf2c45627a0780a662d24fbcfb955",
+      "bytes": 5105,
+      "records": 72
+    },
+    "v2026-12-22/Urdu/f7.tsv": {
+      "sha256": "4e83c03c449b28b41ba0a5952c0ac9c11b13f3ff527bf1772f7af230212d23f5",
+      "bytes": 5912,
+      "records": 82
+    },
+    "v2026-12-22/Urdu/f8.tsv": {
+      "sha256": "e0ab3307993b2362e276555d5c2d8c89c8f9ffa2c6221e5fe83422f492b9f3e9",
+      "bytes": 6281,
+      "records": 87
+    },
+    "v2026-12-22/Urdu/f9.tsv": {
+      "sha256": "561d8a3b1d1c2c7ec8b58439cb61ef2e11234539b1b0da7ca6830dcd829ed156",
+      "bytes": 5755,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/fa.tsv": {
+      "sha256": "744b51623fcbddeae238be82e065665324e69fdf25d0d26d4d83ff6362b19735",
+      "bytes": 7583,
+      "records": 105
+    },
+    "v2026-12-22/Urdu/fb.tsv": {
+      "sha256": "3a9f02b40c970dfa222b896e3dd1c69e26d187cb1c4c07126b45ce717516b08b",
+      "bytes": 6060,
+      "records": 84
+    },
+    "v2026-12-22/Urdu/fc.tsv": {
+      "sha256": "2b009822e1095c6222d9fefb99d83ed31d4c472f2734488655f08e7d3763bea4",
+      "bytes": 6599,
+      "records": 92
+    },
+    "v2026-12-22/Urdu/fd.tsv": {
+      "sha256": "7f6bb76190e8db88d51c7e597f004f32901f768cfca919ca3cc98d1ae2376fc9",
+      "bytes": 6479,
+      "records": 90
+    },
+    "v2026-12-22/Urdu/fe.tsv": {
+      "sha256": "ddc204026a68d1f07abe8621b282028b74af60700ae6da9fd2a0dea4d800667b",
+      "bytes": 5682,
+      "records": 80
+    },
+    "v2026-12-22/Urdu/ff.tsv": {
+      "sha256": "7e08efcea2ab35abf574b9284d101ac803a310912232fdf66bbcdced078b9317",
+      "bytes": 5956,
+      "records": 84
+    }
+  },
+  "total_records": 634608,
+  "signing": {
+    "keyId": "dict-2026-12",
+    "algorithm": "SHA256withECDSA",
+    "signature": "manifest.json.sig (base64, DER ECDSA over the exact manifest.json bytes)",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZLUcyYqmMvkShMxcCs87SfGfkR3f\njTSGJbsFA7K4p4LhZFbH2jWbERvyuZ4s9Mmp8heK4EA88KYY1nWbkXkxpA==\n-----END PUBLIC KEY-----"
+  }
+}
